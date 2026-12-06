@@ -1,0 +1,12 @@
+# large regenerable data (5x5 census, orbit families) — keep out of git
+trans_n5.npy
+status_n5.npy
+family_n5.npy
+firsthit_n5.npz
+release/large/
+# checkpoints and temporaries
+ckpt_*
+*.tmp*
+__pycache__/
+# third-party paper text (copyright; not for redistribution)
+ke_paper.txt
