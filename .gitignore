@@ -10,3 +10,4 @@ ckpt_*
 __pycache__/
 # third-party paper text (copyright; not for redistribution)
 ke_paper.txt
+attempts_*.npz
