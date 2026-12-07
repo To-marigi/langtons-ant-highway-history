@@ -1,5 +1,6 @@
 import sys, numpy as np
-sys.path.insert(0, r".")
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import density_sweep as ds, carryover as co
 N = int(sys.argv[1])
 master = np.random.default_rng(20261208)
