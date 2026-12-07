@@ -1,0 +1,2053 @@
+[
+{
+"id": "https://openalex.org/W3102325331",
+"doi": null,
+"title": "SELF-AVOIDING MODES OF MOTION IN A DETERMINISTIC LORENTZ LATTICE GAS",
+"publication_year": null,
+"primary_location": {
+"id": "pmh:oai:CiteSeerX.psu:10.1.1.750.4781",
+"doi": null,
+"is_oa": false,
+"landing_page_url": "http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.750.4781",
+"pdf_url": null,
+"source": null,
+"license": null,
+"license_id": null,
+"version": "submittedVersion",
+"is_accepted": false,
+"is_published": false,
+"raw_source_name": "http://arxiv.org/pdf/1404.3629.pdf",
+"raw_type": "text"
+}
+},
+{
+"id": "https://openalex.org/W2082559515",
+"doi": "https://doi.org/10.1016/0378-4371(95)00176-8",
+"title": "Novel phenomena in Lorentz lattice gases",
+"publication_year": 1995,
+"primary_location": {
+"id": "doi:10.1016/0378-4371(95)00176-8",
+"doi": "https://doi.org/10.1016/0378-4371(95)00176-8",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1016/0378-4371(95)00176-8",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S24688465",
+"display_name": "Physica A Statistical Mechanics and its Applications",
+"issn_l": "0378-4371",
+"issn": [
+"0378-4371",
+"1873-2119"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-class-a",
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-1",
+"ki-jl-1",
+"norway-1",
+"poland-70",
+"russia-white-list-1",
+"vabb-shw"
+],
+"host_organization": "https://openalex.org/P4310320990",
+"host_organization_name": "Elsevier BV",
+"host_organization_lineage": [
+"https://openalex.org/P4310320990"
+],
+"host_organization_lineage_names": [
+"Elsevier BV"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Physica A: Statistical Mechanics and its Applications",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W1985743155",
+"doi": "https://doi.org/10.1103/physreve.51.3417",
+"title": "Catalytic interface erosion",
+"publication_year": 1995,
+"primary_location": {
+"id": "doi:10.1103/physreve.51.3417",
+"doi": "https://doi.org/10.1103/physreve.51.3417",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1103/physreve.51.3417",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S4210224030",
+"display_name": "Physical review. E, Statistical physics, plasmas, fluids, and related interdisciplinary topics",
+"issn_l": "1063-651X",
+"issn": [
+"1063-651X",
+"1095-3787",
+"1538-4519"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core"
+],
+"host_organization": "https://openalex.org/P4310320261",
+"host_organization_name": "American Physical Society",
+"host_organization_lineage": [
+"https://openalex.org/P4310320261"
+],
+"host_organization_lineage_names": [
+"American Physical Society"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Physical Review E",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W1974176483",
+"doi": "https://doi.org/10.1007/bf02181484",
+"title": "Scaling of particle trajectories on a lattice",
+"publication_year": 1997,
+"primary_location": {
+"id": "doi:10.1007/bf02181484",
+"doi": "https://doi.org/10.1007/bf02181484",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1007/bf02181484",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S185067381",
+"display_name": "Journal of Statistical Physics",
+"issn_l": "0022-4715",
+"issn": [
+"0022-4715",
+"1572-9613"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-2"
+],
+"host_organization": "https://openalex.org/P4310319900",
+"host_organization_name": "Springer Science+Business Media",
+"host_organization_lineage": [
+"https://openalex.org/P4310319900",
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer Science+Business Media",
+"Springer Nature"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Statistical Physics",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W1592356980",
+"doi": "https://doi.org/10.1023/a:1004611208149",
+"title": "Propagation and Organization in Lattice Random Media",
+"publication_year": 1999,
+"primary_location": {
+"id": "doi:10.1023/a:1004611208149",
+"doi": "https://doi.org/10.1023/a:1004611208149",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1023/a:1004611208149",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S185067381",
+"display_name": "Journal of Statistical Physics",
+"issn_l": "0022-4715",
+"issn": [
+"0022-4715",
+"1572-9613"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-2"
+],
+"host_organization": "https://openalex.org/P4310319900",
+"host_organization_name": "Springer Science+Business Media",
+"host_organization_lineage": [
+"https://openalex.org/P4310319900",
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer Science+Business Media",
+"Springer Nature"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Statistical Physics",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W2123150050",
+"doi": "https://doi.org/10.1023/a:1026581213671",
+"title": "How Fast Does Langton's Ant Move?",
+"publication_year": 2001,
+"primary_location": {
+"id": "doi:10.1023/a:1026581213671",
+"doi": "https://doi.org/10.1023/a:1026581213671",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1023/a:1026581213671",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S185067381",
+"display_name": "Journal of Statistical Physics",
+"issn_l": "0022-4715",
+"issn": [
+"0022-4715",
+"1572-9613"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-2"
+],
+"host_organization": "https://openalex.org/P4310319900",
+"host_organization_name": "Springer Science+Business Media",
+"host_organization_lineage": [
+"https://openalex.org/P4310319900",
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer Science+Business Media",
+"Springer Nature"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Statistical Physics",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W1821903474",
+"doi": "https://doi.org/10.1023/a:1026068718330",
+"title": "Propagation-Dispersion Equation",
+"publication_year": 2003,
+"primary_location": {
+"id": "doi:10.1023/a:1026068718330",
+"doi": "https://doi.org/10.1023/a:1026068718330",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1023/a:1026068718330",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S185067381",
+"display_name": "Journal of Statistical Physics",
+"issn_l": "0022-4715",
+"issn": [
+"0022-4715",
+"1572-9613"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-2"
+],
+"host_organization": "https://openalex.org/P4310319900",
+"host_organization_name": "Springer Science+Business Media",
+"host_organization_lineage": [
+"https://openalex.org/P4310319900",
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer Science+Business Media",
+"Springer Nature"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Statistical Physics",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W3037740685",
+"doi": "https://doi.org/10.1209/epl/i2003-00521-4",
+"title": "Temporal diffusion",
+"publication_year": 2003,
+"primary_location": {
+"id": "doi:10.1209/epl/i2003-00521-4",
+"doi": "https://doi.org/10.1209/epl/i2003-00521-4",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1209/epl/i2003-00521-4",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S161185981",
+"display_name": "Europhysics Letters (EPL)",
+"issn_l": "0295-5075",
+"issn": [
+"0295-5075",
+"1286-4854"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-c",
+"jufo-1",
+"norway-1",
+"poland-70",
+"russia-white-list-2"
+],
+"host_organization": "https://openalex.org/P4310311669",
+"host_organization_name": "Institute of Physics",
+"host_organization_lineage": [
+"https://openalex.org/P4310311669"
+],
+"host_organization_lineage_names": [
+"Institute of Physics"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Europhysics Letters (EPL)",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W2110417654",
+"doi": null,
+"title": "Dynamical and statistical properties of Lorentz lattice gases",
+"publication_year": 2003,
+"primary_location": {
+"id": "pmh:oai:smartech.gatech.edu:1853/29888",
+"doi": null,
+"is_oa": false,
+"landing_page_url": "http://hdl.handle.net/1853/29888",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S4377196313",
+"display_name": "SMARTech Repository (Georgia Institute of Technology)",
+"issn_l": null,
+"issn": null,
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": false,
+"is_suspected_hijacked": false,
+"listed_in": [],
+"host_organization": "https://openalex.org/I130701444",
+"host_organization_name": "Georgia Institute of Technology",
+"host_organization_lineage": [
+"https://openalex.org/I130701444"
+],
+"host_organization_lineage_names": [],
+"type": "repository"
+},
+"license": null,
+"license_id": null,
+"version": "submittedVersion",
+"is_accepted": false,
+"is_published": false,
+"raw_source_name": "",
+"raw_type": "Dissertation"
+}
+},
+{
+"id": "https://openalex.org/W2518447842",
+"doi": null,
+"title": "Lorentz Lattice Gases on Graphs",
+"publication_year": 2003,
+"primary_location": {
+"id": "pmh:oai:smartech.gatech.edu:1853/6423",
+"doi": null,
+"is_oa": false,
+"landing_page_url": "http://hdl.handle.net/1853/6423",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S4377196313",
+"display_name": "SMARTech Repository (Georgia Institute of Technology)",
+"issn_l": null,
+"issn": null,
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": false,
+"is_suspected_hijacked": false,
+"listed_in": [],
+"host_organization": "https://openalex.org/I130701444",
+"host_organization_name": "Georgia Institute of Technology",
+"host_organization_lineage": [
+"https://openalex.org/I130701444"
+],
+"host_organization_lineage_names": [],
+"type": "repository"
+},
+"license": null,
+"license_id": null,
+"version": "submittedVersion",
+"is_accepted": false,
+"is_published": false,
+"raw_source_name": "",
+"raw_type": "Dissertation"
+}
+},
+{
+"id": "https://openalex.org/W1639143999",
+"doi": "https://doi.org/10.1063/1.1900483",
+"title": "Random and Deterministic Walks on Lattices",
+"publication_year": 2005,
+"primary_location": {
+"id": "doi:10.1063/1.1900483",
+"doi": "https://doi.org/10.1063/1.1900483",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1063/1.1900483",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S2764696622",
+"display_name": "AIP conference proceedings",
+"issn_l": "0094-243X",
+"issn": [
+"0094-243X",
+"1551-7616",
+"1935-0465"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"cwts-core",
+"jufo-1",
+"norway-1"
+],
+"host_organization": "https://openalex.org/P4310320257",
+"host_organization_name": "American Institute of Physics",
+"host_organization_lineage": [
+"https://openalex.org/P4310320257"
+],
+"host_organization_lineage_names": [
+"American Institute of Physics"
+],
+"type": "conference"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "AIP Conference Proceedings",
+"raw_type": "proceedings-article"
+}
+},
+{
+"id": "https://openalex.org/W2054324109",
+"doi": "https://doi.org/10.1088/1751-8113/47/31/315202",
+"title": "Self-avoiding modes of motion in a deterministic Lorentz lattice gas",
+"publication_year": 2014,
+"primary_location": {
+"id": "doi:10.1088/1751-8113/47/31/315202",
+"doi": "https://doi.org/10.1088/1751-8113/47/31/315202",
+"is_oa": true,
+"landing_page_url": "https://doi.org/10.1088/1751-8113/47/31/315202",
+"pdf_url": "https://iopscience.iop.org/article/10.1088/1751-8113/47/31/315202/pdf",
+"source": {
+"id": "https://openalex.org/S79244937",
+"display_name": "Journal of Physics A Mathematical and Theoretical",
+"issn_l": "1751-8113",
+"issn": [
+"1751-8113",
+"1751-8121"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-class-a",
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-1",
+"vabb-shw"
+],
+"host_organization": "https://openalex.org/P4310311669",
+"host_organization_name": "Institute of Physics",
+"host_organization_lineage": [
+"https://openalex.org/P4310311669"
+],
+"host_organization_lineage_names": [
+"Institute of Physics"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Physics A: Mathematical and Theoretical",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W1604579235",
+"doi": "https://doi.org/10.1088/1751-8113/48/48/485203",
+"title": "Self-limiting trajectories of a particle moving deterministically in a random medium",
+"publication_year": 2015,
+"primary_location": {
+"id": "doi:10.1088/1751-8113/48/48/485203",
+"doi": "https://doi.org/10.1088/1751-8113/48/48/485203",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1088/1751-8113/48/48/485203",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S79244937",
+"display_name": "Journal of Physics A Mathematical and Theoretical",
+"issn_l": "1751-8113",
+"issn": [
+"1751-8113",
+"1751-8121"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-class-a",
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-1",
+"vabb-shw"
+],
+"host_organization": "https://openalex.org/P4310311669",
+"host_organization_name": "Institute of Physics",
+"host_organization_lineage": [
+"https://openalex.org/P4310311669"
+],
+"host_organization_lineage_names": [
+"Institute of Physics"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Physics A: Mathematical and Theoretical",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W2258052437",
+"doi": "https://doi.org/10.1007/s10955-016-1448-5",
+"title": "Subdiffusion, Anomalous Diffusion and Propagation of a Particle Moving in Random and Periodic Media",
+"publication_year": 2016,
+"primary_location": {
+"id": "doi:10.1007/s10955-016-1448-5",
+"doi": "https://doi.org/10.1007/s10955-016-1448-5",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1007/s10955-016-1448-5",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S185067381",
+"display_name": "Journal of Statistical Physics",
+"issn_l": "0022-4715",
+"issn": [
+"0022-4715",
+"1572-9613"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-2"
+],
+"host_organization": "https://openalex.org/P4310319900",
+"host_organization_name": "Springer Science+Business Media",
+"host_organization_lineage": [
+"https://openalex.org/P4310319900",
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer Science+Business Media",
+"Springer Nature"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Statistical Physics",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W2332972996",
+"doi": "https://doi.org/10.1016/j.physa.2016.08.077",
+"title": "Equivalence of deterministic walks on regular lattices on the plane",
+"publication_year": 2016,
+"primary_location": {
+"id": "doi:10.1016/j.physa.2016.08.077",
+"doi": "https://doi.org/10.1016/j.physa.2016.08.077",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1016/j.physa.2016.08.077",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S24688465",
+"display_name": "Physica A Statistical Mechanics and its Applications",
+"issn_l": "0378-4371",
+"issn": [
+"0378-4371",
+"1873-2119"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-class-a",
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-1",
+"ki-jl-1",
+"norway-1",
+"poland-70",
+"russia-white-list-1",
+"vabb-shw"
+],
+"host_organization": "https://openalex.org/P4310320990",
+"host_organization_name": "Elsevier BV",
+"host_organization_lineage": [
+"https://openalex.org/P4310320990"
+],
+"host_organization_lineage_names": [
+"Elsevier BV"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Physica A: Statistical Mechanics and its Applications",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W2911593135",
+"doi": "https://doi.org/10.1007/s10955-019-02337-w",
+"title": "Dynamics of a Particle Moving in One Dimensional Lorentz Lattice Gas",
+"publication_year": 2019,
+"primary_location": {
+"id": "doi:10.1007/s10955-019-02337-w",
+"doi": "https://doi.org/10.1007/s10955-019-02337-w",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1007/s10955-019-02337-w",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S185067381",
+"display_name": "Journal of Statistical Physics",
+"issn_l": "0022-4715",
+"issn": [
+"0022-4715",
+"1572-9613"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-2"
+],
+"host_organization": "https://openalex.org/P4310319900",
+"host_organization_name": "Springer Science+Business Media",
+"host_organization_lineage": [
+"https://openalex.org/P4310319900",
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer Science+Business Media",
+"Springer Nature"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Statistical Physics",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W3004947607",
+"doi": "https://doi.org/10.1007/s10955-020-02650-9",
+"title": "Dynamics of a Particle Moving in a Two Dimensional Lorentz Lattice Gas",
+"publication_year": 2020,
+"primary_location": {
+"id": "doi:10.1007/s10955-020-02650-9",
+"doi": "https://doi.org/10.1007/s10955-020-02650-9",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1007/s10955-020-02650-9",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S185067381",
+"display_name": "Journal of Statistical Physics",
+"issn_l": "0022-4715",
+"issn": [
+"0022-4715",
+"1572-9613"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-2"
+],
+"host_organization": "https://openalex.org/P4310319900",
+"host_organization_name": "Springer Science+Business Media",
+"host_organization_lineage": [
+"https://openalex.org/P4310319900",
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer Science+Business Media",
+"Springer Nature"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Statistical Physics",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W2968862265",
+"doi": "https://doi.org/10.1088/1751-8121/ab661e",
+"title": "Multiparticle dynamics on the triangular lattice in interacting media",
+"publication_year": 2020,
+"primary_location": {
+"id": "doi:10.1088/1751-8121/ab661e",
+"doi": "https://doi.org/10.1088/1751-8121/ab661e",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1088/1751-8121/ab661e",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S79244937",
+"display_name": "Journal of Physics A Mathematical and Theoretical",
+"issn_l": "1751-8113",
+"issn": [
+"1751-8113",
+"1751-8121"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-class-a",
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-1",
+"vabb-shw"
+],
+"host_organization": "https://openalex.org/P4310311669",
+"host_organization_name": "Institute of Physics",
+"host_organization_lineage": [
+"https://openalex.org/P4310311669"
+],
+"host_organization_lineage_names": [
+"Institute of Physics"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Physics A: Mathematical and Theoretical",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W4312372343",
+"doi": "https://doi.org/10.1007/978-3-031-04458-8_7",
+"title": "Langton\u2019s Ant as an Elementary Turing Machine",
+"publication_year": 2022,
+"primary_location": {
+"id": "doi:10.1007/978-3-031-04458-8_7",
+"doi": "https://doi.org/10.1007/978-3-031-04458-8_7",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1007/978-3-031-04458-8_7",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S4210233994",
+"display_name": "Fundamental theories of physics",
+"issn_l": "0168-1222",
+"issn": [
+"0168-1222",
+"2365-6425"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"cwts-core",
+"poland-20"
+],
+"host_organization": "https://openalex.org/P4310319972",
+"host_organization_name": "Springer International Publishing",
+"host_organization_lineage": [
+"https://openalex.org/P4310319972",
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer International Publishing",
+"Springer Nature"
+],
+"type": "book series"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Fundamental Theories of Physics",
+"raw_type": "book-chapter"
+}
+},
+{
+"id": "https://openalex.org/W4282834941",
+"doi": "https://doi.org/10.1007/s10955-022-02942-2",
+"title": "Dynamics of a Single Particle Moving on a Random Lorentz Lattice-Gas",
+"publication_year": 2022,
+"primary_location": {
+"id": "doi:10.1007/s10955-022-02942-2",
+"doi": "https://doi.org/10.1007/s10955-022-02942-2",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1007/s10955-022-02942-2",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S185067381",
+"display_name": "Journal of Statistical Physics",
+"issn_l": "0022-4715",
+"issn": [
+"0022-4715",
+"1572-9613"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-2"
+],
+"host_organization": "https://openalex.org/P4310319900",
+"host_organization_name": "Springer Science+Business Media",
+"host_organization_lineage": [
+"https://openalex.org/P4310319900",
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer Science+Business Media",
+"Springer Nature"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Statistical Physics",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W1565400903",
+"doi": "https://doi.org/10.1007/3-540-44693-1_23",
+"title": "Generalized Langton\u2019s Ant: Dynamical Behavior and Complexity",
+"publication_year": 2001,
+"primary_location": {
+"id": "doi:10.1007/3-540-44693-1_23",
+"doi": "https://doi.org/10.1007/3-540-44693-1_23",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1007/3-540-44693-1_23",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S106296714",
+"display_name": "Lecture notes in computer science",
+"issn_l": "0302-9743",
+"issn": [
+"0302-9743",
+"1611-3349"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"cwts-core",
+"jufo-1",
+"ki-jl-1",
+"norway-1",
+"vabb-shw"
+],
+"host_organization": "https://openalex.org/P4310319900",
+"host_organization_name": "Springer Science+Business Media",
+"host_organization_lineage": [
+"https://openalex.org/P4310319900",
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer Science+Business Media",
+"Springer Nature"
+],
+"type": "book series"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Lecture Notes in Computer Science",
+"raw_type": "book-chapter"
+}
+},
+{
+"id": "https://openalex.org/W1535156244",
+"doi": "https://doi.org/10.1023/a:1010409913034",
+"title": "Localization and Propagation in Random Lattices",
+"publication_year": 2001,
+"primary_location": {
+"id": "doi:10.1023/a:1010409913034",
+"doi": "https://doi.org/10.1023/a:1010409913034",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1023/a:1010409913034",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S185067381",
+"display_name": "Journal of Statistical Physics",
+"issn_l": "0022-4715",
+"issn": [
+"0022-4715",
+"1572-9613"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-2"
+],
+"host_organization": "https://openalex.org/P4310319900",
+"host_organization_name": "Springer Science+Business Media",
+"host_organization_lineage": [
+"https://openalex.org/P4310319900",
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer Science+Business Media",
+"Springer Nature"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Statistical Physics",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W2089831463",
+"doi": "https://doi.org/10.1016/s0010-4655(01)00357-5",
+"title": "Spin scattering of a particle for periodic boundary conditions",
+"publication_year": 2001,
+"primary_location": {
+"id": "doi:10.1016/s0010-4655(01)00357-5",
+"doi": "https://doi.org/10.1016/s0010-4655(01)00357-5",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1016/s0010-4655(01)00357-5",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S142305363",
+"display_name": "Computer Physics Communications",
+"issn_l": "0010-4655",
+"issn": [
+"0010-4655",
+"1879-2944"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-1",
+"ki-jl-1",
+"norway-1",
+"poland-140",
+"russia-white-list-1",
+"vabb-shw"
+],
+"host_organization": "https://openalex.org/P4310320990",
+"host_organization_name": "Elsevier BV",
+"host_organization_lineage": [
+"https://openalex.org/P4310320990"
+],
+"host_organization_lineage_names": [
+"Elsevier BV"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Computer Physics Communications",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W2135125906",
+"doi": "https://doi.org/10.1016/s0166-218x(00)00334-6",
+"title": "Complexity of Langton's ant",
+"publication_year": 2002,
+"primary_location": {
+"id": "doi:10.1016/s0166-218x(00)00334-6",
+"doi": "https://doi.org/10.1016/s0166-218x(00)00334-6",
+"is_oa": true,
+"landing_page_url": "https://doi.org/10.1016/s0166-218x(00)00334-6",
+"pdf_url": "https://www.sciencedirect.com/science/article/pii/S0166218X00003346/pdf",
+"source": {
+"id": "https://openalex.org/S171741597",
+"display_name": "Discrete Applied Mathematics",
+"issn_l": "0166-218X",
+"issn": [
+"0166-218X",
+"1872-6771"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"ccf-c",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-70",
+"russia-white-list-3",
+"vabb-shw"
+],
+"host_organization": "https://openalex.org/P4310320990",
+"host_organization_name": "Elsevier BV",
+"host_organization_lineage": [
+"https://openalex.org/P4310320990"
+],
+"host_organization_lineage_names": [
+"Elsevier BV"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Discrete Applied Mathematics",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W30343342",
+"doi": "https://doi.org/10.1023/a:1019727111513",
+"title": "Walks in Rigid Environments: Continuous Limits",
+"publication_year": 2002,
+"primary_location": {
+"id": "doi:10.1023/a:1019727111513",
+"doi": "https://doi.org/10.1023/a:1019727111513",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1023/a:1019727111513",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S185067381",
+"display_name": "Journal of Statistical Physics",
+"issn_l": "0022-4715",
+"issn": [
+"0022-4715",
+"1572-9613"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-2"
+],
+"host_organization": "https://openalex.org/P4310319900",
+"host_organization_name": "Springer Science+Business Media",
+"host_organization_lineage": [
+"https://openalex.org/P4310319900",
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer Science+Business Media",
+"Springer Nature"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Statistical Physics",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W1581846186",
+"doi": "https://doi.org/10.1007/978-1-4471-0129-1_15",
+"title": "Lorentz Lattice Gases and Many-Dimensional Turing Machines",
+"publication_year": 2002,
+"primary_location": {
+"id": "doi:10.1007/978-1-4471-0129-1_15",
+"doi": "https://doi.org/10.1007/978-1-4471-0129-1_15",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1007/978-1-4471-0129-1_15",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S4306463937",
+"display_name": "Springer eBooks",
+"issn_l": null,
+"issn": null,
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": false,
+"is_suspected_hijacked": false,
+"listed_in": [],
+"host_organization": "https://openalex.org/P4310319965",
+"host_organization_name": "Springer Nature",
+"host_organization_lineage": [
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer Nature"
+],
+"type": "ebook platform"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Collision-Based Computing",
+"raw_type": "book-chapter"
+}
+},
+{
+"id": "https://openalex.org/W1975501455",
+"doi": "https://doi.org/10.1016/j.physd.2003.09.028",
+"title": "Deterministic walks in random environments",
+"publication_year": 2003,
+"primary_location": {
+"id": "doi:10.1016/j.physd.2003.09.028",
+"doi": "https://doi.org/10.1016/j.physd.2003.09.028",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1016/j.physd.2003.09.028",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S4210235043",
+"display_name": "Physica D Nonlinear Phenomena",
+"issn_l": "0167-2789",
+"issn": [
+"0167-2789",
+"1872-8022"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-class-a",
+"anvur-scientific",
+"cwts-core",
+"dongbi-c",
+"jufo-1",
+"norway-2",
+"poland-100",
+"russia-white-list-1"
+],
+"host_organization": "https://openalex.org/P4310320990",
+"host_organization_name": "Elsevier BV",
+"host_organization_lineage": [
+"https://openalex.org/P4310320990"
+],
+"host_organization_lineage_names": [
+"Elsevier BV"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Physica D: Nonlinear Phenomena",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W1575597423",
+"doi": "https://doi.org/10.1023/a:1024623827182",
+"title": "One-Dimensional Lorentz Gas with Rotating Scatterers: Exact Solutions",
+"publication_year": 2003,
+"primary_location": {
+"id": "doi:10.1023/a:1024623827182",
+"doi": "https://doi.org/10.1023/a:1024623827182",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1023/a:1024623827182",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S185067381",
+"display_name": "Journal of Statistical Physics",
+"issn_l": "0022-4715",
+"issn": [
+"0022-4715",
+"1572-9613"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-2"
+],
+"host_organization": "https://openalex.org/P4310319900",
+"host_organization_name": "Springer Science+Business Media",
+"host_organization_lineage": [
+"https://openalex.org/P4310319900",
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer Science+Business Media",
+"Springer Nature"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Statistical Physics",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W38593792",
+"doi": "https://doi.org/10.46298/dmtcs.2312",
+"title": "A symbolic projection of Langton's Ant",
+"publication_year": 2003,
+"primary_location": {
+"id": "doi:10.46298/dmtcs.2312",
+"doi": "https://doi.org/10.46298/dmtcs.2312",
+"is_oa": true,
+"landing_page_url": "https://doi.org/10.46298/dmtcs.2312",
+"pdf_url": "https://dmtcs.episciences.org/2312/pdf",
+"source": {
+"id": "https://openalex.org/S200334879",
+"display_name": "Discrete Mathematics & Theoretical Computer Science",
+"issn_l": "1365-8050",
+"issn": [
+"1365-8050",
+"1462-7264"
+],
+"is_oa": true,
+"is_in_doaj": true,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"ddh",
+"doaj",
+"dongbi-c",
+"jufo-1",
+"norway-1",
+"oarl",
+"poland-70",
+"russia-white-list-2"
+],
+"host_organization": "https://openalex.org/P4328141799",
+"host_organization_name": "French association",
+"host_organization_lineage": [
+"https://openalex.org/P4328141799"
+],
+"host_organization_lineage_names": [
+"French association"
+],
+"type": "journal"
+},
+"license": "cc-by",
+"license_id": "https://openalex.org/licenses/cc-by",
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Discrete Mathematics &amp; Theoretical Computer Science",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W2092327206",
+"doi": "https://doi.org/10.1016/s0304-3975(03)00278-0",
+"title": "Lorentz gas cellular automata on graphs",
+"publication_year": 2003,
+"primary_location": {
+"id": "doi:10.1016/s0304-3975(03)00278-0",
+"doi": "https://doi.org/10.1016/s0304-3975(03)00278-0",
+"is_oa": true,
+"landing_page_url": "https://doi.org/10.1016/s0304-3975(03)00278-0",
+"pdf_url": "https://www.sciencedirect.com/science/article/pii/S0304397503002780/pdf",
+"source": {
+"id": "https://openalex.org/S90727058",
+"display_name": "Theoretical Computer Science",
+"issn_l": "0304-3975",
+"issn": [
+"0304-3975",
+"1879-2294"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-class-a",
+"anvur-scientific",
+"ccf-b",
+"cwts-core",
+"dongbi-c",
+"jufo-2",
+"ki-jl-2",
+"norway-2",
+"poland-100",
+"russia-white-list-3",
+"vabb-shw"
+],
+"host_organization": "https://openalex.org/P4310320990",
+"host_organization_name": "Elsevier BV",
+"host_organization_lineage": [
+"https://openalex.org/P4310320990"
+],
+"host_organization_lineage_names": [
+"Elsevier BV"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Theoretical Computer Science",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W2061291502",
+"doi": "https://doi.org/10.1016/j.tcs.2004.03.012",
+"title": "Dynamics of a class of ants on a one-dimensional lattice",
+"publication_year": 2004,
+"primary_location": {
+"id": "doi:10.1016/j.tcs.2004.03.012",
+"doi": "https://doi.org/10.1016/j.tcs.2004.03.012",
+"is_oa": true,
+"landing_page_url": "https://doi.org/10.1016/j.tcs.2004.03.012",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S90727058",
+"display_name": "Theoretical Computer Science",
+"issn_l": "0304-3975",
+"issn": [
+"0304-3975",
+"1879-2294"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-class-a",
+"anvur-scientific",
+"ccf-b",
+"cwts-core",
+"dongbi-c",
+"jufo-2",
+"ki-jl-2",
+"norway-2",
+"poland-100",
+"russia-white-list-3",
+"vabb-shw"
+],
+"host_organization": "https://openalex.org/P4310320990",
+"host_organization_name": "Elsevier BV",
+"host_organization_lineage": [
+"https://openalex.org/P4310320990"
+],
+"host_organization_lineage_names": [
+"Elsevier BV"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Theoretical Computer Science",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W1966592838",
+"doi": "https://doi.org/10.1007/s00220-007-0312-5",
+"title": "Extended Systems with Deterministic Local Dynamics and Random Jumps",
+"publication_year": 2007,
+"primary_location": {
+"id": "doi:10.1007/s00220-007-0312-5",
+"doi": "https://doi.org/10.1007/s00220-007-0312-5",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1007/s00220-007-0312-5",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S100601982",
+"display_name": "Communications in Mathematical Physics",
+"issn_l": "0010-3616",
+"issn": [
+"0010-3616",
+"1432-0916"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-a",
+"jufo-3",
+"norway-2",
+"poland-140",
+"russia-white-list-1"
+],
+"host_organization": "https://openalex.org/P4310319900",
+"host_organization_name": "Springer Science+Business Media",
+"host_organization_lineage": [
+"https://openalex.org/P4310319900",
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer Science+Business Media",
+"Springer Nature"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Communications in Mathematical Physics",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W2003893750",
+"doi": "https://doi.org/10.1209/0295-5075/83/20001",
+"title": "Intricate dynamics of a deterministic walk confined in a strip",
+"publication_year": 2008,
+"primary_location": {
+"id": "doi:10.1209/0295-5075/83/20001",
+"doi": "https://doi.org/10.1209/0295-5075/83/20001",
+"is_oa": true,
+"landing_page_url": "https://doi.org/10.1209/0295-5075/83/20001",
+"pdf_url": "https://iopscience.iop.org/article/10.1209/0295-5075/83/20001/pdf",
+"source": {
+"id": "https://openalex.org/S161185981",
+"display_name": "Europhysics Letters (EPL)",
+"issn_l": "0295-5075",
+"issn": [
+"0295-5075",
+"1286-4854"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-c",
+"jufo-1",
+"norway-1",
+"poland-70",
+"russia-white-list-2"
+],
+"host_organization": "https://openalex.org/P4310311669",
+"host_organization_name": "Institute of Physics",
+"host_organization_lineage": [
+"https://openalex.org/P4310311669"
+],
+"host_organization_lineage_names": [
+"Institute of Physics"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "EPL (Europhysics Letters)",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W1973194351",
+"doi": "https://doi.org/10.1088/1751-8113/41/40/405101",
+"title": "Langton's flies",
+"publication_year": 2008,
+"primary_location": {
+"id": "doi:10.1088/1751-8113/41/40/405101",
+"doi": "https://doi.org/10.1088/1751-8113/41/40/405101",
+"is_oa": true,
+"landing_page_url": "https://doi.org/10.1088/1751-8113/41/40/405101",
+"pdf_url": "https://iopscience.iop.org/article/10.1088/1751-8113/41/40/405101/pdf",
+"source": {
+"id": "https://openalex.org/S79244937",
+"display_name": "Journal of Physics A Mathematical and Theoretical",
+"issn_l": "1751-8113",
+"issn": [
+"1751-8113",
+"1751-8121"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-class-a",
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-1",
+"vabb-shw"
+],
+"host_organization": "https://openalex.org/P4310311669",
+"host_organization_name": "Institute of Physics",
+"host_organization_lineage": [
+"https://openalex.org/P4310311669"
+],
+"host_organization_lineage_names": [
+"Institute of Physics"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Physics A: Mathematical and Theoretical",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W2130020788",
+"doi": null,
+"title": "SOME PROBLEMS IN THE THEORY OF OPEN DYNAMICAL SYSTEMS AND DETERMINISTIC WALKS IN RANDOM ENVIRONMENTS.",
+"publication_year": 2008,
+"primary_location": {
+"id": "pmh:oai:smartech.gatech.edu:1853/26549",
+"doi": null,
+"is_oa": false,
+"landing_page_url": "http://hdl.handle.net/1853/26549",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S4377196313",
+"display_name": "SMARTech Repository (Georgia Institute of Technology)",
+"issn_l": null,
+"issn": null,
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": false,
+"is_suspected_hijacked": false,
+"listed_in": [],
+"host_organization": "https://openalex.org/I130701444",
+"host_organization_name": "Georgia Institute of Technology",
+"host_organization_lineage": [
+"https://openalex.org/I130701444"
+],
+"host_organization_lineage_names": [],
+"type": "repository"
+},
+"license": null,
+"license_id": null,
+"version": "submittedVersion",
+"is_accepted": false,
+"is_published": false,
+"raw_source_name": "",
+"raw_type": "Dissertation"
+}
+},
+{
+"id": "https://openalex.org/W2032418793",
+"doi": "https://doi.org/10.1007/s10955-009-9783-4",
+"title": "Superdiffusive Heat Transport in a Class of Deterministic One-dimensional Many-Particle Lorentz Gases",
+"publication_year": 2009,
+"primary_location": {
+"id": "doi:10.1007/s10955-009-9783-4",
+"doi": "https://doi.org/10.1007/s10955-009-9783-4",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1007/s10955-009-9783-4",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S185067381",
+"display_name": "Journal of Statistical Physics",
+"issn_l": "0022-4715",
+"issn": [
+"0022-4715",
+"1572-9613"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-2"
+],
+"host_organization": "https://openalex.org/P4310319900",
+"host_organization_name": "Springer Science+Business Media",
+"host_organization_lineage": [
+"https://openalex.org/P4310319900",
+"https://openalex.org/P4310319965"
+],
+"host_organization_lineage_names": [
+"Springer Science+Business Media",
+"Springer Nature"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Journal of Statistical Physics",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W3112098288",
+"doi": "https://doi.org/10.3390/a13120344",
+"title": "Hardness of Approximation for Langton\u2019s Ant on a Twisted Torus",
+"publication_year": 2020,
+"primary_location": {
+"id": "doi:10.3390/a13120344",
+"doi": "https://doi.org/10.3390/a13120344",
+"is_oa": true,
+"landing_page_url": "https://doi.org/10.3390/a13120344",
+"pdf_url": "https://www.mdpi.com/1999-4893/13/12/344/pdf?version=1608298351",
+"source": {
+"id": "https://openalex.org/S190629608",
+"display_name": "Algorithms",
+"issn_l": "1999-4893",
+"issn": [
+"1999-4893"
+],
+"is_oa": true,
+"is_in_doaj": true,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"cwts-core",
+"doaj",
+"jufo-1",
+"norway-1",
+"poland-40",
+"russia-white-list-2",
+"vabb-shw"
+],
+"host_organization": "https://openalex.org/P4310310987",
+"host_organization_name": "Multidisciplinary Digital Publishing Institute",
+"host_organization_lineage": [
+"https://openalex.org/P4310310987"
+],
+"host_organization_lineage_names": [
+"Multidisciplinary Digital Publishing Institute"
+],
+"type": "journal"
+},
+"license": "cc-by",
+"license_id": "https://openalex.org/licenses/cc-by",
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Algorithms",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W4410980410",
+"doi": "https://doi.org/10.1098/rspa.2024.0985",
+"title": "Enhanced Langton's ant model: exploring criticality and phase transitions in artificial life systems",
+"publication_year": 2025,
+"primary_location": {
+"id": "doi:10.1098/rspa.2024.0985",
+"doi": "https://doi.org/10.1098/rspa.2024.0985",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1098/rspa.2024.0985",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S3006183880",
+"display_name": "Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences",
+"issn_l": "1364-5021",
+"issn": [
+"1364-5021",
+"1471-2946"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"norway-1",
+"poland-100",
+"russia-white-list-1",
+"vabb-shw"
+],
+"host_organization": "https://openalex.org/P4310319787",
+"host_organization_name": "Royal Society",
+"host_organization_lineage": [
+"https://openalex.org/P4310319787"
+],
+"host_organization_lineage_names": [
+"Royal Society"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W7166119078",
+"doi": "https://doi.org/10.4230/lipics.mfcs.2026.49",
+"title": "How Long Can The Escaping Ant Be Confined?",
+"publication_year": 2026,
+"primary_location": {
+"id": "pmh:oai:drops-oai.dagstuhl.de:27430",
+"doi": null,
+"is_oa": true,
+"landing_page_url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.MFCS.2026.49",
+"pdf_url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol386-mfcs2026/LIPIcs.MFCS.2026.49/LIPIcs.MFCS.2026.49.pdf",
+"source": {
+"id": "https://openalex.org/S4377196569",
+"display_name": "DROPS (Schloss Dagstuhl \u2013 Leibniz Center for Informatics)",
+"issn_l": null,
+"issn": null,
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": false,
+"is_suspected_hijacked": false,
+"listed_in": [],
+"host_organization": "https://openalex.org/I2799853480",
+"host_organization_name": "Schloss Dagstuhl \u2013 Leibniz Center for Informatics",
+"host_organization_lineage": [
+"https://openalex.org/I2799853480"
+],
+"host_organization_lineage_names": [],
+"type": "repository"
+},
+"license": "cc-by",
+"license_id": "https://openalex.org/licenses/cc-by",
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": null,
+"raw_type": "InProceedings"
+}
+},
+{
+"id": "https://openalex.org/W2582333452",
+"doi": "https://doi.org/10.1103/physreve.95.012139",
+"title": "Minimal model for anomalous diffusion",
+"publication_year": 2017,
+"primary_location": {
+"id": "doi:10.1103/physreve.95.012139",
+"doi": "https://doi.org/10.1103/physreve.95.012139",
+"is_oa": false,
+"landing_page_url": "https://doi.org/10.1103/physreve.95.012139",
+"pdf_url": null,
+"source": {
+"id": "https://openalex.org/S4210235286",
+"display_name": "Physical review. E",
+"issn_l": "2470-0045",
+"issn": [
+"2470-0045",
+"2470-0053",
+"2470-0061"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-2",
+"ki-jl-1",
+"medline",
+"norway-1",
+"poland-140",
+"russia-white-list-1",
+"vabb-shw"
+],
+"host_organization": "https://openalex.org/P4310320261",
+"host_organization_name": "American Physical Society",
+"host_organization_lineage": [
+"https://openalex.org/P4310320261"
+],
+"host_organization_lineage_names": [
+"American Physical Society"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "publishedVersion",
+"is_accepted": true,
+"is_published": true,
+"raw_source_name": "Physical Review E",
+"raw_type": "journal-article"
+}
+},
+{
+"id": "https://openalex.org/W2759238140",
+"doi": "https://doi.org/10.1016/j.physa.2017.08.146",
+"title": "Normal and anomalous diffusion in fluctuations of dust concentration nearby emission source",
+"publication_year": 2017,
+"primary_location": {
+"id": "doi:10.1016/j.physa.2017.08.146",
+"doi": "https://doi.org/10.1016/j.physa.2017.08.146",
+"is_oa": true,
+"landing_page_url": "https://doi.org/10.1016/j.physa.2017.08.146",
+"pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S0378437117308865",
+"source": {
+"id": "https://openalex.org/S24688465",
+"display_name": "Physica A Statistical Mechanics and its Applications",
+"issn_l": "0378-4371",
+"issn": [
+"0378-4371",
+"1873-2119"
+],
+"is_oa": false,
+"is_in_doaj": false,
+"is_core": true,
+"is_suspected_hijacked": false,
+"listed_in": [
+"anvur-class-a",
+"anvur-scientific",
+"cwts-core",
+"dongbi-b",
+"jufo-1",
+"ki-jl-1",
+"norway-1",
+"poland-70",
+"russia-white-list-1",
+"vabb-shw"
+],
+"host_organization": "https://openalex.org/P4310320990",
+"host_organization_name": "Elsevier BV",
+"host_organization_lineage": [
+"https://openalex.org/P4310320990"
+],
+"host_organization_lineage_names": [
+"Elsevier BV"
+],
+"type": "journal"
+},
+"license": null,
+"license_id": null,
+"version": "acceptedVersion",
+"is_accepted": true,
+"is_published": false,
+"raw_source_name": "Physica A: Statistical Mechanics and its Applications",
+"raw_type": "journal-article"
+}
+}
+]
