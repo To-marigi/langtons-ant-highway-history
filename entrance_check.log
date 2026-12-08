@@ -1,0 +1,62 @@
+== words ==
+OK   W (appendix) is a cyclic phase of the simulated standard word
+OK   B has length 102, B0 = R
+OK   A = L B75..B101 (length 28)
+OK   A is a cyclic phase of U
+OK   A: displacement (0, -4), heading change 0 (paper (0,-4), h=0)
+OK   B: displacement (1, 11), heading change 2 (paper (1,11), h=2)
+OK   A^3 and B are themselves feasible
+== Lemma 1: B A^n B A^m B infeasible ==
+OK   A has -3 <= x <= 0
+OK   A column x=0 list [(0, 0, 'L'), (7, -1, 'R'), (8, -2, 'R'), (15, -3, 'L'), (16, -2, 'L'), (27, -5, 'L')]
+OK   B visits (0,2): [(32, 'R')]
+OK   B visits at x=0 have y <= 2
+OK   B visits (1,9): [(82, 'R'), (90, 'L')]
+OK   B visits (1,4): [(45, 'L'), (53, 'R')]
+OK   B visits (1,8): [(73, 'L'), (81, 'R')]
+OK   B max height on x=1 is 12
+OK   every B A^n B A^m B infeasible for 0<=n,m<=80 (6561 words, 5s)
+OK   the paper's conflict (cell, earlier, later) is a consecutive R/R pair for all 0<=n,m<=80
+OK   block boundary poses (0,0)N; (1,11)S; (1,11+4n)S; (0,4n)N; (0,4(n-m))N for n,m<6
+== Sec 3.2: label-preserving homomorphism H -> two-loop graph ==
+OK   found the 366-vertex component H
+OK   H has 370 internal edges (paper 370)
+OK   label-preserving homomorphisms found: 1 (labels = appended letter)
+OK   image covers all 103 edges of the two-loop graph (103)
+== Lemma 2: L - 12 b_j(L) <= 5 for all L (24-mode T) ==
+OK   T restores heading, drift (0, -2)
+OK   T^4 passes per-cell alternation
+OK   every phase reaches the 24-periodic regime of first reads within the horizon (all-length argument)
+OK   first-L read times and per-phase maxima equal the Appendix C table for all 24 phases (horizon 1440)
+OK   max over phases and L of L - 12 b_j(L) = 5 (paper 5)
+ALL OK
+(a) distinct failed legal words (l>=104): 205
+    fate counts (runs): {'can-reach:W,H': 9187, 'no-149-extension': 858, 'W': 355, 'acyc-dead': 51}
+    fate by read type: {0: {'no-149-extension': 2}, 1: {'no-149-extension': 429, 'acyc-dead': 51}, 2: {'can-reach:W,H': 9187, 'W': 355, 'no-149-extension': 427}}
+(b) longest common factor with W^inf / T^inf / A^inf / B (letters)
+  p=0.996 n= 81153 LLRLLRRRRLLRLLRRRRLLRRRRLLRLRR entr W29 T28 A7 | modal failed (176): W175 T28 A38 B59
+  p=0.999 n= 39124 LRLLRLRLLRRRRLLRLLRRRRLLRRRRLL entr W30 T25 A7 | modal failed (180): W180 T27 A38 B59
+  p=0.999 n= 21854 RLRLLRRRRLLRLLRRRRLLRRRRLLRLRR entr W30 T27 A7 | modal failed (176): W176 T27 A38 B59
+  p=0.997 n= 15339 LRLRLLRRRRLLRLLRRRRLLRRRRLLRLR entr W30 T27 A7 | modal failed (121): W121 T27 A38 B59
+  p=0.999 n= 15305 RLLRLRLLRRRRLLRLLRRRRLLRRRRLLR entr W30 T26 A7 | modal failed (179): W179 T27 A38 B59
+  p=0.958 n= 10000 RRLLRLLRRRRLLRRRRLLRLLRRRRLLRL entr W21 T30 A7 | modal failed (119): W78 T30 A47 B47
+  p=0.061 n=  8252 RLRLLRRRRLLRRRRLLRLLRRRRLLRLLR entr W19 T29 A7 | modal failed (115): W99 T42 A38 B45
+  p=0.996 n=  4908 LRLRRRRLRLLLLRRRRLRRLRRRRLLLLR entr W30 T7 A30 | modal failed (255): W255 T27 A38 B59
+  p=0.997 n=  3568 RLRRRRLRLLLLRRRRLRRLRRRRLLLLRL entr W30 T7 A30 | modal failed (134): W134 T27 A36 B59
+  p=0.998 n=  2621 LLRLLRLRLLRRRRLLRLLRRRRLLRRRRL entr W30 T24 A7 | modal failed (181): W181 T27 A38 B59
+  p=0.999 n=  2612 RLLRLLRLRLLRRRRLLRLLRRRRLLRRRR entr W30 T23 A7 | modal failed (126): W126 T27 A38 B59
+  p=0.998 n=  1631 RRLLRLLRRRRLLRLLRRRRLLRRRRLLRL entr W27 T30 A7 | modal failed (122): W119 T30 A38 B59
+  p=0.994 n=  1227 RLLRLLRRRRLLRLLRRRRLLRRRRLLRLR entr W28 T29 A7 | modal failed (177): W175 T29 A38 B59
+  p=0.024 n=   664 LRLRLLRRRRLLRRRRLLRLLRRRRLLRLL entr W19 T28 A7 | modal failed (116): W99 T42 A38 B45
+  p=0.992 n=   476 LLRLLRRRRLLRLRRRRLRLLLLRRRRLRR entr W28 T13 A21 | modal failed (119): W117 T27 A38 B59
+  p=0.000 n=   395 LLRLLRRRRLLRRRRLLRLLRRRRLLRLLR entr W19 T30 A7 | modal failed (115): W99 T43 A38 B45
+  p=0.978 n=   269 LRLLLLRRRRLRRLRRRRLLLLRLRRRRLR entr W30 T7 A30 | modal failed (190): W190 T27 A38 B59
+  p=0.013 n=   236 RLLRLRLLRRRRLLRRRRLLRLLRRRRLLR entr W19 T26 A7 | modal failed (118): W99 T42 A38 B45
+  p=0.000 n=   206 LLRLLRRRRLLRRRRLLRLLRRRRLLRLRR entr W19 T28 A7 | modal failed (115): W76 T28 A47 B47
+  p=0.988 n=   162 LLRLRLLRRRRLLRLLRRRRLLRRRRLLRL entr W30 T27 A7 | modal failed (178): W178 T27 A38 B59
+  p=0.007 n=   153 LLRLRLLRRRRLLRRRRLLRLLRRRRLLRL entr W19 T27 A7 | modal failed (116): W98 T42 A38 B45
+  p=0.000 n=   122 LRLLRLRLLRRRRLLRRRRLLRLLRRRRLL entr W18 T25 A7 | modal failed (118): W75 T27 A47 B47
+  p=0.014 n=    69 RLRLLRRRRLLRRRRLLRLLRRRRLLRLRR entr W19 T27 A7 | modal failed (117): W78 T27 A47 B47
+  p=0.000 n=    61 LRLRLLRRRRLLRRRRLLRLLRRRRLLRLR entr W19 T27 A7 | modal failed (115): W75 T27 A47 B47
+(c) s5 join: orbits with mismatched length lists 0
+    (s5 type, entrance class) counts: {('nonhw', 'bad'): 9573, ('nonhw', 'good'): 413, ('hw', 'good'): 455, ('hw', 'other'): 2, ('nonhw', 'other'): 6, ('hw', 'bad'): 2}

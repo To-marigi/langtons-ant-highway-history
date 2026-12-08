@@ -15,7 +15,7 @@ def succ_words(cfgs, Ts, lastv, legal, G, out):
         rec = np.zeros((1, 3), np.int64); nr = np.zeros(1, np.int64)
         tt = np.zeros(400000, np.uint8)
         for i in range(ch, M, NCH):
-            one(cfgs[i], Ts[i], legal, G, g, vis, lastt, cnt, fl, rec, nr, tt, lastv[i] + 40)
+            one(cfgs[i], Ts[i], legal, G, g, vis, lastt, cnt, fl, rec, nr, tt, lastv[i] + 40, np.zeros((2, 4, 4096), np.int64))
             for j in range(48): out[i, j] = tt[lastv[i] - 8 + j]
 
 if __name__ == "__main__":

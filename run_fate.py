@@ -12,6 +12,7 @@ Pass 1 (per step inside every run, l < LMAX, steps t < T+300):
                by the word itself (feasibility = alternation),
     2 old    : visited before the run's word started (debris / earlier trail).
   cnt[l, type] steps, fail[l, type] steps whose window was illegal (= run ends at length l).
+  age[legal?0:1, band, age] for 'old' reads; bands l<2, 2<=l<100, 100<=l<113, l>=113.
   Failed runs with l >= LREC are listed (orbit, t_fail, l) for pass 2.
 Pass 2: the words of those failed runs (legal part + the illegal letter) are extracted.
 Analysis (Python): distinct words; Ke graph class (depth 150) of the last 149 legal letters when
@@ -23,11 +24,12 @@ import numpy as np
 from numba import njit, prange
 from ke_cert import standard_word, code, enumerate_words, graph, sccs, reach_to
 
-LMAX = 4096; LREC = 100; CAPR = 16; NCH = 256
+LMAX = 4096; LREC = 100; CAPR = 16; NCH = 256; AMAX = 4096
+# age of an 'old' read = (lastv-8) - (time of its last read); bin AMAX-1 = initial black never read
 
 
 @njit(cache=True)
-def one(cfg, T, legal, G, g, vis, lastt, cnt, fail, rec, nrec, tturn, tf_want):
+def one(cfg, T, legal, G, g, vis, lastt, cnt, fail, rec, nrec, tturn, tf_want, age):
     """If tf_want >= 0: only record turns into tturn up to tf_want and return (pass 2)."""
     o = G // 2
     g[:, :] = 0; vis[:, :] = 0; lastt[:, :] = -1
@@ -47,6 +49,10 @@ def one(cfg, T, legal, G, g, vis, lastt, cnt, fail, rec, nrec, tturn, tf_want):
             ty = 1
         else:
             ty = 2
+        if ty == 2:
+            ag = AMAX - 1 if lt < 0 else min((lastv - 8) - lt, AMAX - 2)
+        else:
+            ag = -1
         c = g[o + y, o + x]
         tr = 1 if c == 0 else 0
         if tf_want >= 0:
@@ -59,6 +65,9 @@ def one(cfg, T, legal, G, g, vis, lastt, cnt, fail, rec, nrec, tturn, tf_want):
             l = t - lastv - 1
             li = l if l < LMAX else LMAX - 1
             cnt[li, ty] += 1
+            if ag >= 0:
+                band = 0 if l < 2 else (1 if l < 100 else (2 if l < 113 else 3))
+                age[0 if legal[cd] else 1, band, ag] += 1
             if not legal[cd]:
                 fail[li, ty] += 1
                 if l >= LREC:
@@ -74,13 +83,13 @@ def one(cfg, T, legal, G, g, vis, lastt, cnt, fail, rec, nrec, tturn, tf_want):
 
 
 @njit(parallel=True, cache=True)
-def pass1(cfgs, Ts, legal, G, cnt_ch, fail_ch, rec, nrec, bad):
+def pass1(cfgs, Ts, legal, G, cnt_ch, fail_ch, rec, nrec, bad, age_ch):
     M = cfgs.size
     for ch in prange(NCH):
         g = np.zeros((G, G), np.uint8); vis = np.zeros((G, G), np.uint8)
         lastt = np.full((G, G), -1, np.int64); tt = np.zeros(1, np.uint8)
         for i in range(ch, M, NCH):
-            r = one(cfgs[i], Ts[i], legal, G, g, vis, lastt, cnt_ch[ch], fail_ch[ch], rec[i], nrec[i], tt, -1)
+            r = one(cfgs[i], Ts[i], legal, G, g, vis, lastt, cnt_ch[ch], fail_ch[ch], rec[i], nrec[i], tt, -1, age_ch[ch])
             if r < 0: bad[i] = 1
 
 
@@ -90,8 +99,8 @@ def pass2(cfg, T, legal, G, tf):
     lastt = np.full((G, G), -1, np.int64)
     cnt = np.zeros((1, 3), np.int64); fl = np.zeros((1, 3), np.int64)
     rec = np.zeros((1, 3), np.int64); nr = np.zeros(1, np.int64)
-    tt = np.zeros(tf + 1, np.uint8)
-    one(cfg, T, legal, G, g, vis, lastt, cnt, fl, rec, nr, tt, tf)
+    tt = np.zeros(tf + 1, np.uint8); age = np.zeros((2, 4, AMAX), np.int64)
+    one(cfg, T, legal, G, g, vis, lastt, cnt, fl, rec, nr, tt, tf, age)
     return tt
 
 
@@ -164,9 +173,10 @@ if __name__ == "__main__":
     Ts = T[cf]
     cnt_ch = np.zeros((NCH, LMAX, 3), np.int64); fail_ch = np.zeros((NCH, LMAX, 3), np.int64)
     rec = np.zeros((M, CAPR, 3), np.int64); nrec = np.zeros((M, 1), np.int64); bad = np.zeros(M, np.int64)
+    age_ch = np.zeros((NCH, 2, 4, AMAX), np.int64)
     t0 = time.time()
-    pass1(cf, Ts, legal, 1024, cnt_ch, fail_ch, rec, nrec, bad)
-    cnt = cnt_ch.sum(0); fail = fail_ch.sum(0)
+    pass1(cf, Ts, legal, 1024, cnt_ch, fail_ch, rec, nrec, bad, age_ch)
+    cnt = cnt_ch.sum(0); fail = fail_ch.sum(0); age = age_ch.sum(0)
     print(f"pass1 {M} orbits {time.time()-t0:.0f}s; edge {int(bad.sum())}; rec overflow {int((nrec[:,0]>CAPR).sum())}", flush=True)
 
     # pass 2: words of failed runs with l >= LREC
@@ -205,6 +215,6 @@ if __name__ == "__main__":
         out.append(dict(orbit=i, cfg=int(cf[i]), T=int(Ts[i]), t_fail=tf, l=l, read_type=ty,
                         ke_class=c149, ext=e, doom_len=doom, word=w))
     print(f"analysis {time.time()-t0:.0f}s", flush=True)
-    np.savez_compressed(f"run_fate_{M}.npz", cnt=cnt, fail=fail, bad=bad, nrec=nrec[:, 0])
+    np.savez_compressed(f"run_fate_{M}.npz", cnt=cnt, fail=fail, bad=bad, nrec=nrec[:, 0], age=age)
     with open(f"run_fate_{M}_failed.jsonl", "w", encoding="utf-8") as f:
         for r in out: f.write(json.dumps(r) + "\n")
