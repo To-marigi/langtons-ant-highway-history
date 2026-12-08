@@ -14,3 +14,4 @@ attempts_*.npz
 # regenerable exploratory output (python run_fate.py, 90 s)
 run_fate_*_failed.jsonl
 seed_census_*.npz
+fate_confirm_raw_*.npz
