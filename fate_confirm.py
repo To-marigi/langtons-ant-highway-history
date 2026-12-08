@@ -23,6 +23,8 @@ CUTS = np.array([8, 4, 13, 18], np.int64); NC = 4
 EDGES = np.array([1000, 1500, 2000, 2500, 3000, 4000, 6000], np.int64); NB = 6
 LMAX = 4096; AMAX = 4096; CAPR = 8; NCH = 256
 SEED = 20261214; M_RUN = 1_000_000; CHUNK = 100_000; RAW = "fate_confirm_raw"
+# v2 (2026-12-08): negative D (failing cell last read after the run start) is binned separately in r3n;
+# in v1 a negative D indexed r3d from its end (D = -19 appeared as 4077). Verdict quantities are unaffected.
 
 
 @njit(cache=True)
@@ -44,7 +46,7 @@ def member(code, arr):
 
 
 @njit(cache=True)
-def one(cfg, T, legal, good, known, G, g, lastt, rec, nrec, orb, tot, cnt, fail, age, r2, r3a, r3d):
+def one(cfg, T, legal, good, known, G, g, lastt, rec, nrec, orb, tot, cnt, fail, age, r2, r3a, r3d, r3n):
     """orb[b, 0..2] = exposure, good births at 22, good reached 114 (per A-bin);
     tot = [births22 all, reached114 all, cov22 unknown, cov114 unknown, edge flag]"""
     o = G // 2
@@ -110,7 +112,9 @@ def one(cfg, T, legal, good, known, G, g, lastt, rec, nrec, orb, tot, cnt, fail,
                         if lt < 0: r3a[j, AMAX - 1] += 1
                         elif lt < lastv - CUTS[j]: r3a[j, min(lastv - CUTS[j] - lt, AMAX - 2)] += 1
                         else: r3a[j, 0] += 1          # bin 0 = self read under this cut
-                    r3d[AMAX - 1 if lt < 0 else min(lastv - lt, AMAX - 2)] += 1
+                    if lt < 0: r3d[AMAX - 1] += 1
+                    elif lastv - lt < 0: r3n[min(lt - lastv, 255)] += 1   # read after the run start (self)
+                    else: r3d[min(lastv - lt, AMAX - 2)] += 1
                 if l >= 100:
                     if nrec[0] < CAPR - 1:
                         r = nrec[0]; rec[r, 0] = l; rec[r, 1] = a_birth
@@ -125,12 +129,12 @@ def one(cfg, T, legal, good, known, G, g, lastt, rec, nrec, orb, tot, cnt, fail,
 
 
 @njit(parallel=True, cache=True)
-def batch(cfgs, Ts, legal, good, known, G, rec, nrec, orb, tot, cnt_ch, fail_ch, age_ch, r2_ch, r3a_ch, r3d_ch):
+def batch(cfgs, Ts, legal, good, known, G, rec, nrec, orb, tot, cnt_ch, fail_ch, age_ch, r2_ch, r3a_ch, r3d_ch, r3n_ch):
     for ch in prange(NCH):
         g = np.zeros((G, G), np.uint8); lastt = np.full((G, G), -1, np.int64)
         for i in range(ch, cfgs.size, NCH):
             one(cfgs[i], Ts[i], legal, good, known, G, g, lastt, rec[i], nrec[i], orb[i], tot[i],
-                cnt_ch[ch], fail_ch[ch], age_ch[ch], r2_ch[ch], r3a_ch[ch], r3d_ch[ch])
+                cnt_ch[ch], fail_ch[ch], age_ch[ch], r2_ch[ch], r3a_ch[ch], r3d_ch[ch], r3n_ch[ch])
 
 
 def tables():
@@ -156,10 +160,10 @@ def simulate(cf, Ts, legal, good, known):
     orb = np.zeros((M, NB, 3), np.int64); tot = np.zeros((M, 5), np.int64)
     cnt = np.zeros((NCH, LMAX, 3), np.int64); fail = np.zeros((NCH, LMAX, 3), np.int64)
     age = np.zeros((NCH, 2, 4, AMAX), np.int64); r2 = np.zeros((NCH, NC, 3), np.int64)
-    r3a = np.zeros((NCH, NC, AMAX), np.int64); r3d = np.zeros((NCH, AMAX), np.int64)
-    batch(cf, Ts, legal, good, known, 1024, rec, nrec, orb, tot, cnt, fail, age, r2, r3a, r3d)
+    r3a = np.zeros((NCH, NC, AMAX), np.int64); r3d = np.zeros((NCH, AMAX), np.int64); r3n = np.zeros((NCH, 256), np.int64)
+    batch(cf, Ts, legal, good, known, 1024, rec, nrec, orb, tot, cnt, fail, age, r2, r3a, r3d, r3n)
     return dict(rec=rec, nrec=nrec[:, 0], orb=orb, tot=tot, cnt=cnt.sum(0), fail=fail.sum(0), age=age.sum(0),
-                r2=r2.sum(0), r3a=r3a.sum(0), r3d=r3d.sum(0))
+                r2=r2.sum(0), r3a=r3a.sum(0), r3d=r3d.sum(0), r3n=r3n.sum(0))
 
 
 def summarize(z, fam, good, bad, known, nboot=1000, seed=1):
@@ -231,6 +235,12 @@ def summarize(z, fam, good, bad, known, nboot=1000, seed=1):
                                     old=float(r2[j, 2] / r2[j].sum())) for j in range(NC)]
     r3a = z["r3a"]; r3d = z["r3d"]
     def top(hh, k=5): n = hh.sum(); idx = np.argsort(hh)[::-1][:k]; return [(int(i), round(float(hh[i] / n), 3)) for i in idx]
+    r3n = z["r3n"]; ntot = r3d.sum() + r3n.sum()
+    res["R3_D"] = dict(total=int(ntot), never_read=int(r3d[AMAX - 1]), cap_ge_4094=int(r3d[AMAX - 2]),
+                       D13_share=float(r3d[13] / ntot), D_0_20_share=float(r3d[:21].sum() / ntot),
+                       negative_share=float(r3n.sum() / ntot),
+                       negative_top=[(-int(i), round(float(r3n[i] / ntot), 4)) for i in np.argsort(r3n)[::-1][:5] if r3n[i]],
+                       positive_top=[(int(i), round(float(r3d[i] / ntot), 4)) for i in np.argsort(r3d[:AMAX - 2])[::-1][:5]])
     res["R3"] = dict(age_by_cut=[dict(cut=int(CUTS[j]), self_share=float(r3a[j, 0] / r3a[j].sum()), top_ages=top(r3a[j]))
                                  for j in range(NC)], D_top=top(r3d), D_le_20=float(r3d[:21].sum() / r3d.sum()))
     return res
@@ -248,8 +258,8 @@ def check():
     print("H1 pooled", res["H1"], "\nH2 pooled", res["H2"])
     print("expected (s11): G 199361/200249 = 0.9956, B 527/10158 = 0.0519, births22 6374066, reached114 200459, fail>=104 10451")
     print("H3 (code check, s5 sample; no verdict):", json.dumps({k: res["H3"][k] for k in ("b_r", "b_n", "b_P", "S_P", "S_P_ci")}))
-    print("coverage", res["coverage"]); print("R1", res["R1"]); print("R2", res["R2"]); print("R3", res["R3"])
-    json.dump(res, open("fate_confirm_check.json", "w", encoding="utf-8"), indent=1, default=float)
+    print("coverage", res["coverage"]); print("R1", res["R1"]); print("R2", res["R2"]); print("R3", res["R3"]); print("R3_D", res["R3_D"])
+    json.dump(res, open(f"fate_confirm_check{VER}.json", "w", encoding="utf-8"), indent=1, default=float)
 
 
 def run():
@@ -261,25 +271,27 @@ def run():
     cand = np.nonzero(~badf[fam_all])[0]
     cf = np.random.default_rng(SEED).choice(cand, M_RUN, replace=False).astype(np.int64)
     print(f"candidates {cand.size}, excluded families {int(badf.sum())}", flush=True)
-    keys = ("rec", "nrec", "orb", "tot", "cnt", "fail", "age", "r2", "r3a", "r3d")
+    keys = ("rec", "nrec", "orb", "tot", "cnt", "fail", "age", "r2", "r3a", "r3d", "r3n")
     for s in range(0, M_RUN, CHUNK):
-        fn = f"{RAW}_{s // CHUNK}.npz"
+        fn = f"{RAW}{VER}_{s // CHUNK}.npz"
         if os.path.exists(fn): continue
         c = cf[s:s + CHUNK]; t0 = time.time()
         z = simulate(c, T[c], legal, good, known)
         np.savez_compressed(fn + ".tmp.npz", cfg=c, **z); os.replace(fn + ".tmp.npz", fn)
         print(f"chunk {s // CHUNK}: {time.time() - t0:.0f}s, edge {int(z['tot'][:, 4].sum())}, "
               f"overflow {int((z['nrec'] > CAPR - 1).sum())}", flush=True)
-    parts = [np.load(f"{RAW}_{k}.npz") for k in range(M_RUN // CHUNK)]
+    parts = [np.load(f"{RAW}{VER}_{k}.npz") for k in range(M_RUN // CHUNK)]
     z = {k: (np.concatenate([p[k] for p in parts]) if k in ("rec", "nrec", "orb", "tot") else sum(p[k] for p in parts))
          for k in keys}
     cfa = np.concatenate([p["cfg"] for p in parts]); assert np.array_equal(cfa, cf)
     res = summarize(z, fam_all[cf], good, bad, known, nboot=1000)
     res.update(seed=SEED, M=int(cf.size), n_candidates=int(cand.size), excluded_families=int(badf.sum()),
                families=int(np.unique(fam_all[cf]).size))
-    json.dump(res, open("fate_confirm_results.json", "w", encoding="utf-8"), indent=1, default=float)
-    print(json.dumps(res, default=float)[:4000])
+    json.dump(res, open(f"fate_confirm_results{VER}.json", "w", encoding="utf-8"), indent=1, default=float)
+    print(json.dumps(res, default=float)[:4000]); print("R3_D", res["R3_D"])
 
+
+VER = "_v2"   # v1 outputs (fate_confirm_results.json) are kept as the record of the judged run
 
 if __name__ == "__main__":
     {"check": check, "run": run}[sys.argv[1]]()
