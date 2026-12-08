@@ -1,0 +1,54 @@
+0.996 s= 80858 f=  295 LLRLLRRRRLLRLLRRRRLLRRRRLLRLRR entr:{'n': 10, 'W': 1, 'T': 0, 'H': 5, 'none': 5} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.999 s= 39090 f=   34 LRLLRLRLLRRRRLLRLLRRRRLLRRRRLL entr:{'n': 68, 'W': 11, 'T': 1, 'H': 35, 'none': 33} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.999 s= 21825 f=   29 RLRLLRRRRLLRLLRRRRLLRRRRLLRLRR entr:{'n': 10, 'W': 1, 'T': 0, 'H': 5, 'none': 5} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.997 s= 15299 f=   40 LRLRLLRRRRLLRLLRRRRLLRRRRLLRLR entr:{'n': 9, 'W': 1, 'T': 0, 'H': 4, 'none': 5} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.999 s= 15292 f=   13 RLLRLRLLRRRRLLRLLRRRRLLRRRRLLR entr:{'n': 71, 'W': 11, 'T': 1, 'H': 35, 'none': 36} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.958 s=  9582 f=  418 RRLLRLLRRRRLLRRRRLLRLLRRRRLLRL entr:{'n': 67, 'W': 11, 'T': 1, 'H': 34, 'none': 33} modal-failed:None
+0.061 s=   506 f= 7746 RLRLLRRRRLLRRRRLLRLLRRRRLLRLLR entr:{'n': 52, 'W': 11, 'T': 1, 'H': 28, 'none': 24} modal-failed:{'n': 2, 'W': 1, 'T': 0, 'H': 1, 'none': 1}
+0.996 s=  4890 f=   18 LRLRRRRLRLLLLRRRRLRRLRRRRLLLLR entr:{'n': 17, 'W': 1, 'T': 0, 'H': 8, 'none': 9} modal-failed:{'n': 2, 'W': 1, 'T': 0, 'H': 2, 'none': 0}
+0.997 s=  3558 f=   10 RLRRRRLRLLLLRRRRLRRLRRRRLLLLRL entr:{'n': 18, 'W': 1, 'T': 0, 'H': 8, 'none': 10} modal-failed:{'n': 2, 'W': 1, 'T': 0, 'H': 2, 'none': 0}
+0.998 s=  2616 f=    5 LLRLLRLRLLRRRRLLRLLRRRRLLRRRRL entr:{'n': 67, 'W': 11, 'T': 1, 'H': 33, 'none': 34} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.999 s=  2609 f=    3 RLLRLLRLRLLRRRRLLRLLRRRRLLRRRR entr:{'n': 66, 'W': 11, 'T': 1, 'H': 32, 'none': 34} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.998 s=  1627 f=    4 RRLLRLLRRRRLLRLLRRRRLLRRRRLLRL entr:{'n': 71, 'W': 11, 'T': 1, 'H': 35, 'none': 36} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.994 s=  1220 f=    7 RLLRLLRRRRLLRLLRRRRLLRRRRLLRLR entr:{'n': 9, 'W': 1, 'T': 0, 'H': 4, 'none': 5} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.024 s=    16 f=  648 LRLRLLRRRRLLRRRRLLRLLRRRRLLRLL entr:{'n': 52, 'W': 10, 'T': 1, 'H': 27, 'none': 25} modal-failed:{'n': 2, 'W': 1, 'T': 0, 'H': 1, 'none': 1}
+0.992 s=   472 f=    4 LLRLLRRRRLLRLRRRRLRLLLLRRRRLRR entr:{'n': 9, 'W': 1, 'T': 0, 'H': 5, 'none': 4} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.000 s=     0 f=  395 LLRLLRRRRLLRRRRLLRLLRRRRLLRLLR entr:{'n': 52, 'W': 11, 'T': 1, 'H': 28, 'none': 24} modal-failed:{'n': 2, 'W': 1, 'T': 0, 'H': 1, 'none': 1}
+0.978 s=   263 f=    6 LRLLLLRRRRLRRLRRRRLLLLRLRRRRLR entr:{'n': 24, 'W': 1, 'T': 0, 'H': 11, 'none': 13} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.013 s=     3 f=  233 RLLRLRLLRRRRLLRRRRLLRLLRRRRLLR entr:{'n': 70, 'W': 11, 'T': 1, 'H': 34, 'none': 36} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.000 s=     0 f=  206 LLRLLRRRRLLRRRRLLRLLRRRRLLRLRR entr:{'n': 17, 'W': 1, 'T': 0, 'H': 8, 'none': 9} modal-failed:None
+0.988 s=   160 f=    2 LLRLRLLRRRRLLRLLRRRRLLRRRRLLRL entr:{'n': 71, 'W': 11, 'T': 1, 'H': 35, 'none': 36} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.007 s=     1 f=  152 LLRLRLLRRRRLLRRRRLLRLLRRRRLLRL entr:{'n': 67, 'W': 11, 'T': 1, 'H': 34, 'none': 33} modal-failed:None
+0.000 s=     0 f=  122 LRLLRLRLLRRRRLLRRRRLLRLLRRRRLL entr:{'n': 65, 'W': 11, 'T': 1, 'H': 34, 'none': 31} modal-failed:None
+0.014 s=     1 f=   68 RLRLLRRRRLLRRRRLLRLLRRRRLLRLRR entr:{'n': 17, 'W': 1, 'T': 0, 'H': 8, 'none': 9} modal-failed:None
+0.000 s=     0 f=   61 LRLRLLRRRRLLRRRRLLRLLRRRRLLRLR entr:{'n': 15, 'W': 1, 'T': 0, 'H': 7, 'none': 8} modal-failed:None
+1.000 s=    45 f=    0 RLLRRLRLLRLLRLRLLRRRRLLRLLRRRR entr:{'n': 58, 'W': 11, 'T': 1, 'H': 29, 'none': 29} modal-failed:None
+0.941 s=    16 f=    1 LRRLRLLRLLRLRLLRRRRLLRLLRRRRLL entr:{'n': 62, 'W': 11, 'T': 1, 'H': 29, 'none': 33} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+1.000 s=    17 f=    0 RLRLLLLRRRRLRRLRRRRLLLLRLRRRRL entr:{'n': 17, 'W': 1, 'T': 0, 'H': 9, 'none': 8} modal-failed:None
+0.000 s=     0 f=   14 RLRLLRRRRLLRRRRLLRLRRRRLRLLLLR entr:{'n': 10, 'W': 0, 'T': 0, 'H': 4, 'none': 6} modal-failed:None
+0.000 s=     0 f=   14 RLRLLRRRRLLRRRRLLRLRRRRLRRRRLL entr:{'n': 7, 'W': 0, 'T': 0, 'H': 3, 'none': 4} modal-failed:None
+0.818 s=     9 f=    2 RLLRLLRRRRLLRLLRRRRLLRRRRLLRLL entr:{'n': 62, 'W': 10, 'T': 1, 'H': 31, 'none': 31} modal-failed:None
+0.333 s=     3 f=    6 LLRLLRRRRLLRLLRRRRLLRRRRLLRLLR entr:{'n': 62, 'W': 11, 'T': 1, 'H': 32, 'none': 30} modal-failed:None
+1.000 s=     8 f=    0 LLRRLRLLRLLRLRLLRRRRLLRLLRRRRL entr:{'n': 57, 'W': 11, 'T': 1, 'H': 29, 'none': 28} modal-failed:None
+0.000 s=     0 f=    6 LRRLRRRRLLLLRLRRRRLRLLLLRRRRLR entr:{'n': 9, 'W': 0, 'T': 0, 'H': 5, 'none': 4} modal-failed:None
+1.000 s=     6 f=    0 RRLLRLRRRRLRLLLLRRRRLRRLRRRRLL entr:{'n': 11, 'W': 1, 'T': 0, 'H': 6, 'none': 5} modal-failed:None
+0.500 s=     2 f=    2 RLRLLRRRRLLRLRRRRLRLLLLRRRRLRR entr:{'n': 9, 'W': 1, 'T': 0, 'H': 5, 'none': 4} modal-failed:None
+0.000 s=     0 f=    4 LLRLLRLRLLRRRRLLRRRRLLRLLRRRRL entr:{'n': 60, 'W': 11, 'T': 1, 'H': 33, 'none': 27} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.000 s=     0 f=    3 RLLLLRLRRRRLRLLLLRRRRLRRLRRRRL entr:{'n': 13, 'W': 0, 'T': 0, 'H': 6, 'none': 7} modal-failed:None
+0.333 s=     1 f=    2 RLLRLLRRRRLLRRRRLLRLLRRRRLLRLL entr:{'n': 52, 'W': 10, 'T': 1, 'H': 27, 'none': 25} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.000 s=     0 f=    3 LLRLLRRRRLLRLRRRRLRRRRLLLLRLRR entr:{'n': 9, 'W': 0, 'T': 0, 'H': 4, 'none': 5} modal-failed:None
+0.000 s=     0 f=    2 LRLRRRRLRRRRLLLLRLRRRRLRLLLLRR entr:{'n': 12, 'W': 0, 'T': 0, 'H': 5, 'none': 7} modal-failed:None
+0.000 s=     0 f=    2 RLLRLLRRRRLLRLRRRRLRRRRLLLLRLR entr:{'n': 8, 'W': 0, 'T': 0, 'H': 3, 'none': 5} modal-failed:None
+1.000 s=     2 f=    0 RLLRLLRRRRLLRLRRRRLRLLLLRRRRLR entr:{'n': 9, 'W': 1, 'T': 0, 'H': 5, 'none': 4} modal-failed:None
+0.000 s=     0 f=    1 RLRRRRLLLLRLRRRRLRLLLLRRRRLRRL entr:{'n': 14, 'W': 0, 'T': 0, 'H': 5, 'none': 9} modal-failed:None
+1.000 s=     1 f=    0 LRLLRLLRLRLLRRRRLLRLRRRRLRLLLL entr:{'n': 10, 'W': 1, 'T': 0, 'H': 5, 'none': 5} modal-failed:None
+1.000 s=     1 f=    0 LLRLRLLRRRRLLRLRRRRLRLLLLRRRRL entr:{'n': 11, 'W': 1, 'T': 0, 'H': 5, 'none': 6} modal-failed:None
+0.000 s=     0 f=    1 RLRLLRRRRLLRLLRRRRLLRRRRLLRLLR entr:{'n': 62, 'W': 11, 'T': 1, 'H': 32, 'none': 30} modal-failed:None
+0.000 s=     0 f=    1 LLRLRLLRRRRLLRLRRRRLRRRRLLLLRL entr:{'n': 9, 'W': 0, 'T': 0, 'H': 3, 'none': 6} modal-failed:None
+0.000 s=     0 f=    1 LRLRLLRRRRLLRRRRLLRLRRRRLRLLLL entr:{'n': 9, 'W': 0, 'T': 0, 'H': 4, 'none': 5} modal-failed:None
+0.000 s=     0 f=    1 RLLRLRLLRRRRLLRLRRRRLRLLLLRRRR entr:{'n': 10, 'W': 1, 'T': 0, 'H': 5, 'none': 5} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.000 s=     0 f=    1 LRRRRLRLLLLRRRRLRRLRRRRLLLLRLR entr:{'n': 17, 'W': 1, 'T': 0, 'H': 8, 'none': 9} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
+0.000 s=     0 f=    1 LRLLRRLLLLRRLLRRRRLLRRLRLLRLLR entr:{'n': 59, 'W': 10, 'T': 1, 'H': 29, 'none': 30} modal-failed:None
+0.000 s=     0 f=    1 RLLRLRLLRRRRLLRRRRLLRLRRRRLRLL entr:{'n': 9, 'W': 0, 'T': 0, 'H': 4, 'none': 5} modal-failed:None
+1.000 s=     1 f=    0 RRLLRRLRLLRLLRLRLLRRRRLLRLLRRR entr:{'n': 56, 'W': 11, 'T': 1, 'H': 29, 'none': 27} modal-failed:None
+0.000 s=     0 f=    1 LLRLLRLRLLRRRRLLRLRRRRLRLLLLRR entr:{'n': 12, 'W': 1, 'T': 0, 'H': 5, 'none': 7} modal-failed:{'n': 1, 'W': 1, 'T': 0, 'H': 1, 'none': 0}
