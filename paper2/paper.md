@@ -2,7 +2,7 @@
 
 *Kenichi Osaki (ORCID 0009-0003-9256-7089)*
 
-*Working draft, 2026-12-08. Not for distribution. Every number is taken from the result files named in each section. The section numbers in brackets, such as [F§7], refer to the working notes `FINDINGS_2.md`, which hold the full tables. All main measurements were preregistered; post-hoc analyses are labelled as such.*
+*Working draft, 2026-12-08. Not for distribution. Every number is taken from the result files named in each section. The section numbers in brackets, such as [F§7], refer to the working notes `FINDINGS_2.md`, which hold the full tables. The measurements of §3, §4.2 and §§5–8 were preregistered; §4.1 is exploratory, and §2.3 summarises the companion note. Post-hoc analyses are labelled as such.*
 
 ## Abstract
 
@@ -10,11 +10,11 @@ Langton's ant wanders chaotically before it builds its period-104 highway. We as
 
 On a random sample of 5×5 initial colourings, capture is rate-limited by how often the chaos produces long legal runs, that is, runs of turns that are locally consistent with the highway. A legal run of at least 104 steps becomes the highway with probability 0.950. At 156 steps the probability is 0.998. On a fresh sample of 10⁶ configurations, the hazard per newly visited cell falls by about 17 % over 1,000–6,000 explored cells. About 87 % of this fall is carried by a decline in the frequency of long legal runs (95 % CI 84–89 %). The success probability of those runs falls by only about 13 % of the drift.
 
-On random backgrounds, in which each cell is black independently with probability q, the growth exponent of the visited set rises from 0.86 to 0.92 as q goes from 1/9 to 1/2. This is the setting of the flipping-rotator Lorentz lattice gas, where an exponent 7/8 had been reported. At low density (q ≤ 0.03), highways form and break. Removing the highway segments from the clock does not recover the exponent of pure chaos: it is not monotone in q and does not connect to the all-white value 0.749. The excess is carried over by location. After a highway breaks, the chaos explores fresh ground at nearly the rate of a new start until it returns to the old cloud. Elapsed time since the break explains only 6 % of the excess.
+On random backgrounds, in which each cell is black independently with probability q, the growth exponent of the visited set rises from 0.86 to 0.92 as q goes from 1/9 to 1/2. This is the setting of the flipping-rotator Lorentz lattice gas, where an exponent 7/8 had been reported. At low density (q ≤ 0.03), highways form and break. Removing the highway segments from the clock does not recover the exponent of pure chaos: it is not monotone in q and does not connect to the all-white value 0.749. The excess is carried over by location. After a highway breaks and before the ant returns to the old cloud, the chaos gains new cells much closer to the rate of a fresh start than to that of a continuing cloud (location index 0.72–0.85 on a scale from 0 to 1). Treating the first 208 steps after each break as highway removes only 6 % of the excess.
 
-A renewal model makes this quantitative. It treats each post-break epoch as a fresh cloud and merges it with the old cloud on return. The fresh growth law is measured on an independent sample. Given the observed epoch structure, the model reproduces the exponent within ±0.01 at the three lowest densities. The predicted curve deviates by at most 3.5 % at q = 0.001 and 0.002 and by 5.2 % at q = 0.003, where it fails our preregistered tolerance. The direction of that miss points to the merging rule.
+A renewal model makes this quantitative. It treats each post-break epoch as a fresh cloud and merges it with the old cloud on return. The fresh growth law is measured on an independent sample. Given the observed epoch structure, the model reproduces the exponent within ±0.01 at the three lowest densities. The predicted mean curve deviates by at most 0.035 in log at q = 0.001 and 0.002, and by 0.052 at q = 0.003, where it fails our preregistered tolerance of 0.05. Post hoc, the direction of that miss points to the merging rule.
 
-None of this is a proof. The open core of the highway conjecture is why chaos produces long legal runs at a steady rate.
+None of this is a proof. The open core of the highway conjecture is why chaos keeps producing long legal runs at a rate per explored cell that stays bounded away from zero.
 
 ---
 
@@ -30,11 +30,11 @@ A companion note [Osaki, NOTE] certifies the highway for all sparse initial colo
 2. **How does the chaotic phase grow?** Survivors in the 5×5 census grow as Ā(t) ≈ 1.53·t^0.734, whereas the Lorentz-gas value is 7/8. What accounts for the difference?
 3. **Is there a simple mechanism behind the growth at low density,** where highways repeatedly form and break?
 
-**Method.** Every main measurement was preregistered: the definitions, estimators and decision criteria were fixed in a document committed to version control before the measurement was run. Deviations are reported next to the results, and post-hoc analyses are labelled. We report verdicts in the preregistered wording ("supported", "partially supported", "not supported"), including the cases where our own expectations failed.
+**Method.** The measurements of §3, §4.2 and §§5–8 were preregistered: the definitions, estimators and decision criteria were fixed in a document committed to version control before the measurement was run. Deviations are reported next to the results, and post-hoc analyses are labelled. The frailty fit of §4.1 is exploratory. We report verdicts in the preregistered wording ("supported", "partially supported", "not supported"), including the cases where our own expectations failed.
 
 **Summary of findings.**
 - Capture is rate-limited by the frequency of long legal runs (§3). The decline of the hazard with exploration is carried mostly by that frequency (§4).
-- On random backgrounds the growth exponent rises with the density of black cells (§5).
+- On random backgrounds with q ≥ 1/9 the growth exponent rises with the density of black cells (§5).
 - At low density, removing highway segments from the clock leaves a carry-over effect tied to location (§6–7).
 - A renewal model with merging captures this effect, with a residual pointing to the merging rule (§8).
 
@@ -58,7 +58,7 @@ From the companion note (measurement, not theorem):
 - Among survivors Ā(t) ≈ 1.53·t^0.734, and −ln S(t) ≈ 0.564 + λĀ(t) with λ = 1.334·10⁻³ fits the survival function to within 2–5 % on t ∈ [10⁴, 1.1·10⁵].
 - The hazard is not exactly constant: it drifts by about 15 % over this range.
 - The transient is essentially uncorrelated with the initial black-cell count or perimeter.
-- Configurations are not independent samples: they fall into orbit families (configurations on the same orbit up to a time shift of at most 54 steps). The ratio of families to configurations is about 0.58 at every threshold. We use family-level resampling where it matters.
+- Configurations are not independent samples: they fall into orbit families (configurations on the same orbit up to a time shift; every configuration that meets another box configuration does so within 54 steps). The ratio of families to configurations is about 0.58 at every threshold. We use family-level resampling where it matters.
 
 ### 2.4 Operational highway segments on random backgrounds
 On random backgrounds a highway can form and later break when it meets a black cell. We use an operational definition, not the certificate of the companion note (which also requires separation from all earlier debris).
@@ -103,15 +103,15 @@ Table 1. Decomposition by threshold.
 
 **A defect of the preregistered definition.** The drift test over the first 104 steps classified about 5 % of successful runs (10,122) as non-highway. After the last illegal window the ant may pass through the acyclic part of Ke's word graph, of up to 137 steps, before the periodic regime. The geometric analysis therefore covers only the 459 highway-type failures, not the 9,992 non-highway-type failures of length ≥ 104.
 
-**Heterogeneity of the success probability.** The variance of the number of failures, relative to the geometric distribution, is 0.94 at L_att = 104 and 1.02 at 156 (95 % CI 1.001–1.04). There is no sign of overdispersion, that is, no evidence for large heterogeneity in the success probability. (A second preregistered index, the dispersion of the attempt count, was ill-posed and is not interpreted.)
+**Heterogeneity of the success probability.** The preregistered index is the variance of the number of failures relative to the geometric distribution with the same success probability; a value above 1 indicates heterogeneity in p. It is 0.936 (0.931–0.940) at L_att = 104, that is, slightly underdispersed, and 1.017 (1.001–1.039) at 156, slightly overdispersed. At the main threshold there is no evidence for heterogeneity in the success probability; at 156 the excess is at most a few per cent. (A second preregistered index, the dispersion of the attempt count, was ill-posed and is not interpreted.)
 
-**Reading.** At the main threshold, capture is governed by how often long legal runs occur, not by whether they survive. Rare failures are geometric: they happen when the debris is deep.
+**Reading.** At the main threshold, capture is governed by how often long legal runs occur, not by whether they survive. The highway-type failures (459 of the 10,451 failures of length ≥ 104) are geometric: they happen when the debris is deep. The other failures were not analysed geometrically.
 
 ## 4. What carries the drift of the hazard
 *[F§4, F§10; preregistration `PREREG_heterogeneity.md`; code `frailty_test.py`, `heterogeneity.py`.]*
 
-### 4.1 A frailty description
-On a random sample of 200,000 box configurations we left-truncated the explored-cell count at capture, A_cap, at a₀ and fitted three models to A_cap − a₀ by maximum likelihood.
+### 4.1 A frailty description (exploratory)
+This analysis was not preregistered. On a random sample of 200,000 box configurations we left-truncated the explored-cell count at capture, A_cap, at a₀ and fitted three models to A_cap − a₀ by maximum likelihood.
 
 | a₀ | n | exponential λ (/10³) | gamma frailty λ, θ | LR vs exp. | Weibull k | LR vs exp. |
 |---|---|---|---|---|---|---|
@@ -136,7 +136,7 @@ A single marginal survival curve cannot distinguish frailty from other forms of 
 - **On the ceiling.** At p ≈ 0.95 the success probability cannot rise much, but it can fall. Heterogeneity in p would make it fall among survivors, and so would deeper debris under H_geo. A nearly flat p is therefore informative.
 - Confidence intervals: 1,000 bootstrap resamples of orbit families.
 
-**Results.** No orbit reached the record limit (at most 33 runs per orbit against 255) and none reached the lattice edge.
+**Results.** No orbit reached the record limit (at most 33 runs per orbit against 255) and none reached the lattice edge. Deviation: the preregistration stated that the final run starts within a few steps of T; it actually starts between T − 8 and T + 42 steps. Placing each success at A_cap therefore shifts it by at most about 42 cells, small against bin widths of at least 500; this sensitivity was not recomputed.
 
 Table 2. Hazard decomposition at L_att = 104.
 
@@ -155,7 +155,7 @@ Table 2. Hazard decomposition at L_att = 104.
 - Over A = 1,000–6,000 the hazard falls by about 17 % while the success probability falls from 0.946 to 0.919, about 13 % of the drift. The fall in p is statistically significant, so p is not constant.
 - At L_att = 52 (reported, not judged), where both factors have room, S_α = 0.583 (0.532 to 0.635). At 156, S_α = 0.893.
 
-**What this does and does not show.** The decomposition says which factor the drift appears in, not where heterogeneity lies. A falling attempt rate could come from selection on heterogeneous configurations or from a homogeneous change as the explored region grows; a slightly falling success rate is also expected from H_geo. We claim only that the drift is carried by the frequency of long legal runs.
+**What this does and does not show.** The decomposition says which factor the drift appears in, not where heterogeneity lies. A falling attempt rate could come from selection on heterogeneous configurations or from a homogeneous change as the explored region grows; a slightly falling success rate could also arise from H_geo, which we have not tested here. We claim only that the drift is carried by the frequency of long legal runs.
 
 **Post-hoc.** The failure rate per explored cell, α − h, falls with A for L_att = 52 (3.41 → 3.15 per 10³) but rises for L_att = 104 (0.088 → 0.112) and 156 (0.007 → 0.036). Long legal runs fail slightly more often as debris accumulates, in line with H_geo.
 
@@ -198,11 +198,11 @@ At low density the ant forms highways that later break on a black cell. To separ
 | 0.5 | 0.922 (0.921–0.923) | 0.922 | 0 | 0 |
 
 - (a) fails: γ_c decreases from q = 0.003 to 0.03, with intervals separated in the reverse direction.
-- (b) fails: 0.847 − 0.749 = 0.098. Comparing over the same decade [10³, 10⁴] still leaves 0.806 − 0.749 = 0.057.
+- (b) fails: 0.847 − 0.749 = 0.098. (Post hoc: comparing over the same decade [10³, 10⁴] still leaves 0.806 − 0.749 = 0.057, so the failure is not a window artefact.)
 - (c) holds, but was already known from §5.
 - Verdict: "partially supported". The substance is that the two new criteria failed.
 
-At early times the ordering is regular: the local slope on [10², 10³] increases with q (0.748, 0.764, 0.792, 0.836, 0.878, 0.894) and approaches the all-white value as q → 0. The irregularity appears at late times, and is strongest where highways are most frequent. **Removing highway segments from the clock does not recover the growth of pure chaos.**
+*Post hoc.* At early times the ordering is regular: the local slope on [10², 10³] increases with q (0.748, 0.764, 0.792, 0.836, 0.878, 0.894) and approaches the all-white value as q → 0. The irregularity appears at late times, and is strongest where highways are most frequent. **Removing highway segments from the clock does not recover the growth of pure chaos.**
 
 ## 7. The carry-over is tied to location, not elapsed time
 *[F§8; preregistration `PREREG_carryover.md`; code `carryover.py`.]*
@@ -219,6 +219,7 @@ We considered two explanations, both formulated after §6.
 - λ = 0.722 (0.716–0.728) for k ∈ [208, 10³) and 0.845 (0.829–0.861) for k ∈ [10³, 10⁴). **Location effect present, close to a fresh restart.** The same verdict holds at q = 0.01 and 0.03 (λ ≈ 0.76–0.87).
 - f_T(208) = 0.063 (0.061–0.064): **the elapsed-time effect is small.** Treating the first 208 steps after each break as highway lowers γ_c only from 0.848 to 0.841.
 - The read-match signature passed only nominally. Just after breaks the match fraction is 0.508, the generic chaotic level, not a highway-like one. The excess over the reference arose because the reference (the very start of the run) is unusually low (0.39).
+- Deviations: all rates and λ use only chaos steps with τ ≤ 10⁵, and because r_{u−104} is undefined for u < 104, the read-match reference was P at k ∈ [104, 208) only. Comparing like with like (B at k ∈ [104, 208)) leaves the excess at about 0.10–0.12.
 - Accounting at q = 0.003, τ ≤ 10⁵: B-before-return steps are 42 % of chaos steps and 50 % of chaotic first visits.
 - After a break the ant returns to the old cloud in 40 % of epochs at q = 0.003 (median k 747), 70 % at q = 0.01 and 94 % at q = 0.03.
 
@@ -250,19 +251,20 @@ M1 is a prediction conditional on the observed epoch structure, not a prediction
 | 0.03 | 0.802 | 0.796 | 0.820 | 0.798 | −0.004 | 0.016 | no | — |
 
 - Verdict: "conditionally, partially supported". (R1) holds at q = 0.001 and 0.002. At q = 0.003 the exponent is within tolerance but the curve deviates by 0.052 (95 % CI 0.048–0.058).
-- The share of the M1 prediction that relies on the extrapolated part of a(k) is 0.14–0.21, below the preregistered threshold of 0.25.
+- At the counted values of q, the share of the M1 prediction that relies on the extrapolated part of a(k) is 0.14–0.21, below the preregistered threshold of 0.25. The preregistration had expected the upper decade to rest almost entirely on extrapolation; it did not.
+- Deviation: before the main run, a smoke test was run once on part of the judged seed (N = 100). Its output was truncated so that γ̂_M1 was not seen; the main run uses its own output only.
 - M0 overshoots everywhere: by 0.017–0.035 in the exponent and by 0.095–0.176 in log at τ = 10⁵. Renewal without merging is clearly wrong.
-- **The miss at q = 0.003 is downward, not upward.** The predicted curve lies above the measurement by 2–3 % near τ ≈ 10⁴, less than the anticipated 4 %, and below it by 5.2 % at τ = 10⁵.
+- **The miss at q = 0.003 is downward, not upward.** The predicted curve lies above the measurement by 0.02–0.03 in log near τ ≈ 10⁴, less than the anticipated 0.043, and below it by 0.052 at τ = 10⁵.
 
 **Post-hoc.** For q ≤ 0.01, the downward miss at τ = 10⁵ (−0.001, −0.034, −0.052, −0.066 for q = 0.001, 0.002, 0.003, 0.01) follows the fraction of epochs that return to the old cloud (0.22, 0.32, 0.40, 0.70), not the extrapolated share (0.14, 0.18, 0.21, 0.15). This points to the merging rule: a merged cloud, made of several sub-clouds and highway trails, may grow faster than a single fresh cloud of the same size. We have not tested this.
 
 ## 9. Discussion
 
-**0.734 versus 7/8.** Background density alone does not account for the difference. At high density (q ≥ 0.1) no highways form and the exponent rises monotonically with q, towards 0.92 at q = 1/2. At low density the measured exponent is a mixture of fresh restarts and merged growth, organised by the highway epochs. The survivors of the 5×5 census grow on a white background with a small seed, close to the all-white chaotic value.
+**0.734 versus 7/8.** Background density alone does not account for the difference. At high density (q ≥ 0.1) highways are rare (0.01 segments per realisation at q = 0.1, none above) and the exponent rises monotonically with q, towards 0.92 at q = 1/2. At low density the measured exponent is a mixture of fresh restarts and merged growth, organised by the highway epochs. The survivors of the 5×5 census grow on a white background with a small seed, close to the all-white chaotic value.
 
 **A methodological point.** Removing highway segments from the clock is not enough to measure chaotic growth. A highway moves the ant, and the chaos that follows starts on fresh ground. Any measurement of chaotic exponents at low background density, or from sparse initial colourings, must treat this renewal explicitly.
 
-**Toward a proof.** The measurements isolate the component that a proof would have to control. Success of long legal runs is nearly certain and its rare failures are geometric. What remains is a lemma stating that chaos produces long legal runs at a steady rate per explored cell. We do not claim such a lemma; it is the open core of the conjecture.
+**Toward a proof.** The measurements isolate the component that a proof would have to control. Success of long legal runs is nearly certain, and the highway-type failures among them are geometric. What remains is a lemma stating that chaos produces long legal runs at a rate per explored cell bounded away from zero. (The rate is not constant: it falls by about 15 % over 1,000–6,000 explored cells, §4.2.) We do not claim such a lemma; it is the open core of the conjecture.
 
 **Limitations.**
 - All random-background measurements stop at τ or t = 10⁵; local slopes still drift at that horizon.
