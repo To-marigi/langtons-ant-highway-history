@@ -1,0 +1,70 @@
+validation {'births_total': 6374066, 'runs_reaching_22_s11': 6374066, 'runs_reaching_114': 200459, 'N114_s11': 200459, 'fail_100_112_by_entrance_equal': True, 'n_fail': 10127}
+A-bin | fresh frac: word first 30 | 30 steps before s0 | all chaos steps
+[0, 250] 0.3242 0.2096 0.2211
+[250, 500] 0.2994 0.1589 0.1506
+[500, 1000] 0.2936 0.1498 0.1223
+[1000, 1500] 0.2893 0.1445 0.1033
+[1500, 2000] 0.2848 0.1409 0.0921
+[2000, 2500] 0.2820 0.1385 0.0844
+[2500, 3000] 0.2789 0.1373 0.0790
+[3000, 4000] 0.2765 0.1350 0.0733
+[4000, 6000] 0.2709 0.1329 0.0665
+[6000, 1099511627776] 0.2661 0.1300 0.0598
+A-bin | per 1000 new cells: births22 good, bad, unlisted | reached114 total | P(114|22) good +- se, bad
+[0, 250] 3.867 0.219 41.91 | 1.449 | 0.3736+-0.0012 (n 170984) 0.0140 (n 9670)
+[250, 500] 5.770 0.415 39.23 | 2.021 | 0.3489+-0.0012 (n 152936) 0.0146 (n 11012)
+[500, 1000] 5.374 0.513 38.84 | 1.713 | 0.3177+-0.0012 (n 147299) 0.0087 (n 14055)
+[1000, 1500] 5.105 0.620 38.58 | 1.502 | 0.2931+-0.0018 (n 63726) 0.0070 (n 7739)
+[1500, 2000] 5.180 0.702 38.49 | 1.465 | 0.2815+-0.0026 (n 31050) 0.0074 (n 4209)
+[2000, 2500] 5.156 0.803 38.46 | 1.365 | 0.2636+-0.0036 (n 15373) 0.0046 (n 2394)
+[2500, 3000] 5.237 0.837 38.43 | 1.402 | 0.2664+-0.0050 (n 7931) 0.0063 (n 1267)
+[3000, 4000] 5.235 0.981 38.70 | 1.375 | 0.2619+-0.0056 (n 6156) 0.0043 (n 1154)
+[4000, 6000] 5.699 1.003 38.57 | 1.368 | 0.2396+-0.0092 (n 2170) 0.0000 (n 382)
+[6000, 1099511627776] 5.629 1.208 38.43 | 1.179 | 0.2094+-0.0294 (n 191) 0.0000 (n 41)
+reached114 distinct (word, mask) classes: 71
+   {'entrance': 'LLRLLRLRLLRRRRLLRLLRRRRLLRRRRL', 'n': 2621, 'masks': 2, 'top_mask_share': 0.9996184662342618}
+   {'entrance': 'LLRLLRRRRLLRLLRRRRLLRRRRLLRLRR', 'n': 81136, 'masks': 5, 'top_mask_share': 0.9997781502662196}
+   {'entrance': 'LLRLLRRRRLLRLRRRRLRLLLLRRRRLRR', 'n': 475, 'masks': 1, 'top_mask_share': 1.0}
+   {'entrance': 'LLRLRLLRRRRLLRLLRRRRLLRRRRLLRL', 'n': 162, 'masks': 3, 'top_mask_share': 0.9753086419753086}
+   {'entrance': 'LRLLLLRRRRLRRLRRRRLLLLRLRRRRLR', 'n': 268, 'masks': 2, 'top_mask_share': 0.996268656716418}
+   {'entrance': 'LRLLRLRLLRRRRLLRLLRRRRLLRRRRLL', 'n': 39124, 'masks': 2, 'top_mask_share': 0.9999744402412841}
+   {'entrance': 'LRLRLLRRRRLLRLLRRRRLLRRRRLLRLR', 'n': 15331, 'masks': 4, 'top_mask_share': 0.9998043180483986}
+   {'entrance': 'LRLRRRRLRLLLLRRRRLRRLRRRRLLLLR', 'n': 4896, 'masks': 2, 'top_mask_share': 0.9997957516339869}
+   {'entrance': 'RLLRLLRLRLLRRRRLLRLLRRRRLLRRRR', 'n': 2612, 'masks': 1, 'top_mask_share': 1.0}
+   {'entrance': 'RLLRLLRRRRLLRLLRRRRLLRRRRLLRLR', 'n': 1226, 'masks': 5, 'top_mask_share': 0.9910277324632952}
+   {'entrance': 'RLLRLRLLRRRRLLRLLRRRRLLRRRRLLR', 'n': 15304, 'masks': 2, 'top_mask_share': 0.9998039728175641}
+   {'entrance': 'RLRLLRRRRLLRLLRRRRLLRRRRLLRLRR', 'n': 21849, 'masks': 4, 'top_mask_share': 0.9994050070941461}
+   {'entrance': 'RLRRRRLRLLLLRRRRLRRLRRRRLLLLRL', 'n': 3568, 'masks': 1, 'top_mask_share': 1.0}
+   {'entrance': 'RRLLRLLRRRRLLRLLRRRRLLRRRRLLRL', 'n': 1630, 'masks': 2, 'top_mask_share': 0.998159509202454}
+   {'entrance': 'RRLLRLLRRRRLLRRRRLLRLLRRRRLLRL', 'n': 9599, 'masks': 6, 'top_mask_share': 0.9993749348890509}
+   {'entrance': 'LLRLRLLRRRRLLRRRRLLRLLRRRRLLRL', 'n': 1, 'masks': 1, 'top_mask_share': 1.0}
+   {'entrance': 'LRLRLLRRRRLLRRRRLLRLLRRRRLLRLL', 'n': 16, 'masks': 2, 'top_mask_share': 0.9375}
+   {'entrance': 'RLLRLRLLRRRRLLRRRRLLRLLRRRRLLR', 'n': 3, 'masks': 1, 'top_mask_share': 1.0}
+   {'entrance': 'RLRLLRRRRLLRRRRLLRLLRRRRLLRLLR', 'n': 506, 'masks': 3, 'top_mask_share': 0.9940711462450593}
+   {'entrance': 'RLRLLRRRRLLRRRRLLRLLRRRRLLRLRR', 'n': 1, 'masks': 1, 'top_mask_share': 1.0}
+reached114 k<10 white n 839446 age<8 0.107 age<16 0.144 init-black 0.0
+reached114 k<10 black n 877903 age<8 0.246 age<16 0.371 init-black 0.0
+reached114 k>=10 white n 360047 age<8 0.0 age<16 0.035 init-black 0.0
+reached114 k>=10 black n 2002829 age<8 0.043 age<16 0.085 init-black 0.0
+failed100_112 k<10 white n 40675 age<8 0.336 age<16 0.388 init-black 0.0
+failed100_112 k<10 black n 34599 age<8 0.25 age<16 0.28 init-black 0.005
+failed100_112 k>=10 white n 61715 age<8 0.12 age<16 0.153 init-black 0.0
+failed100_112 k>=10 black n 93335 age<8 0.01 age<16 0.021 init-black 0.0
+age bins: ['1', '2-3', '4-7', '8-15', '16-31', '32-63', '64-127', '128-255', '256-511', '512-1023', '>=1024']
+  reached114 k<10 white [0.0, 0.101, 0.007, 0.037, 0.006, 0.17, 0.258, 0.162, 0.102, 0.071, 0.088]
+  reached114 k<10 black [0.0, 0.099, 0.148, 0.124, 0.006, 0.092, 0.233, 0.107, 0.07, 0.053, 0.068]
+  reached114 k>=10 white [0.0, 0.0, 0.0, 0.035, 0.006, 0.412, 0.183, 0.123, 0.089, 0.065, 0.087]
+  reached114 k>=10 black [0.0, 0.0, 0.043, 0.042, 0.05, 0.191, 0.22, 0.166, 0.109, 0.078, 0.101]
+  failed100_112 k<10 white [0.0, 0.024, 0.312, 0.052, 0.024, 0.058, 0.094, 0.238, 0.077, 0.048, 0.073]
+  failed100_112 k<10 black [0.0, 0.211, 0.04, 0.029, 0.014, 0.05, 0.076, 0.16, 0.125, 0.119, 0.171]
+  failed100_112 k>=10 white [0.009, 0.0, 0.111, 0.033, 0.026, 0.085, 0.085, 0.298, 0.123, 0.096, 0.133]
+  failed100_112 k>=10 black [0.0, 0.001, 0.008, 0.011, 0.033, 0.082, 0.124, 0.429, 0.118, 0.076, 0.117]
+share of records with an old cell of age<=9 read at k>=10: {'reached114': 0.5972243700706877, 'failed': 0.8098153451170139}
+  seed {'n': 81118, 'entrance': 'LLRLLRRRRLLRLLRRRRLLRRRRLLRLRR', 'n_fresh': 25, 'n_old': 19, 'n_old_black': 14, 'min_age_all_med': 2.0, 'min_age_k_ge_10_med': 4.0, 'recent_k_ge_10': 1.0}
+  seed {'n': 39123, 'entrance': 'LRLLRLRLLRRRRLLRLLRRRRLLRRRRLL', 'n_fresh': 22, 'n_old': 23, 'n_old_black': 16, 'min_age_all_med': 4.0, 'min_age_k_ge_10_med': 8.0, 'recent_k_ge_10': 0.878690284487386}
+  seed {'n': 21836, 'entrance': 'RLRLLRRRRLLRLLRRRRLLRRRRLLRLRR', 'n_fresh': 25, 'n_old': 19, 'n_old_black': 13, 'min_age_all_med': 220.0, 'min_age_k_ge_10_med': 224.0, 'recent_k_ge_10': 0.0006869389998168163}
+  seed {'n': 15328, 'entrance': 'LRLRLLRRRRLLRLLRRRRLLRRRRLLRLR', 'n_fresh': 25, 'n_old': 20, 'n_old_black': 14, 'min_age_all_med': 4.0, 'min_age_k_ge_10_med': 179.0, 'recent_k_ge_10': 0.0}
+  seed {'n': 15301, 'entrance': 'RLLRLRLLRRRRLLRLLRRRRLLRRRRLLR', 'n_fresh': 23, 'n_old': 22, 'n_old_black': 15, 'min_age_all_med': 117.0, 'min_age_k_ge_10_med': 121.0, 'recent_k_ge_10': 0.0}
+  seed {'n': 9593, 'entrance': 'RRLLRLLRRRRLLRRRRLLRLLRRRRLLRL', 'n_fresh': 23, 'n_old': 22, 'n_old_black': 12, 'min_age_all_med': 8.0, 'min_age_k_ge_10_med': 14.0, 'recent_k_ge_10': 0.057750443031377045}
+  seed {'n': 4895, 'entrance': 'LRLRRRRLRLLLLRRRRLRRLRRRRLLLLR', 'n_fresh': 27, 'n_old': 18, 'n_old_black': 15, 'min_age_all_med': 43.0, 'min_age_k_ge_10_med': 43.0, 'recent_k_ge_10': 0.3229826353421859}
+  seed {'n': 3568, 'entrance': 'RLRRRRLRLLLLRRRRLRRLRRRRLLLLRL', 'n_fresh': 27, 'n_old': 17, 'n_old_black': 14, 'min_age_all_med': 561.0, 'min_age_k_ge_10_med': 561.0, 'recent_k_ge_10': 0.0}
