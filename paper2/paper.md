@@ -2,13 +2,13 @@
 
 *Kenichi Osaki (ORCID 0009-0003-9256-7089)*
 
-*Working draft, 2026-12-08. Not for distribution. Every number is taken from the result files named in each section. The section numbers in brackets, such as [F§7], refer to the working notes `FINDINGS_2.md`, which hold the full tables. The measurements of §3, §4.2 and §§5–8 were preregistered; §4.1 is exploratory, and §2.3 summarises the companion note. Post-hoc analyses are labelled as such.*
+*Working draft, 2026-12-08. Not for distribution. Every number is taken from the result files named in each section. The section numbers in brackets, such as [F§7], refer to the working notes `FINDINGS_2.md`, which hold the full tables. The measurements of §3, §4.2 and §§5–8 were preregistered; §4.1 is exploratory, and §2.3 summarises the companion note. §3 and §4.1 restate results first reported in the companion note's public data package; the new measurements of this paper are §§4.2–8. Post-hoc analyses are labelled as such.*
 
 ## Abstract
 
 Langton's ant wanders chaotically before it builds its period-104 highway. We ask what sets the length of this transient and how fast the chaotic phase explores the plane. We answer with preregistered measurements.
 
-On a random sample of 5×5 initial colourings, capture is rate-limited by how often the chaos produces long legal runs, that is, runs of turns that are locally consistent with the highway. A legal run of at least 104 steps becomes the highway with probability 0.950. At 156 steps the probability is 0.998. On a fresh sample of 10⁶ configurations, the hazard per newly visited cell falls by about 17 % over 1,000–6,000 explored cells. About 87 % of this fall is carried by a decline in the frequency of long legal runs (95 % CI 84–89 %). The success probability of those runs falls by only about 13 % of the drift.
+We start from a decomposition first reported in the data package of a companion note: on 5×5 initial colourings, capture is rate-limited by how often the chaos produces long legal runs, that is, runs of turns that are locally consistent with the highway, and a legal run of at least 104 steps becomes the highway with probability 0.950. The new measurements begin here. On a fresh sample of 10⁶ configurations, the hazard per newly visited cell falls by about 17 % over 1,000–6,000 explored cells. About 87 % of this fall is carried by a decline in the frequency of long legal runs (95 % CI 84–89 %). The success probability of those runs falls by only about 13 % of the drift.
 
 On random backgrounds, in which each cell is black independently with probability q, the growth exponent of the visited set rises from 0.86 to 0.92 as q goes from 1/9 to 1/2. This is the setting of the flipping-rotator Lorentz lattice gas, where an exponent 7/8 had been reported. At low density (q ≤ 0.03), highways form and break. Removing the highway segments from the clock does not recover the exponent of pure chaos: it is not monotone in q and does not connect to the all-white value 0.749. The excess is carried over by location. After a highway breaks and before the ant returns to the old cloud, the chaos gains new cells much closer to the rate of a fresh start than to that of a continuing cloud (location index 0.72–0.85 on a scale from 0 to 1). Treating the first 208 steps after each break as highway removes only 6 % of the excess.
 
@@ -24,7 +24,7 @@ Langton's ant [Langton 1986] moves on the square lattice. On a white cell it tur
 
 In statistical physics the ant is a Lorentz lattice gas: a particle on a lattice whose sites carry flipping rotators [Meng & Cohen 1994; Grosfils et al. 1999]. For random rotator configurations Mishra et al. [2016] reported that the number of distinct visited sites grows as A(t) ∼ t^{7/8}, with an exponent independent of the rotator ratio.
 
-A companion note [Osaki, NOTE] certifies the highway for all sparse initial colourings up to six black cells in an 11×11 box, and for every colouring of the 5×5 box. It also reports transient statistics on the 5×5 census (summarised in §2.3). The present paper asks what those statistics are made of. We address three questions.
+A companion note [Osaki, NOTE] certifies the highway for all sparse initial colourings up to six black cells in an 11×11 box, and for every colouring of the 5×5 box. It also reports transient statistics on the 5×5 census (summarised in §2.3). Its public data package also contains a decomposition of capture into attempts and their success, and an exploratory frailty fit, which we restate in §3 and §4.1 as the basis for what follows [Osaki, data package]. The present paper asks what those statistics are made of. We address three questions.
 
 1. **What limits capture?** Is the transient long because long legal runs are rare, or because they usually fail?
 2. **How does the chaotic phase grow?** Survivors in the 5×5 census grow as Ā(t) ≈ 1.53·t^0.734, whereas the Lorentz-gas value is 7/8. What accounts for the difference?
@@ -32,8 +32,10 @@ A companion note [Osaki, NOTE] certifies the highway for all sparse initial colo
 
 **Method.** The measurements of §3, §4.2 and §§5–8 were preregistered: the definitions, estimators and decision criteria were fixed in a document committed to version control before the measurement was run. Deviations are reported next to the results, and post-hoc analyses are labelled. The frailty fit of §4.1 is exploratory. We report verdicts in the preregistered wording ("supported", "partially supported", "not supported"), including the cases where our own expectations failed.
 
+**Contributions.** §3 and §4.1 restate earlier results and are not counted as contributions of this paper. The new contributions are the measurements of §§4.2–8 and their combination into a single picture.
+
 **Summary of findings.**
-- Capture is rate-limited by the frequency of long legal runs (§3). The decline of the hazard with exploration is carried mostly by that frequency (§4).
+- Capture is rate-limited by the frequency of long legal runs (§3, restated). The decline of the hazard with exploration is carried mostly by that frequency (§4.2, new).
 - On random backgrounds with q ≥ 1/9 the growth exponent rises with the density of black cells (§5).
 - At low density, removing highway segments from the clock leaves a carry-over effect tied to location (§6–7).
 - A renewal model with merging captures this effect, with a residual pointing to the merging rule (§8).
@@ -74,6 +76,8 @@ The **chaos clock** τ counts the steps outside segments. **A_c(τ)** counts fir
 ## 3. Capture is rate-limited by the frequency of long legal runs
 *[F§5; preregistration `PREREG_attempts.md`; code `attempts.py`, `attempts_analysis.py`.]*
 
+This decomposition was first reported in the public data package of the companion note [Osaki, data package; DOI to be added]. We restate it here as the basis for the results that follow.
+
 ### 3.1 Definitions
 A window of ten consecutive turns is *legal* if it occurs in the turn word of the standard highway (the set ℒ₁₀ of Ke [2026]). A *legal run* is the stretch between two illegal windows. An *attempt* is a legal run of length at least L_att. The main threshold is L_att = 104, one highway period; 52, 156 and 208 are sensitivity thresholds. The final legal run, which never ends, is the success; all earlier attempts are failures. Each orbit therefore has exactly one success.
 
@@ -111,7 +115,7 @@ Table 1. Decomposition by threshold.
 *[F§4, F§10; preregistration `PREREG_heterogeneity.md`; code `frailty_test.py`, `heterogeneity.py`.]*
 
 ### 4.1 A frailty description (exploratory)
-This analysis was not preregistered. On a random sample of 200,000 box configurations we left-truncated the explored-cell count at capture, A_cap, at a₀ and fitted three models to A_cap − a₀ by maximum likelihood.
+This frailty fit was first reported in the public data package of the companion note [Osaki, data package; DOI to be added]. We restate it here as the basis for §4.2. The analysis was not preregistered. On a random sample of 200,000 box configurations we left-truncated the explored-cell count at capture, A_cap, at a₀ and fitted three models to A_cap − a₀ by maximum likelihood.
 
 | a₀ | n | exponential λ (/10³) | gamma frailty λ, θ | LR vs exp. | Weibull k | LR vs exp. |
 |---|---|---|---|---|---|---|
@@ -288,4 +292,5 @@ M1 is a prediction conditional on the observed epoch structure, not a prediction
 - S. Mishra, S. Bhattacharya, B. Webb, E. G. D. Cohen, Subdiffusion, anomalous diffusion and propagation of a particle moving in random and periodic media, *J. Stat. Phys.* 162(4) (2016) 855–868, doi:10.1007/s10955-016-1448-5; arXiv:1509.06481.
 - H. Ke, Local Factor Rigidity and Mass–Defect Bounds for Langton's Ant, v0.1.1, preprint (2026), https://www.kehao.me/papers/langtons-ant-factors/paper-v0.1.1.pdf.
 - K. Osaki, Langton's ant: exhaustive census to six black cells, periodic-highway exclusion to period 52, and independent verification of recent finite computations (2026), DOI to be added.
+- K. Osaki, public data package accompanying the note above (code, preregistrations, results; contains the working notes FINDINGS_2 §§1–5 in Japanese) (2026), DOI to be added.
 - TODO: a standard reference for the non-identifiability of frailty from a single survival curve.

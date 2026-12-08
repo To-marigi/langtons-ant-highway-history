@@ -16,7 +16,12 @@ NOTE.md と公開パッケージ（release/）とは別の論文。結果・言�
   - −ln S ≈ 0.564 + λĀ(t)、Ā(t) ≈ 1.53·t^0.734
   - 初期形状の忘却、Ke の合法窓の時計でのロックイン
   - 軌道の家系の注意書き
-- この論文で新しく出すもの：FINDINGS_2 §§4–10（フレイルティ、試行の分解、LLG との橋渡し、密度スイープ、持ち越し効果、更新モデル）。
+- 公開パッケージ（release/）で既に報告済みのもの（この論文では再掲。使う場所で DOI 付きで明示的に引用する）：
+  - FINDINGS_2 §5 の試行の分解（本文 §3）
+  - FINDINGS_2 §4 のフレイルティの当てはめ（本文 §4.1）
+  - release/ には FINDINGS_2 §§1–5（日本語）、attempts.py、attempts_analysis.py/.json、PREREG_attempts.md、frailty_test.py/.json が入っている。
+- この論文で新しく出すもの：FINDINGS_2 §§6–10（LLG との橋渡し、密度スイープ、持ち越し効果、更新モデル、ドリフトの分解）＝本文 §§4.2–8、およびその全体の統合。
+- NOTE §5 の書き方は公開済みなので変えない。paper2 側が引用して受ける形で完結させる（2026-12-08 決定）。
 
 ## 構成
 1. **Introduction**
@@ -27,12 +32,12 @@ NOTE.md と公開パッケージ（release/）とは別の論文。結果・言�
    - モデル、ハイウェイの証明書（NOTE §2.1 を引用）。
    - 3つの時計：実時間 t、新マスの時計 A、カオスの時計 τ。
    - ハイウェイ区間の操作的な定義（s − 103 の流儀、PREREG_density.md）。
-3. **Capture is rate-limited by the frequency of long legal runs**（FINDINGS_2 §5、事前登録 PREREG_attempts.md）
+3. **Capture is rate-limited by the frequency of long legal runs**（FINDINGS_2 §5、事前登録 PREREG_attempts.md）【再掲：冒頭で公開パッケージを引用】
    - 分解：捕獲率 ＝ 試行頻度 × 成功確率。主閾値 104 で成功確率 0.950、156 で 0.998。
    - 失敗の幾何（H_geo 支持、459件のハイウェイ型の失敗）。
    - 定義の欠陥（非ハイウェイ型の判定が約5%）を明記する。
 4. **Heterogeneity across configurations**（§4、§5 の事後解析）
-   - ガンマ・フレイルティ θ ≈ 0.045（捕獲率のばらつき約21%）。識別不能性の注意。
+   - 4.1【再掲：冒頭で公開パッケージを引用】ガンマ・フレイルティ θ ≈ 0.045（捕獲率のばらつき約21%）。識別不能性の注意。
    - ハザードのドリフトの約87%は試行の頻度が担う（§10、事前登録で支持）。ただし、異質性の所在を示すものではない。
 5. **Bridge to the Lorentz lattice gas**（§6、PREREG_bridge.md）
    - CR 配置での A(t) の指数：0.863 / 0.908 / 0.922（q = 1/9、1/4、1/2）。判定は「部分的に再現」。
