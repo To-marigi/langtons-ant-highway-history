@@ -15,3 +15,4 @@ attempts_*.npz
 run_fate_*_failed.jsonl
 seed_census_*.npz
 fate_confirm_raw_*.npz
+explore_drift_*.npz
