@@ -1,0 +1,41 @@
+
+== strata: deciles of 21x21 visited ==  decile: range, P(inward), success outward | inward
+  0: [0.20,0.27]  0.008   0.459 | 0.118  (n_in 85)
+  1: [0.27,0.30]  0.018   0.479 | 0.144  (n_in 229)
+  2: [0.30,0.32]  0.020   0.445 | 0.143  (n_in 230)
+  3: [0.32,0.34]  0.032   0.394 | 0.067  (n_in 401)
+  4: [0.34,0.36]  0.046   0.347 | 0.027  (n_in 555)
+  5: [0.36,0.38]  0.049   0.306 | 0.027  (n_in 599)
+  6: [0.38,0.42]  0.066   0.271 | 0.018  (n_in 779)
+  7: [0.42,0.48]  0.102   0.231 | 0.008  (n_in 1251)
+  8: [0.48,0.65]  0.225   0.156 | 0.004  (n_in 2734)
+  9: [0.65,1.00]  0.458   0.005 | 0.000  (n_in 5565)
+
+== strata: deciles of fwd 15x15 visited ==  decile: range, P(inward), success outward | inward
+  0: [0.00,0.00]  nan   nan | nan  (n_in 0)
+  1: [0.00,0.00]  nan   nan | nan  (n_in 0)
+  2: [0.00,0.00]  nan   nan | nan  (n_in 0)
+  3: [0.00,0.01]  0.006   0.209 | 0.030  (n_in 230)
+  4: [0.01,0.01]  nan   nan | nan  (n_in 0)
+  5: [0.01,0.01]  nan   nan | nan  (n_in 0)
+  6: [0.01,0.02]  0.018   0.431 | 0.092  (n_in 710)
+  7: [0.02,0.08]  0.038   0.618 | 0.060  (n_in 678)
+  8: [0.08,0.48]  0.243   0.027 | 0.017  (n_in 2952)
+  9: [0.48,1.00]  0.651   0.002 | 0.001  (n_in 7858)
+
+== strata: deciles of back 15x15 visited ==  decile: range, P(inward), success outward | inward
+  0: [0.08,0.40]  0.455   0.094 | 0.012  (n_in 5295)
+  1: [0.40,0.56]  0.243   0.136 | 0.017  (n_in 3020)
+  2: [0.56,0.69]  0.109   0.257 | 0.017  (n_in 1271)
+  3: [0.69,0.76]  0.050   0.407 | 0.026  (n_in 608)
+  4: [0.76,0.82]  0.034   0.441 | 0.005  (n_in 389)
+  5: [0.82,0.87]  0.026   0.431 | 0.012  (n_in 321)
+  6: [0.87,0.92]  0.031   0.421 | 0.010  (n_in 388)
+  7: [0.92,0.96]  0.023   0.400 | 0.015  (n_in 263)
+  8: [0.96,0.98]  0.023   0.367 | 0.015  (n_in 267)
+  9: [0.98,1.00]  0.044   0.198 | 0.000  (n_in 606)
+
+== within-stratum inward effect, strata = (fwd decile x 21x21 decile x entrance), weighted by inward runs ==
+  outward - inward success, matched on local density and entrance: 0.025 (cells 147, inward runs covered 11956 / 12428); raw difference 0.314
+  outward: P(>=1 mine) 0.672, mean mines 3.76, kill white-needed 0.405
+  inward: P(>=1 mine) 0.986, mean mines 10.78, kill white-needed 0.806

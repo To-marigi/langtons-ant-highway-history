@@ -1,0 +1,10 @@
+orbits with a recorded capture run: 199364 / 200000
+  gap >= 500: n  32413, inward share 0.181; entrance FE (pooled)     +0.0791 [+0.0669,+0.0914]
+  gap >= 500: n  32413, inward share 0.181; within orbit             +0.0799 [+0.0616,+0.0975]
+  gap >= 500: n  32413, inward share 0.181; within orbit x entrance  +0.0899 [+0.0565,+0.1194]
+  gap >= 1000: n  16102, inward share 0.180; entrance FE (pooled)     +0.0863 [+0.0704,+0.1022]
+  gap >= 1000: n  16102, inward share 0.180; within orbit             +0.0819 [+0.0586,+0.1095]
+  gap >= 1000: n  16102, inward share 0.180; within orbit x entrance  +0.0784 [+0.0374,+0.1138]
+  gap >= 2000: n   4178, inward share 0.185; entrance FE (pooled)     +0.0891 [+0.0577,+0.1233]
+  gap >= 2000: n   4178, inward share 0.185; within orbit             +0.1081 [+0.0543,+0.1555]
+  gap >= 2000: n   4178, inward share 0.185; within orbit x entrance  +0.1193 [+0.0239,+0.2026]
