@@ -2,13 +2,13 @@
 
 *Kenichi Osaki (ORCID 0009-0003-9256-7089)*
 
-*Working draft, 2026-12-08. Not for distribution. Every number is taken from the result files named in each section. The section numbers in brackets, such as [F§7], refer to the working notes `FINDINGS_2.md`, which hold the full tables. The measurements of §3, §4.2 and §§5–8 were preregistered; §4.1 is exploratory, and §2.3 summarises the companion note. §3 and §4.1 restate results first reported in the companion note's public data package; the new measurements of this paper are §§4.2–8. Post-hoc analyses are labelled as such.*
+*Working draft, 2026-12-09. Not for distribution. Every number is taken from the result files named in each section. The section numbers in brackets, such as [F§7], refer to the working notes `FINDINGS_2.md`, which hold the full tables. The measurements of §3, §§4.2–4.5 and §§5–8 were preregistered; §4.1 is exploratory, and §4.5 contains one exploratory remark on inventory, and §2.3 summarises the companion note. §3 and §4.1 restate results first reported in the companion note's public data package; the new measurements of this paper are §§4.2–8, including §§4.3–4.5. Post-hoc analyses are labelled as such.*
 
 ## Abstract
 
 Langton's ant wanders chaotically before it builds its period-104 highway. We ask what sets the length of this transient and how fast the chaotic phase explores the plane. We answer with preregistered measurements.
 
-We start from a decomposition first reported in the data package of a companion note: on 5×5 initial colourings, capture is rate-limited by how often the chaos produces long legal runs, that is, runs of turns that are locally consistent with the highway, and a legal run of at least 104 steps becomes the highway with probability 0.950. The new measurements begin here. On a fresh sample of 10⁶ configurations, the hazard per newly visited cell falls by about 17 % over 1,000–6,000 explored cells. About 87 % of this fall is carried by a decline in the frequency of long legal runs (95 % CI 84–89 %). The success probability of those runs falls by only about 13 % of the drift.
+We start from a decomposition first reported in the data package of a companion note: on 5×5 initial colourings, capture is rate-limited by how often the chaos produces long legal runs, that is, runs of turns that are locally consistent with the highway, and a legal run of at least 104 steps becomes the highway with probability 0.950. The new measurements begin here. On a fresh sample of 10⁶ configurations, the hazard per newly visited cell falls by about 17 % over 1,000–6,000 explored cells. About 87 % of this fall is carried by a decline in the frequency of long legal runs (95 % CI 84–89 %). The success probability of those runs falls by only about 13 % of the drift. Following runs from length 22, the drift sits in their survival to length 114, not in their births. Early failure far from capture rises within an orbit rather than through selection of orbits. On the success side, whether a run that reaches length 100 succeeds is almost fixed by its first 30 turns. When a run with a bad start fails after length 100, a single cell decides it: flipping that cell rescues 91 % of such runs. In most cases that cell lies on the ant's track just before the run, and the run returns to it after step 100. Why runs with good starts fail before length 100, which carries the drift, remains open.
 
 On random backgrounds, in which each cell is black independently with probability q, the growth exponent of the visited set rises from 0.86 to 0.92 as q goes from 1/9 to 1/2. This is the setting of the flipping-rotator Lorentz lattice gas, where an exponent 7/8 had been reported. At low density (q ≤ 0.03), highways form and break. Removing the highway segments from the clock does not recover the exponent of pure chaos: it is not monotone in q and does not connect to the all-white value 0.749. The excess is carried over by location. After a highway breaks and before the ant returns to the old cloud, the chaos gains new cells much closer to the rate of a fresh start than to that of a continuing cloud (location index 0.72–0.85 on a scale from 0 to 1). Treating the first 208 steps after each break as highway removes only 6 % of the excess.
 
@@ -30,12 +30,14 @@ A companion note [Osaki, NOTE] certifies the highway for all sparse initial colo
 2. **How does the chaotic phase grow?** Survivors in the 5×5 census grow as Ā(t) ≈ 1.53·t^0.734, whereas the Lorentz-gas value is 7/8. What accounts for the difference?
 3. **Is there a simple mechanism behind the growth at low density,** where highways repeatedly form and break?
 
-**Method.** The measurements of §3, §4.2 and §§5–8 were preregistered: the definitions, estimators and decision criteria were fixed in a document committed to version control before the measurement was run. Deviations are reported next to the results, and post-hoc analyses are labelled. The frailty fit of §4.1 is exploratory. We report verdicts in the preregistered wording ("supported", "partially supported", "not supported"), including the cases where our own expectations failed.
+**Method.** The measurements of §3, §§4.2–4.5 and §§5–8 were preregistered: the definitions, estimators and decision criteria were fixed in a document committed to version control before the measurement was run. Deviations are reported next to the results, and post-hoc analyses are labelled. The frailty fit of §4.1 is exploratory. We report verdicts in the preregistered wording ("supported", "partially supported", "not supported"), including the cases where our own expectations failed.
 
 **Contributions.** §3 and §4.1 restate earlier results and are not counted as contributions of this paper. The new contributions are the measurements of §§4.2–8 and their combination into a single picture.
 
 **Summary of findings.**
 - Capture is rate-limited by the frequency of long legal runs (§3, restated). The decline of the hazard with exploration is carried mostly by that frequency (§4.2, new).
+- That frequency falls through the survival of runs from length 22 to 114, not through their births, and early failure far from capture rises within an orbit (§§4.3–4.4, new).
+- Among runs reaching length 100, success is almost fixed by a run's first 30 turns. A run with a bad start that fails after length 100 is decided by one cell on the ant's recent track (§4.5, new). This explains the residual failure of long runs, not the frequency drift.
 - On random backgrounds with q ≥ 1/9 the growth exponent rises with the density of black cells (§5).
 - At low density, removing highway segments from the clock leaves a carry-over effect tied to location (§6–7).
 - A renewal model with merging captures this effect, with a residual pointing to the merging rule (§8).
@@ -159,9 +161,61 @@ Table 2. Hazard decomposition at L_att = 104.
 - Over A = 1,000–6,000 the hazard falls by about 17 % while the success probability falls from 0.946 to 0.919, about 13 % of the drift. The fall in p is statistically significant, so p is not constant.
 - At L_att = 52 (reported, not judged), where both factors have room, S_α = 0.583 (0.532 to 0.635). At 156, S_α = 0.893.
 
-**What this does and does not show.** The decomposition says which factor the drift appears in, not where heterogeneity lies. A falling attempt rate could come from selection on heterogeneous configurations or from a homogeneous change as the explored region grows; a slightly falling success rate could also arise from H_geo, which we have not tested here. We claim only that the drift is carried by the frequency of long legal runs.
+**What this does and does not show.** The decomposition says which factor the drift appears in, not where heterogeneity lies. A falling attempt rate could come from selection on heterogeneous configurations or from a homogeneous change as the explored region grows; a slightly falling success rate could also arise from H_geo, which we have not tested here. We claim only that the drift is carried by the frequency of long legal runs. §4.4 addresses the selection question for one proxy only: early failure of runs with good entrances far from capture rises within an orbit.
 
 **Post-hoc.** The failure rate per explored cell, α − h, falls with A for L_att = 52 (3.41 → 3.15 per 10³) but rises for L_att = 104 (0.088 → 0.112) and 156 (0.007 → 0.036). Long legal runs fail slightly more often as debris accumulates, in line with H_geo.
+
+### 4.3 Where the frequency drift sits: survival from length 22 (preregistered)
+*[F§11–13; preregistration `PREREG_fate.md`; code `fate_confirm.py`.]*
+
+§4.2 located the drift in the frequency of long legal runs. Here we ask at which stage of a run's life the frequency falls.
+
+**Conventions for §§4.3–4.5.** Write a window by the time of its last turn. Let lastv be the time of the illegal window that ends the previous run, and use the relative time rel = t − lastv. The run starts at rel = 1; its *step s* is the turn at rel = s. A run has *length* ℓ if the windows ending at rel = 1, …, ℓ are legal and the one ending at rel = ℓ + 1 is not, so it fails at step ℓ + 1. The run's *word* is its turn letters from rel = −8 on, the first letter of its first legal window. In these sections a run *succeeds* if it reaches length 114, which is almost always capture (F§11). This differs from §3 and §4.2, where success means that an attempt of length ≥ 104 is the final run.
+
+**Entrances.** We call the first 30 turn letters of a run's word its *entrance*; it covers steps 1–21. An exploratory pass on the §3 sample (F§11–12) found that the success of runs reaching length 100 is almost determined by the entrance. Per entrance, the success probability is either ≥ 0.958 or ≤ 0.061. From that pass we froze two lists: 15 good entrances (G) and 9 bad entrances (B). We then tested them on a fresh sample of 10⁶ configurations (seed 20261214), excluding the families of all earlier samples.
+
+**Results.**
+- Runs reaching length 100 with a G entrance succeeded with probability 0.9956 (0.9955–0.9957). With a B entrance the probability was 0.050 (0.048–0.052). Every individual entrance with at least 100 runs met its threshold.
+- Outside the 54 entrances seen in the exploratory pass lie 0.0028 % of runs reaching length 100.
+- For G entrances, write the rate of runs reaching length 114 per explored cell as r = n · P. Here n is the birth rate of runs reaching length 22 and P is the survival probability from 22 to 114. On log A the slopes are:
+  - b_r = −0.112 (−0.126 to −0.098);
+  - b_n = +0.020 (+0.012 to +0.029);
+  - b_P = −0.132.
+  The survival share is S_P = 1.18 (1.10 to 1.28). The drift is carried entirely by survival from 22 to 114, and births rise slightly.
+- Robustness: shifting the word start by −4, −13 and −18 steps leaves the bimodality intact. At most 0.56 % of runs belong to entrances with intermediate success.
+
+### 4.4 Early failure far from capture rises within an orbit (preregistered)
+*[F§14; preregistration `PREREG_drift.md`; code `drift_confirm.py`.]*
+
+A falling survival probability could come from two sources. One is selection: orbits differ, and late-captured orbits dominate large A. The other is a within-orbit change. Comparing runs before and after within an orbit is biased, because reaching length 114 almost always means capture. We therefore measured early failure, 1[failure before length 30]. It carries about two thirds of the survival drift. We measured it only for G runs whose birth lies at least 1,000 explored cells before capture, on a fresh sample (seed 20261215).
+- Pooled slope on log A: 0.078 (0.069–0.087).
+- Within-orbit slope: 0.079 (0.066–0.093).
+- Ratio ρ = 1.02 (0.89–1.15). For this proxy the verdict is within-orbit change ("environment"). It does not cover the remaining third of the survival drift (lengths 30–114) or runs near capture.
+- The ratio stayed between 0.88 and 1.03 under the reported variations of the capture margin and the threshold.
+- Comparing cohorts at fixed A shows no consistent selection gradient.
+- What this cannot separate: A and elapsed time. "Within-orbit" means something that changes along an orbit, not necessarily the amount of debris.
+
+### 4.5 What decides a failing run (preregistered)
+*[F§15–17; preregistrations `PREREG_counterfactual.md`, `PREREG_geometry.md`; code `cf_confirm.py`, `geom_confirm.py`.]*
+
+**Scope.** §§4.3–4.4 place the drift in early failures of runs with good entrances, before length 100. This section concerns a different population: runs with bad entrances that fail after length 100. They are about 5 % of runs reaching length 100, so this section accounts for the residual failure of long runs (the success side of §4.2), not for the frequency drift. Why good-entrance runs fail before length 100 remains open.
+
+**Counterfactual flips.** At the start of a run, before its first read, we flipped the colour of one cell and re-ran the same run on the edited board. We used a fresh sample (seed 20261216) and took all 48,685 B runs that reached length 100 and then failed.
+- Flipping the cell read at the failing step rescued 0.909 (0.906–0.912) of them to length 114.
+- Among rescuing single flips, 0.994 were that cell itself, with the entrance unchanged.
+- At most two flips sufficed for 0.979 of the runs.
+- Rescued runs stayed legal to length 400 in 99.7 % of cases.
+- In 71 % of the rescues, the deciding cell had last been read at rel = −13. In 91 % it was first read inside the run at step 107.
+
+**Geometry of the deciding read (preregistered).** An exploratory pass on the §3 sample (F§16) was confirmed on a fresh sample of 10⁶ configurations (seed 20261217), excluding the families of all earlier samples (F§17). We reconstruct the ant's path from the turn letters alone. The colour of a re-read cell equals the letter of its previous visit; this is an identity of the rule, and we used it as a code check on 1.6 × 10⁷ recorded re-reads.
+- A *late re-read* is a read at steps 100–113 of a cell whose previous visit lies at rel = −60 to −9, that is, on the ant's track just before the word. Among runs reaching length 100, late re-reads occur in 0.875 (0.872–0.878) of B runs and in 8 of 100,095 G runs.
+- For the dominant bad entrance (81 % of B runs reaching length 100), the path returns at step 107 to the cell visited at rel = −13, in 0.819 (0.815–0.822) of runs that reach that step. When the earlier letter there is L, the run fails at step 107 by construction (31,730 runs). The empirical content is the return itself and the fact that all 2,178 runs with R reached length 114 (lower bound 0.998).
+- The entrance's success probability among runs that reach step 107 decomposes as 0.819 × 0.064 (returning runs whose letter is R) + 0.181 × 0.053 (runs that do not return) ≈ 0.062. The share of R falls along the run: 0.268 at length 22, 0.111 at step 107, 0.064 among returners.
+- Two other bad entrances return at step 107 to the cell visited at rel = −9. That letter opens the illegal window just before the run, so it is forced to be L, and those entrances fail whenever the path returns there. For the remaining six bad entrances, late re-reads occur in 0.33–1.00 of runs, depending on the entrance. For four of them, most failures are not explained this way. This was reported, not judged.
+
+On this account, an entrance is bad because its legal continuation returns, after step 100, to a cell on the ant's recent track whose colour the entrance does not fix.
+
+**What this does not show.** The flips are edits of the board, not something the dynamics does. How often the dynamics supplies the right colour is a separate question; we report the share of R but not its cause. Cells visited more than 60 steps earlier, and fresh cells, are outside the geometric account. We also tried an operational "inventory", the number of greedy repairs a failing G run needs (F§16). Greedy repair often fails where an exact two-flip repair exists, so this quantity is not usable, and we do not report it.
 
 ## 5. Random backgrounds and the Lorentz lattice gas
 *[F§6; preregistration `PREREG_bridge.md`; code `bridge_mishra.py`; curves `paper2/figdata/bridge.json`.]*
@@ -268,21 +322,22 @@ M1 is a prediction conditional on the observed epoch structure, not a prediction
 
 **A methodological point.** Removing highway segments from the clock is not enough to measure chaotic growth. A highway moves the ant, and the chaos that follows starts on fresh ground. Any measurement of chaotic exponents at low background density, or from sparse initial colourings, must treat this renewal explicitly.
 
-**Toward a proof.** The measurements isolate the component that a proof would have to control. Success of long legal runs is nearly certain, and the highway-type failures among them are geometric. What remains is a lemma stating that chaos produces long legal runs at a rate per explored cell bounded away from zero. (The rate is not constant: it falls by about 15 % over 1,000–6,000 explored cells, §4.2.) We do not claim such a lemma; it is the open core of the conjecture.
+**Toward a proof.** The measurements isolate the component that a proof would have to control. Success of long legal runs is nearly certain, and the highway-type failures among them are geometric. What remains is a lemma stating that chaos produces long legal runs at a rate per explored cell bounded away from zero. (The rate is not constant: it falls by about 15 % over 1,000–6,000 explored cells, §4.2.) We do not claim such a lemma; it is the open core of the conjecture. §4.5 closes the success side. A run with a bad entrance fails, in the dominant case, because its legal continuation returns after step 100 to one cell on the ant's recent track whose colour the entrance does not fix. Runs with good entrances do not make that return. The open lemma therefore concerns the frequency side: how often chaos produces good entrances and keeps them from failing before length 100. §§4.3–4.4 show that this is where the drift sits, and its mechanism is not known.
 
 **Limitations.**
 - All random-background measurements stop at τ or t = 10⁵; local slopes still drift at that horizon.
 - The highway segments are operational (§2.4), not certified.
 - M1 is conditional on observed epoch boundaries and returns, and its merging rule is an assumption that the data partly contradict.
-- The drift decomposition of §4.2 does not locate heterogeneity.
+- The drift decomposition of §4.2 does not locate heterogeneity. The within-orbit result of §4.4 covers one proxy and cannot separate explored area from elapsed time.
+- The counterfactual flips of §4.5 are edits of the board, not events of the dynamics.
 - Box configurations and random backgrounds are different ensembles; we connect them only qualitatively.
 - Several analyses in §§6–8 were designed after looking at earlier results in the same line. Each was preregistered before its own measurement and run on fresh realisations, except the code checks.
 
 ## 10. Reproducibility
-- Code: `attempts.py`, `attempts_analysis.py`, `frailty_test.py`, `heterogeneity.py`, `bridge_mishra.py`, `density_sweep.py`, `carryover.py`, `renewal.py`; figure data `paper2/figdata.py`.
-- Preregistrations: `PREREG_attempts.md`, `PREREG_heterogeneity.md`, `PREREG_bridge.md`, `PREREG_density.md`, `PREREG_carryover.md`, `PREREG_renewal.md`. Each was committed before its measurement.
-- Seeds: 11 (attempts), 7 (A_cap sample), 20261213 (drift decomposition), 20261207 (bridge), 20261208 (density), 20261209 (carry-over), 20261210 / 20261211 (renewal).
-- Code checks: `carryover_codecheck.py`, `renewal_codecheck.py`, `heterogeneity_check.log`. Disclosed deviations are listed next to each result in the working notes.
+- Code: `attempts.py`, `attempts_analysis.py`, `frailty_test.py`, `heterogeneity.py`, `fate_confirm.py`, `drift_confirm.py`, `cf_confirm.py`, `geom_confirm.py`, `bridge_mishra.py`, `density_sweep.py`, `carryover.py`, `renewal.py`; figure data `paper2/figdata.py`.
+- Preregistrations: `PREREG_attempts.md`, `PREREG_heterogeneity.md`, `PREREG_fate.md`, `PREREG_drift.md`, `PREREG_counterfactual.md`, `PREREG_geometry.md`, `PREREG_bridge.md`, `PREREG_density.md`, `PREREG_carryover.md`, `PREREG_renewal.md`. Each was committed before its measurement.
+- Seeds: 11 (attempts), 7 (A_cap sample), 20261213 (drift decomposition), 20261214 (entrances), 20261215 (within-orbit drift), 20261216 (counterfactual flips), 20261217 (geometry), 20261207 (bridge), 20261208 (density), 20261209 (carry-over), 20261210 / 20261211 (renewal).
+- Code checks: `carryover_codecheck.py`, `renewal_codecheck.py`, `heterogeneity_check.log`, `fate_confirm_check*.json`, `drift_confirm_check.json`, `cf_confirm_check.json`, `geom_confirm_check.json`. Disclosed deviations are listed next to each result in the working notes.
 - Public archive: doi:10.5281/zenodo.25009120 (v1.0.0, a single-commit snapshot of the package). TODO: whether the git history with the preregistration timestamps is published.
 
 ## References
