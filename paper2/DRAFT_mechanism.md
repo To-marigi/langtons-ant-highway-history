@@ -1,6 +1,6 @@
-# Draft: mechanism sections for paper2 (§4.3–4.5), from FINDINGS_2 §§11–16
+# Draft: mechanism sections for paper2 (§4.3–4.5), from FINDINGS_2 §§11–17
 
-Status: draft for review, not merged into `paper.md`. Preregistered results (F§13–15) are stated as findings. Exploratory results (F§11–12, F§16) are labelled as such and are not used as claims. The generative question (why chaos produces long legal runs at a steady rate) stays open, as in §9.
+Status: draft for review, not merged into `paper.md`. Preregistered results (F§13–15, F§17) are stated as findings. Exploratory results (F§11–12, F§16) are labelled as such and are not used as claims. The generative question (why chaos produces long legal runs at a steady rate) stays open, as in §9.
 
 Proposed placement: after §4.2, as §4.3–4.5. Section 4's title stays "What carries the drift of the hazard".
 
@@ -34,8 +34,8 @@ A falling survival probability could come from two sources. One is selection: or
 - Comparing cohorts at fixed A shows no consistent selection gradient.
 - What this cannot separate: A and elapsed time. "Within-orbit" means something that changes along an orbit, not necessarily the amount of debris.
 
-### 4.5 What decides a failing run (preregistered, with an exploratory account)
-*[F§15–16; preregistration `PREREG_counterfactual.md`; code `cf_confirm.py`, `explore_entrance_geometry*.py`.]*
+### 4.5 What decides a failing run (preregistered)
+*[F§15–17; preregistrations `PREREG_counterfactual.md`, `PREREG_geometry.md`; code `cf_confirm.py`, `geom_confirm.py`.]*
 
 **Counterfactual flips.** At the start of a run, before its first read, we flipped the colour of one cell and re-ran the same run on the edited board. We used a fresh sample (seed 20261216) and took all 48,685 B runs that reached length 100 and then failed.
 - Flipping the cell read at the failing step rescued 0.909 (0.906–0.912) of them to length 114.
@@ -44,13 +44,15 @@ A falling survival probability could come from two sources. One is selection: or
 - Rescued runs stayed legal to length 400 in 99.7 % of cases.
 - In 71 % of the rescues, the deciding cell had last been read 13 steps before the run start. In 91 % it was first read inside the run at step 107.
 
-**Exploratory account (§3 sample, not preregistered).** Reconstruct the ant's path from the turn letters alone. The colour of a re-read cell equals the letter of its previous visit. This is an identity of the rule; we used it as a code check on all 7.6 × 10⁶ recorded re-reads.
-- Among runs reaching length 100, 87.6 % of B runs but none of 20,020 G runs re-read a cell between steps 100 and 113 whose previous visit precedes the word. (Visits more than 60 steps earlier are not counted.)
-- For the dominant bad entrance (81 % of B runs reaching length 100), the path returns at step 107 to the cell visited 13 steps before the run start. When that earlier letter is L, the run fails at step 107 by construction (6,227 runs). The empirical content is the return itself and the fact that all 407 runs with R reached length 114.
-- For two other bad entrances, the re-read at step 107 is of the cell visited 9 steps before the run start. That letter opens the illegal window just before the run, and it is forced to be L. Those entrances fail whenever the path returns there; none of their runs reaching length 100 succeeded. For the remaining six bad entrances (1,299 runs reaching 100), this account explains between 22 % and 99 % of failures, depending on the entrance.
-- On this account, an entrance is bad because its legal continuation returns, after step 100, to a cell whose colour the entrance does not fix.
+**Geometry of the deciding read (preregistered).** An exploratory pass on the §3 sample (F§16) was confirmed on a fresh sample of 10⁶ configurations (seed 20261217), excluding the families of all earlier samples (F§17). We reconstruct the ant's path from the turn letters alone. The colour of a re-read cell equals the letter of its previous visit; this is an identity of the rule, and we used it as a code check on 1.6 × 10⁷ recorded re-reads.
+- A *late re-read* is a read at steps 100–113 of a cell whose previous visit lies 9–60 steps before the run start, that is, on the ant's track just before the word. Among runs reaching length 100, late re-reads occur in 0.875 (0.872–0.878) of B runs and in 8 of 100,095 G runs.
+- For the dominant bad entrance (81 % of B runs reaching length 100), the path returns at step 107 to the cell visited 13 steps before the run start, in 0.819 (0.815–0.822) of runs that reach that step. When the earlier letter there is L, the run fails at step 107 by construction (31,730 runs). The empirical content is the return itself and the fact that all 2,178 runs with R reached length 114 (lower bound 0.998).
+- The entrance's success probability, 0.062, is therefore set mainly by how often that one letter is R among returning runs (0.064). The share of R falls along the run: 0.268 at length 22, 0.111 at step 107, 0.064 among returners.
+- Two other bad entrances return at step 107 to the cell visited 9 steps before the run start. That letter opens the illegal window just before the run, so it is forced to be L, and those entrances fail whenever the path returns there. For the remaining six bad entrances, late re-reads occur in 0.33–1.00 of runs, depending on the entrance. For four of them, most failures are not explained this way. This was reported, not judged.
 
-**What this does not show.** The flips are edits of the board, not something the dynamics does. How often the dynamics supplies the right colour is a separate question. The exploratory account has not been tested on a fresh sample. We also tried an operational "inventory", the number of greedy repairs a failing G run needs (F§16). Greedy repair often fails where an exact two-flip repair exists, so this quantity is not usable, and we do not report it.
+On this account, an entrance is bad because its legal continuation returns, after step 100, to a cell on the ant's recent track whose colour the entrance does not fix.
+
+**What this does not show.** The flips are edits of the board, not something the dynamics does. How often the dynamics supplies the right colour is a separate question; we report the share of R but not its cause. Cells visited more than 60 steps earlier, and fresh cells, are outside the geometric account. We also tried an operational "inventory", the number of greedy repairs a failing G run needs (F§16). Greedy repair often fails where an exact two-flip repair exists, so this quantity is not usable, and we do not report it.
 
 ---
 
@@ -58,5 +60,5 @@ A falling survival probability could come from two sources. One is selection: or
 - §4.2's closing paragraph ("A falling attempt rate could come from selection … or from a homogeneous change"): §4.4 answers it only for the proxy (early failure of G runs far from capture). Keep the paragraph and add a forward pointer that says exactly that.
 - Abstract and introduction: add one sentence on §4.3–4.5. Keep "new contributions" as §§4.2–8 plus integration, now including §4.3–4.5.
 - §9 "Toward a proof": add that the decisive failures are single-cell and geometric (§4.5), so the open lemma concerns the frequency of good entrances, not the success of long runs.
-- Reproducibility (§10): add `PREREG_fate.md`, `PREREG_drift.md`, `PREREG_counterfactual.md` and their seeds 20261214, 20261215, 20261216, plus the code checks `fate_confirm_check*.json`, `drift_confirm_check.json` and `cf_confirm_check.json`.
+- Reproducibility (§10): add `PREREG_fate.md`, `PREREG_drift.md`, `PREREG_counterfactual.md`, `PREREG_geometry.md` and their seeds 20261214, 20261215, 20261216, 20261217, plus the code checks `fate_confirm_check*.json`, `drift_confirm_check.json`, `cf_confirm_check.json` and `geom_confirm_check.json`. Note the §17 deviation (2 G orbits at the record cap; verdict unchanged at cap 400).
 - The §13 Δ = 4,077 bin was a code error, corrected in F§13. The paper does not report that bin.
