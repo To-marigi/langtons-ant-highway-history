@@ -1,8 +1,8 @@
-# Draft: mechanism sections for paper2 (§4.3–4.5), from FINDINGS_2 §§11–17
+# Draft: mechanism sections for paper2 (§4.3–4.6), from FINDINGS_2 §§11–19
 
-Status: draft for review, not merged into `paper.md`. Preregistered results (F§13–15, F§17) are stated as findings. Exploratory results (F§11–12, F§16) are labelled as such and are not used as claims. The generative question (why chaos produces long legal runs at a steady rate) stays open, as in §9.
+Status: draft for review, not merged into `paper.md`. Preregistered results (F§13–15, F§17, F§19) are stated as findings. Exploratory results (F§11–12, F§16) are labelled as such and are not used as claims. The generative question (why chaos produces long legal runs at a steady rate) stays open, as in §9.
 
-Proposed placement: after §4.2, as §4.3–4.5. Section 4's title stays "What carries the drift of the hazard".
+Proposed placement: after §4.2, as §4.3–4.6. Section 4's title stays "What carries the drift of the hazard".
 
 ---
 
@@ -54,11 +54,26 @@ On this account, an entrance is bad because its legal continuation returns, afte
 
 **What this does not show.** The flips are edits of the board, not something the dynamics does. How often the dynamics supplies the right colour is a separate question; we report the share of R but not its cause. Cells visited more than 60 steps earlier, and fresh cells, are outside the geometric account. We also tried an operational "inventory", the number of greedy repairs a failing G run needs (F§16). Greedy repair often fails where an exact two-flip repair exists, so this quantity is not usable, and we do not report it.
 
+### 4.6 A good entrance is a narrow gate (preregistered)
+*[F§19; preregistration `PREREG_echo.md` (two stages, both committed before the measurement); code `echo_confirm.py`.]*
+
+§4.5 used a run-level outcome: does this run reach length 114? For a successful run that outcome carries no information. Changing any colour the run reads changes its word, and the run stops being legal. Here we use an orbit-level outcome instead: the time until a run reaching length 114 starts.
+
+At the start of a run, before its first read, we flipped one cell chosen by its age Δ. This is the cell read Δ steps before the illegal window that precedes the run (Δ = 0–60) and not read again since. We then followed the orbit for up to 10⁶ steps. We used a fresh sample of 10⁶ configurations (seed 20261218), excluding the families of all earlier samples: 999,043 successful G runs and 49,033 B runs that reached length 100 and then failed.
+
+- **Breaking a good run sends the orbit back to chaos.** Consider the flips that broke a successful G run, that is, flips of a cell re-read at step 22 or later. In only 0.2418 (0.2415–0.2421) of them did a run reaching length 114 start within 200 steps of the failing read. The median recovery time was 1,828 steps (quartiles 258 and 5,692), the same order as a whole transient of a 5×5 configuration (mean 4,251 steps).
+- The old cells whose flip rescues a failed B run lie at Δ = 9, 13 or 17 in 0.942 (0.940–0.945) of rescues. This re-confirms §4.5 within Δ ≤ 60.
+- Successful G runs almost never re-read the cells of Δ = 9–13 at step 22 or later: 0.0027 (0.0026–0.0028). These are the cells that decide B runs (§4.5).
+
+So a good entrance is not a basin that absorbs nearby perturbations. It is a narrow gate. One changed colour on the path of a run about to be captured typically costs a fresh period of chaos.
+
+**What this does not show.** The flips are edits of the board, not something the dynamics does. Length 114 is close to capture but not the same, and the edited boards are not covered by the exhaustive 5×5 check. Counts are per flip, and several flips come from one run, so the intervals are family bootstraps. Recovery after a natural failure of a run reaching length 100 is 5–10 times faster at matched A. We report this but do not interpret it, because natural failures are mostly B runs and the two groups differ in composition.
+
 ---
 
 ## Notes for the merge (not paper text)
 - §4.2's closing paragraph ("A falling attempt rate could come from selection … or from a homogeneous change"): §4.4 answers it only for the proxy (early failure of G runs far from capture). Keep the paragraph and add a forward pointer that says exactly that.
-- Abstract and introduction: add one sentence on §4.3–4.5. Keep "new contributions" as §§4.2–8 plus integration, now including §4.3–4.5.
-- §9 "Toward a proof": add that the decisive failures are single-cell and geometric (§4.5), so the open lemma concerns the frequency of good entrances, not the success of long runs.
-- Reproducibility (§10): add `PREREG_fate.md`, `PREREG_drift.md`, `PREREG_counterfactual.md`, `PREREG_geometry.md` and their seeds 20261214, 20261215, 20261216, 20261217, plus the code checks `fate_confirm_check*.json`, `drift_confirm_check.json`, `cf_confirm_check.json` and `geom_confirm_check.json`. Note the §17 deviation (2 G orbits at the record cap; verdict unchanged at cap 400).
+- Abstract and introduction: add one sentence on §4.3–4.6. Keep "new contributions" as §§4.2–8 plus integration, now including §4.3–4.6.
+- §9 "Toward a proof": add that the decisive failures are single-cell and geometric (§4.5), so the open lemma concerns the frequency of good entrances, not the success of long runs. Add from §4.6 that reaching a good entrance cannot be treated as capture: one flipped cell on the run's path sends the orbit back to chaos in about three quarters of cases, so the lemma must concern passing the gate, not only reaching it.
+- Reproducibility (§10): add `PREREG_fate.md`, `PREREG_drift.md`, `PREREG_counterfactual.md`, `PREREG_geometry.md` and their seeds 20261214, 20261215, 20261216, 20261217, plus the code checks `fate_confirm_check*.json`, `drift_confirm_check.json`, `cf_confirm_check.json` and `geom_confirm_check.json`. Note the §17 deviation (2 G orbits at the record cap; verdict unchanged at cap 400). Add `PREREG_echo.md` (Stage 1 af2991d, Stage 2 212f85f), seed 20261218, and the code checks `echo_confirm_check5.json` (exploratory values reproduced exactly) and `echo_confirm_check15.json` (0 mismatches against the §15 flip record on 8,434 runs). Note the §19 deviation (1 orbit over the cap of 4 target runs; verdict unchanged at cap 16).
 - The §13 Δ = 4,077 bin was a code error, corrected in F§13. The paper does not report that bin.
