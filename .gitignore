@@ -19,3 +19,5 @@ explore_drift_*.npz
 drift_confirm_raw_*.npz
 explore_cf_*.npz
 cf_confirm_raw_*.npz
+explore_geom_*.npz
+explore_inventory_*.npz
