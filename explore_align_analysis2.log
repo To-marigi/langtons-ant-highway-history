@@ -1,0 +1,13 @@
+B window failures with l >= 100: 9631; l - max a: [(16, 8138), (17, 645), (39, 274), (19, 230), (34, 99), (43, 77), (40, 59), (18, 48)]
+G window failures with l >= 100: 888; l - max a: [(41, 391), (1, 256), (0, 145), (4, 36), (18, 17), (3, 17), (2, 10), (34, 6)]
+other window failures with l >= 100: 70; l - max a: [(43, 14), (58, 12), (38, 6), (21, 4), (36, 3), (52, 3), (31, 3), (41, 2)]
+B successes reaching 100: final l - final a: [(16, 506), (17, 17), (19, 3), (18, 1)]
+H2 non-B part: window failures >= 104 not in B: 924, with max a < 104: 448 (0.4848)
+window L_att 104: failures 10451, p = 0.9503
+window L_att 110: failures 898, p = 0.9955
+window L_att 114: failures 459, p = 0.9977
+window L_att 118: failures 447, p = 0.9978
+window L_att 122: failures 439, p = 0.9978
+window L_att 126: failures 424, p = 0.9979
+aligned L_att 104: failures 476, p = 0.9976
+longest factor of W occurring at two different phases: 19 letters
