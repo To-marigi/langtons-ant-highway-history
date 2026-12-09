@@ -24,3 +24,4 @@ explore_inventory_*.npz
 geom_confirm_raw_*.npz
 explore_echo_*.npz
 echo_confirm_raw_*
+explore_live_*.npz
