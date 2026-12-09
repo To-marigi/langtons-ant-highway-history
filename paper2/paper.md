@@ -76,7 +76,7 @@ The **chaos clock** τ counts the steps outside segments. **A_c(τ)** counts fir
 ## 3. Capture is rate-limited by the frequency of long legal runs
 *[F§5; preregistration `PREREG_attempts.md`; code `attempts.py`, `attempts_analysis.py`.]*
 
-This decomposition was first reported in the public data package of the companion note [Osaki, data package; DOI to be added]. We restate it here as the basis for the results that follow.
+This decomposition was first reported in the public data package of the companion note [Osaki, data package, doi:10.5281/zenodo.25009120]. We restate it here as the basis for the results that follow.
 
 ### 3.1 Definitions
 A window of ten consecutive turns is *legal* if it occurs in the turn word of the standard highway (the set ℒ₁₀ of Ke [2026]). A *legal run* is the stretch between two illegal windows. An *attempt* is a legal run of length at least L_att. The main threshold is L_att = 104, one highway period; 52, 156 and 208 are sensitivity thresholds. The final legal run, which never ends, is the success; all earlier attempts are failures. Each orbit therefore has exactly one success.
@@ -115,7 +115,7 @@ Table 1. Decomposition by threshold.
 *[F§4, F§10; preregistration `PREREG_heterogeneity.md`; code `frailty_test.py`, `heterogeneity.py`.]*
 
 ### 4.1 A frailty description (exploratory)
-This frailty fit was first reported in the public data package of the companion note [Osaki, data package; DOI to be added]. We restate it here as the basis for §4.2. The analysis was not preregistered. On a random sample of 200,000 box configurations we left-truncated the explored-cell count at capture, A_cap, at a₀ and fitted three models to A_cap − a₀ by maximum likelihood.
+This frailty fit was first reported in the public data package of the companion note [Osaki, data package, doi:10.5281/zenodo.25009120]. We restate it here as the basis for §4.2. The analysis was not preregistered. On a random sample of 200,000 box configurations we left-truncated the explored-cell count at capture, A_cap, at a₀ and fitted three models to A_cap − a₀ by maximum likelihood.
 
 | a₀ | n | exponential λ (/10³) | gamma frailty λ, θ | LR vs exp. | Weibull k | LR vs exp. |
 |---|---|---|---|---|---|---|
@@ -283,14 +283,14 @@ M1 is a prediction conditional on the observed epoch structure, not a prediction
 - Preregistrations: `PREREG_attempts.md`, `PREREG_heterogeneity.md`, `PREREG_bridge.md`, `PREREG_density.md`, `PREREG_carryover.md`, `PREREG_renewal.md`. Each was committed before its measurement.
 - Seeds: 11 (attempts), 7 (A_cap sample), 20261213 (drift decomposition), 20261207 (bridge), 20261208 (density), 20261209 (carry-over), 20261210 / 20261211 (renewal).
 - Code checks: `carryover_codecheck.py`, `renewal_codecheck.py`, `heterogeneity_check.log`. Disclosed deviations are listed next to each result in the working notes.
-- TODO: public archive (DOI), and whether the git history with the preregistration timestamps is published.
+- Public archive: doi:10.5281/zenodo.25009120 (v1.0.0, a single-commit snapshot of the package). TODO: whether the git history with the preregistration timestamps is published.
 
 ## References
 - C. G. Langton, Studying artificial life with cellular automata, *Physica D* 22(1–3) (1986) 120–149.
 - H.-F. Meng, E. G. D. Cohen, Growth, self-randomization, and propagation in a Lorentz lattice gas, *Phys. Rev. E* 50(4) (1994) 2482–2487, doi:10.1103/PhysRevE.50.2482.
 - P. Grosfils, J. P. Boon, E. G. D. Cohen, L. A. Bunimovich, Propagation and organization in lattice random media, *J. Stat. Phys.* 97(3–4) (1999) 575–608, doi:10.1023/A:1004611208149.
 - S. Mishra, S. Bhattacharya, B. Webb, E. G. D. Cohen, Subdiffusion, anomalous diffusion and propagation of a particle moving in random and periodic media, *J. Stat. Phys.* 162(4) (2016) 855–868, doi:10.1007/s10955-016-1448-5; arXiv:1509.06481.
-- H. Ke, Local Factor Rigidity and Mass–Defect Bounds for Langton's Ant, v0.1.1, preprint (2026), https://www.kehao.me/papers/langtons-ant-factors/paper-v0.1.1.pdf.
-- K. Osaki, Langton's ant: exhaustive census to six black cells, periodic-highway exclusion to period 52, and independent verification of recent finite computations (2026), DOI to be added.
-- K. Osaki, public data package accompanying the note above (code, preregistrations, results; contains the working notes FINDINGS_2 §§1–5 in Japanese) (2026), DOI to be added.
+- H. Ke, Local Factor Rigidity and Mass–Defect Bounds for Langton's Ant, v0.1.1, preprint (2026), doi:10.5281/zenodo.23675965, https://www.kehao.me/papers/langtons-ant-factors/paper-v0.1.1.pdf.
+- K. Osaki, Langton's ant: exhaustive census to six black cells, periodic-highway exclusion to period 52, and independent verification of recent finite computations, v1.0.0 (2026), doi:10.5281/zenodo.25009120 (the note is part of the data package below).
+- K. Osaki, public data package accompanying the note above (code, preregistrations, results; contains the working notes FINDINGS_2 §§1–5 in Japanese), v1.0.0 (2026), doi:10.5281/zenodo.25009120.
 - TODO: a standard reference for the non-identifiability of frailty from a single survival curve.
