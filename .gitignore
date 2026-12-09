@@ -27,3 +27,5 @@ echo_confirm_raw_*
 explore_live_*.npz
 explore_align_*.npz
 align_confirm_raw_*.npz
+explore_gfail_*.npz
+explore_mines_*.npz
