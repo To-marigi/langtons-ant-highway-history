@@ -31,3 +31,5 @@ explore_gfail_*.npz
 explore_mines_*.npz
 explore_hyp_geom_*.npz
 direction_confirm_raw_*.npz
+explore_frontier_raw_*.npz
+frontier_confirm_raw_*.npz
