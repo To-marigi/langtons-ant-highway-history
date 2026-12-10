@@ -29,3 +29,5 @@ explore_align_*.npz
 align_confirm_raw_*.npz
 explore_gfail_*.npz
 explore_mines_*.npz
+explore_hyp_geom_*.npz
+direction_confirm_raw_*.npz
