@@ -1,0 +1,5 @@
+[1000,1500): intervals 17351240 (non-capture 16642901)  per interval: N_G 0.0721 hasZ 0.0002 hasC 0.0498 mean dA 26.74 | per 1000 new cells: target runs 2.698 Z runs 0.009 C runs 2.145 intervals 37.39
+[1500,2000): intervals 7003304 (non-capture 6683832)  per interval: N_G 0.0856 hasZ 0.0005 hasC 0.0557 mean dA 31.07 | per 1000 new cells: target runs 2.756 Z runs 0.015 C runs 2.103 intervals 32.18
+[2000,3000): intervals 4421542 (non-capture 4198446)  per interval: N_G 0.1005 hasZ 0.0008 hasC 0.0613 mean dA 35.53 | per 1000 new cells: target runs 2.830 Z runs 0.022 C runs 2.068 intervals 28.15
+[3000,6000): intervals 1256823 (non-capture 1184632)  per interval: N_G 0.1259 hasZ 0.0015 hasC 0.0699 mean dA 42.22 | per 1000 new cells: target runs 2.983 Z runs 0.035 C runs 2.061 intervals 23.69
+[6000,1000000000): intervals 22533 (non-capture 20992)  per interval: N_G 0.1726 hasZ 0.0037 hasC 0.0795 mean dA 53.50 | per 1000 new cells: target runs 3.227 Z runs 0.069 C runs 1.973 intervals 18.69
