@@ -34,3 +34,7 @@ direction_confirm_raw_*.npz
 explore_frontier_raw_*.npz
 frontier_confirm_raw_*.npz
 frontier2_confirm_raw_*.npz
+explore_p2v_*.npz
+sparse_confirm_raw_*.npz
+explore_sparse_*.npz
+explore_bigbox2_*.npz
