@@ -1,6 +1,6 @@
 # Draft: mechanism sections for paper2 (§4.3–4.6), from FINDINGS_2 §§11–19
 
-Status: draft for review, not merged into `paper.md`. Preregistered results (F§13–15, F§17, F§19) are stated as findings. Exploratory results (F§11–12, F§16) are labelled as such and are not used as claims. The generative question (why chaos produces long legal runs at a steady rate) stays open, as in §9.
+Status: §4.3–4.5 were merged into `paper.md` on 2026-12-09; §4.6 (the echo measurement) was merged on 2026-12-10 as the closing block of `paper.md` §4.5, not as a separate section. Kept for the record. Preregistered results (F§13–15, F§17, F§19) are stated as findings. Exploratory results (F§11–12, F§16) are labelled as such and are not used as claims. The generative question (why chaos produces long legal runs at a steady rate) stays open, as in §9.
 
 Proposed placement: after §4.2, as §4.3–4.6. Section 4's title stays "What carries the drift of the hazard".
 
