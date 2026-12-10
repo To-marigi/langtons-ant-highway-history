@@ -1,10 +1,13 @@
 """Recompute the mean curves needed for figures (paper2), on the same seeds as the judged runs.
 No verdict is recomputed; each block checks that the exponents reproduce the saved result files exactly.
-Outputs paper2/figdata/{bridge,density,renewal}.json.
+Outputs paper2/figdata/{bridge,density,renewal,direction}.json.
   bridge  : FINDINGS_2 §6 (bridge_mishra.py, seed 20261207, rng sequence replayed incl. bootstrap draws)
   density : FINDINGS_2 §7 (density_sweep.py, seed 20261208)
   renewal : FINDINGS_2 §9 (renewal.py, seeds 20261210 / 20261211, point estimate only)
-Usage: python paper2/figdata.py [bridge|density|renewal ...]   (default: all; finished parts are skipped)
+  direction: FINDINGS_2 §25 / paper2 §4.8 (direction_confirm.py, seed 20261219; read from the raw chunks
+             direction_confirm_raw_run_*.npz, no simulation; checks the bin table and the matched comparison
+             against direction_confirm_results.json)
+Usage: python paper2/figdata.py [bridge|density|renewal|direction ...]   (default: all; finished parts are skipped)
 """
 import os, sys, json
 import numpy as np
@@ -128,8 +131,51 @@ def renewal():
     save("renewal", res)
 
 
+def direction(nboot=200):
+    import direction_confirm as dc
+    rows = np.concatenate([np.load(os.path.join(ROOT, f"{dc.RAW}_run_{k}.npz"))["rows"] for k in range(10)])
+    D = dc.Data(rows, np.load(os.path.join(ROOT, "family_n5.npy")))
+    ref = json.load(open(os.path.join(ROOT, "direction_confirm_results.json"), encoding="utf-8"))["report"]
+    inw = D.inw == 1
+    # (a) check: the preregistered bin table is reproduced
+    for key, v in ref["bins"].items():
+        lo, hi = map(int, key.split("-")); m = (D.A >= lo) & (D.A < hi)
+        assert abs(D.inw[m].mean() - v["q"]) < 1e-12 and abs(D.succ[m].mean() - v["S"]) < 1e-12, key
+    # (b) panel 1: inward share and success by A_birth (fine log bins), family-bootstrap 95 % intervals
+    edges = [100, 200, 300, 500, 700, 1000, 1500, 2000, 3000, 4000, 6000, 10000]
+    b = np.digitize(D.A, edges) - 1; ok = (b >= 0) & (b < len(edges) - 1); nb = len(edges) - 1
+    def stats(w):
+        out = {}
+        for nm, y, m in (("q", D.inw, ok), ("S", D.succ, ok), ("s_out", D.succ, ok & ~inw), ("s_in", D.succ, ok & inw)):
+            num = np.bincount(b[m], w[m] * y[m], nb); den = np.bincount(b[m], w[m], nb)
+            out[nm] = num / np.maximum(den, 1e-300)
+        return out
+    est = stats(np.ones(len(D.A))); rng = np.random.default_rng(1); bs = {k: [] for k in est}
+    for _ in range(nboot):
+        wf = np.bincount(rng.integers(0, D.F, D.F), minlength=D.F).astype(float)[D.fi]
+        for k, v in stats(wf).items(): bs[k].append(v)
+    panel1 = dict(edges=edges, n=np.bincount(b[ok], minlength=nb).tolist(), n_inward=np.bincount(b[ok & inw], minlength=nb).tolist(),
+                  A_median=[float(np.median(D.A[b == k])) for k in range(nb)])
+    for k in est:
+        panel1[k] = r6(est[k]); panel1[k + "_lo"] = r6(np.quantile(bs[k], .025, axis=0)); panel1[k + "_hi"] = r6(np.quantile(bs[k], .975, axis=0))
+    # (c) panel 2: success by forward-box decile, outward vs inward (judged range), as in the preregistered report
+    S = (D.A >= 1000) & (D.A < 6000); fwd = D.fa / 225
+    e = np.unique(np.quantile(fwd[S], np.linspace(0, 1, 11))); d = np.clip(np.searchsorted(e, fwd, side="right") - 1, 0, e.size - 2)
+    panel2 = dict(edges=r6(e), rows=[])
+    for k in range(e.size - 1):
+        m = S & (d == k)
+        panel2["rows"].append(dict(n_out=int((m & ~inw).sum()), n_in=int((m & inw).sum()),
+                                   s_out=float(D.succ[m & ~inw].mean()), s_in=float(D.succ[m & inw].mean()) if (m & inw).any() else None))
+    for r_, r0 in zip(panel2["rows"], ref["matched"]["one_way"]["forward_box"]):
+        assert r_["n_in"] == r0["n_in"] and abs(r_["s_out"] - r0["s_out"]) < 1e-12
+    save("direction", dict(source="direction_confirm_raw_run_*.npz (seed 20261219)", judged_range=[1000, 6000],
+                           by_A=panel1, by_forward_decile=panel2, matched_difference=ref["matched"]["matched_difference"],
+                           raw_difference=ref["matched"]["raw_difference"]))
+    print("direction: bin table and forward-decile table reproduced; saved", flush=True)
+
+
 if __name__ == "__main__":
-    parts = sys.argv[1:] or ["bridge", "density", "renewal"]
+    parts = sys.argv[1:] or ["bridge", "density", "renewal", "direction"]
     for p in parts:
         if os.path.exists(os.path.join(OUT, p + ".json")):
             print(p, "already done, skipping", flush=True); continue

@@ -2,7 +2,7 @@
 
 *Kenichi Osaki (ORCID 0009-0003-9256-7089)*
 
-*Working draft, 2026-12-09. Not for distribution. Every number is taken from the result files named in each section. The section numbers in brackets, such as [F§7], refer to the working notes `FINDINGS_2.md`, which hold the full tables. The measurements of §3, §§4.2–4.6, §4.8 and §§5–8 were preregistered; §4.1 and §4.7 are exploratory, §4.5 contains one exploratory remark on inventory, and §4.6 combines an exact enumeration, an exploratory observation and a preregistered recomputation, and §2.3 summarises the companion note. §3 and §4.1 restate results first reported in the companion note's public data package; the new measurements of this paper are §§4.2–8, including §§4.3–4.8. Post-hoc analyses are labelled as such.*
+*Working draft, 2026-12-10. Not for distribution. Every number is taken from the result files named in each section. The section numbers in brackets, such as [F§7], refer to the working notes `FINDINGS_2.md`, which hold the full tables. The measurements of §3, §§4.2–4.6, §4.8 and §§5–8 were preregistered; §4.1 and §4.7 are exploratory, §4.5 contains one exploratory remark on inventory, and §4.6 combines an exact enumeration, an exploratory observation and a preregistered recomputation, and §2.3 summarises the companion note. §3 and §4.1 restate results first reported in the companion note's public data package; the new measurements of this paper are §§4.2–8, including §§4.3–4.8. Post-hoc analyses are labelled as such.*
 
 ## Abstract
 
@@ -133,7 +133,7 @@ This frailty fit was first reported in the public data package of the companion 
 - A Weibull hazard with the same number of parameters misses the tail interval (A = 4,000–6,000: predicted 1.36, observed 1.20 ± 0.05) and has a log-likelihood about 15 lower.
 - θ ≈ 0.045 corresponds to a coefficient of variation of about 21 % in the per-configuration capture rate.
 
-A single marginal survival curve cannot distinguish frailty from other forms of decreasing hazard [identifiability]. We therefore ask a more operational question.
+A single marginal survival curve cannot distinguish frailty from other forms of decreasing hazard: unobserved heterogeneity alone makes a population hazard fall [Vaupel et al. 1979], and separating it from true duration dependence requires observed covariates [Elbers & Ridder 1982]. We therefore ask a more operational question.
 
 ### 4.2 Which factor carries the drift (preregistered)
 **Design.**
@@ -265,12 +265,12 @@ We followed 145,199 runs that were still on the main path at step 22; another 2.
 
 The median killing cell was last read 289 steps before the run started (10–90 %: 12–2,374 steps). Success from length 21 varies from 0.02 to 0.81 across entrances, so pooled figures mix entrances.
 
-**Drift.** Within entrances, runs that start after 2,000–6,000 explored cells succeed from length 21 less often than runs after 1,000–1,500: the difference is −0.015 (−0.023 to −0.006; orbit bootstrap, 200 replicates, approximate). Old-debris cells ahead that must be white become more numerous with exploration, 4.6 → 5.6 on average. We have not attributed the drop to either type of mine.
+**Drift.** Within entrances, runs that start after 2,000–6,000 explored cells succeed from length 21 less often than runs after 1,000–1,500: the difference is −0.015 (−0.023 to −0.006; orbit bootstrap, 200 replicates, approximate). Old-debris cells ahead that must be white become more numerous with exploration, 4.6 → 5.6 on average. We have not attributed the drop to either type of mine here; §4.8 attributes most of the drift to the direction of the highway relative to the explored region.
 
 **Reading.** On the run layer the question is closed: whether a good-entrance run survives is decided exactly by whether the board at step 22 holds a mine on its path ahead. The killing cells are mostly old debris, hundreds to thousands of steps old. In two thirds of the cases, a cell that should be black, part of the debris the path relies on, turns out to be white. The remaining question is the statistics of the debris colours, which is the obstacle identified in §4.6.
 
 ### 4.8 Which way the highway points: inward runs and the drift (preregistered)
-*[F§25; preregistration `PREREG_direction.md` with a pre-measurement addendum; code `direction_confirm.py`; exploratory basis in `HYPOTHESES_RECHECK.md`.]*
+*[F§25; preregistration `PREREG_direction.md` with a pre-measurement addendum; code `direction_confirm.py`; exploratory basis in `HYPOTHESES_RECHECK.md`; figure data `paper2/figdata/direction.json`.]*
 
 §4.7 fixed the fate of a good-entrance run at step 22 but did not say why mines become more frequent with exploration. An exploratory pass on the §3 sample suggested a geometric answer: whether the highway that the run would build points into the region the ant has already explored. We preregistered this and tested it on a fresh sample of 10⁶ configurations (seed 20261219), excluding the families of all earlier samples.
 
@@ -282,6 +282,7 @@ The median killing cell was last read 289 steps before the run started (10–90 
 - The rise also happens within an orbit. Among failed runs born at least 1,000 explored cells before capture, the within-orbit slope is +0.0811 (+0.0687 to +0.0938), so it is not selection of orbits.
 - Composition share: the success probability of G runs falls from 0.305 to 0.269 between those two ranges. The change in the inward share alone accounts for C = 0.626 (0.559–0.714) of this fall; standardised within entrances, 0.726 (0.628–0.850).
 - Outward runs still decline, slope −0.0106 (−0.0139 to −0.0075) within entrances, so the rest of the fall happens inside outward runs.
+- Within inward runs, success rises slightly with exploration (slope +0.018 within entrances, reported), from below 0.001 at A_birth < 500 to about 0.03 above 3,000; inward runs stay far below outward ones at every A_birth.
 - The verdicts did not change without the entrance of §4.7 that behaves like a bad one or with the judged range widened to [0, 6,000) or [1,000, ∞).
 
 **Validity and a deviation.** As a validity condition we checked that v matches the actual direction of the highway after capture. The preregistration required this for every run reaching length 114. The code check on the §3 sample showed that this fails for runs that reach 114 and later break (307 mismatches, all on runs that were not captured), while all 199,360 captured runs matched. Before the main run we restricted the check to captured runs in a dated addendum, leaving hypotheses and thresholds unchanged. In the main run all 996,948 captured runs matched.
@@ -413,7 +414,7 @@ The exact enumeration of §4.6 shows where a proof along these lines must go. An
 - Several analyses in §§6–8 were designed after looking at earlier results in the same line. Each was preregistered before its own measurement and run on fresh realisations, except the code checks.
 
 ## 10. Reproducibility
-- Code: `attempts.py`, `attempts_analysis.py`, `frailty_test.py`, `heterogeneity.py`, `fate_confirm.py`, `drift_confirm.py`, `cf_confirm.py`, `geom_confirm.py`, `entrance_tree.py`, `align_sim.py`, `align_confirm.py`, `explore_mines.py`, `direction_confirm.py`, `bridge_mishra.py`, `density_sweep.py`, `carryover.py`, `renewal.py`; figure data `paper2/figdata.py`.
+- Code: `attempts.py`, `attempts_analysis.py`, `frailty_test.py`, `heterogeneity.py`, `fate_confirm.py`, `drift_confirm.py`, `cf_confirm.py`, `geom_confirm.py`, `entrance_tree.py`, `align_sim.py`, `align_confirm.py`, `explore_mines.py`, `direction_confirm.py`, `bridge_mishra.py`, `density_sweep.py`, `carryover.py`, `renewal.py`; figure data `paper2/figdata.py` (outputs in `paper2/figdata/`; the §4.8 block reads the raw chunks of `direction_confirm.py`).
 - Preregistrations: `PREREG_attempts.md`, `PREREG_heterogeneity.md`, `PREREG_fate.md`, `PREREG_drift.md`, `PREREG_counterfactual.md`, `PREREG_geometry.md`, `PREREG_alignment.md`, `PREREG_direction.md`, `PREREG_bridge.md`, `PREREG_density.md`, `PREREG_carryover.md`, `PREREG_renewal.md`. Each was committed before its measurement.
 - Seeds: 11 (attempts), 7 (A_cap sample), 20261213 (drift decomposition), 20261214 (entrances), 20261215 (within-orbit drift), 20261216 (counterfactual flips), 20261217 (geometry; the samples of 20261214 and 20261217 are reused for the alignment recomputation), 20261219 (highway direction), 20261207 (bridge), 20261208 (density), 20261209 (carry-over), 20261210 / 20261211 (renewal).
 - Code checks: `carryover_codecheck.py`, `renewal_codecheck.py`, `heterogeneity_check.log`, `fate_confirm_check*.json`, `drift_confirm_check.json`, `cf_confirm_check.json`, `geom_confirm_check.json`, `align_confirm_check.json`, `direction_confirm_check.json`. Disclosed deviations are listed next to each result in the working notes.
@@ -427,4 +428,5 @@ The exact enumeration of §4.6 shows where a proof along these lines must go. An
 - H. Ke, Local Factor Rigidity and Mass–Defect Bounds for Langton's Ant, v0.1.1, preprint (2026), doi:10.5281/zenodo.23675965, https://www.kehao.me/papers/langtons-ant-factors/paper-v0.1.1.pdf.
 - K. Osaki, Langton's ant: exhaustive census to six black cells, periodic-highway exclusion to period 52, and independent verification of recent finite computations, v1.0.0 (2026), doi:10.5281/zenodo.25009120 (the note is part of the data package below).
 - K. Osaki, public data package accompanying the note above (code, preregistrations, results; contains the working notes FINDINGS_2 §§1–5 in Japanese), v1.0.0 (2026), doi:10.5281/zenodo.25009120.
-- TODO: a standard reference for the non-identifiability of frailty from a single survival curve.
+- J. W. Vaupel, K. G. Manton, E. Stallard, The impact of heterogeneity in individual frailty on the dynamics of mortality, *Demography* 16(3) (1979) 439–454, doi:10.2307/2061224.
+- C. Elbers, G. Ridder, True and spurious duration dependence: the identifiability of the proportional hazard model, *Rev. Econ. Stud.* 49(3) (1982) 403–409.
