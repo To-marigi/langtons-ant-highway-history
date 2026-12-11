@@ -30,7 +30,7 @@ A companion note [Osaki, NOTE] certifies the highway for all sparse initial colo
 2. **How does the chaotic phase grow?** Survivors in the 5×5 census grow as Ā(t) ≈ 1.53·t^0.734, whereas the Lorentz-gas value is 7/8. What accounts for the difference?
 3. **Is there a simple mechanism behind the growth at low density,** where highways repeatedly form and break?
 
-**Method.** The measurements of §3, §§4.2–4.6, §§4.8–4.10 and §§5–8 were preregistered: the definitions, estimators and decision criteria were fixed in a document committed to version control before the measurement was run. Deviations are reported next to the results, and post-hoc analyses are labelled. The frailty fit of §4.1 and the analysis of §4.7 are exploratory, as are the paragraphs marked so in §4.5 and §9. We report verdicts in the preregistered wording ("supported", "partially supported", "not supported"; for the equivalence tests of §§4.9–4.10, "does not decline", "declines", "undecided"), including the cases where our own expectations failed.
+**Method.** The measurements of §3, §§4.2–4.6, §§4.8–4.10 and §§5–8 were preregistered: the definitions, estimators and decision criteria were fixed in a document committed to version control before the measurement was run. Deviations are reported next to the results, and post-hoc analyses are labelled. The frailty fit of §4.1 and the analysis of §4.7 are exploratory, as are the paragraphs marked so in §§4.3, 4.5, 4.9 and 9. We report verdicts in the preregistered wording ("supported", "partially supported", "not supported"; for the equivalence tests of §§4.9–4.10, "does not decline", "declines", "undecided"), including the cases where our own expectations failed.
 
 **Contributions.** §3 and §4.1 restate earlier results and are not counted as contributions of this paper. The new contributions are the measurements of §§4.2–8 and their combination into a single picture.
 
@@ -111,7 +111,10 @@ Table 1. Decomposition by threshold.
 **Geometry of failure (preregistered hypothesis H_geo).** For attempts of length ≥ 104 we measured the exit distance k_exit: the number of highway periods after which the drift line from the start of the run leaves the bounding box of the black cells at that time, widened by 20.
 - All 459 highway-type failures (those whose first 104 steps drift by (±2, ±2)) satisfy run length / 104 ≤ k_exit + 1. They break before clearing the debris.
 - The success rate falls monotonically with k_exit: 0.999 (10–15 periods), 0.936 (15–20), 0.593 (20–30), 0.33 (30–50; 3 cases).
-- Both preregistered conditions held, so H_geo is supported.
+- Both preregistered conditions held, so H_geo is supported (Fig. 1).
+
+![**Fig. 1.** Success probability of highway-type attempts (legal runs of length ≥ 104 whose first 104 steps drift by (±2, ±2)) by exit distance k_exit, on the §3 sample. Bars are 95 % Wilson intervals; n is the number of attempts in each bin. Source: `attempts_analysis.json`.](figures/fig1_kexit.pdf){#fig:kexit width=60%}
+
 
 **A defect of the preregistered definition.** The drift test over the first 104 steps classified about 5 % of successful runs (10,122) as non-highway. After the last illegal window the ant may pass through the acyclic part of Ke's word graph, of up to 137 steps, before the periodic regime. The geometric analysis therefore covers only the 459 highway-type failures, not the 9,992 non-highway-type failures of length ≥ 104. §4.6 shows that 95 % of all failures of length ≥ 104 are runs that never followed the highway word for 104 steps. Counted by their alignment with the highway word, attempts of length ≥ 104 succeed with probability 0.998.
 
@@ -132,9 +135,12 @@ This frailty fit was first reported in the public data package of the companion 
 
 (LR = 2 Δ log-likelihood, one degree of freedom.)
 - A constant hazard is rejected at both thresholds.
-- A gamma frailty with a single variance parameter θ ≈ 0.04–0.05 reproduces the interval hazards: at a₀ = 1,000, the observed 1.516 → 1.482 → 1.430 → 1.404 → 1.322 → 1.324 → 1.203 (per 10³ cells) against the fitted 1.509 → … → 1.184, each within about one standard error.
+- A gamma frailty with a single variance parameter θ ≈ 0.04–0.05 reproduces the interval hazards: at a₀ = 1,000, the observed 1.516 → 1.482 → 1.430 → 1.404 → 1.322 → 1.324 → 1.203 (per 10³ cells) against the fitted 1.509 → … → 1.184, each within about one standard error (Fig. 2).
 - A Weibull hazard with the same number of parameters misses the tail interval (A = 4,000–6,000: predicted 1.36, observed 1.20 ± 0.05) and has a log-likelihood about 15 lower.
 - θ ≈ 0.045 corresponds to a coefficient of variation of about 21 % in the per-configuration capture rate.
+
+![**Fig. 2.** Interval hazards of capture per 10³ newly explored cells, left-truncated at a₀ = 1,000 (left) and a₀ = 1,600 (right), with the three maximum-likelihood fits of §4.1. Points are the observed hazards at bin midpoints with ±1.96 standard errors. Exploratory. Source: `frailty_test.json`.](figures/fig2_frailty.pdf){#fig:frailty width=100%}
+
 
 A single marginal survival curve cannot distinguish frailty from other forms of decreasing hazard: unobserved heterogeneity alone makes a population hazard fall [Vaupel et al. 1979], and separating it from true duration dependence requires observed covariates [Elbers & Ridder 1982]. We therefore ask a more operational question.
 
@@ -183,6 +189,7 @@ Table 2. Hazard decomposition at L_att = 104.
 **Results.**
 - Runs reaching length 100 with a G entrance succeeded with probability 0.9956 (0.9955–0.9957). With a B entrance the probability was 0.050 (0.048–0.052). Every individual entrance with at least 100 runs met its threshold.
 - Outside the 54 entrances seen in the exploratory pass lie 0.0028 % of runs reaching length 100.
+- A census-wide check (post hoc, all 33,554,432 box configurations; `census_word_check.py`) gives the same picture. Runs reaching length 100 have 83 distinct entrances. All 54 of the exploratory pass occur, and the other 29 carry 1,043 of 35,349,828 such runs (0.0030 %). In every configuration the 104 reads from T + 300 on are the standard highway word.
 - For G entrances, write the rate of runs reaching length 114 per explored cell as r = n · P. Here n is the birth rate of runs reaching length 22 and P is the survival probability from 22 to 114. On log A the slopes are:
   - b_r = −0.112 (−0.126 to −0.098);
   - b_n = +0.020 (+0.012 to +0.029);
@@ -218,6 +225,7 @@ A falling survival probability could come from two sources. One is selection: or
 - For the dominant bad entrance (81 % of B runs reaching length 100), the path returns at step 107 to the cell visited at rel = −13, in 0.819 (0.815–0.822) of runs that reach that step. When the earlier letter there is L, the run fails at step 107 by construction (31,730 runs). The empirical content is the return itself and the fact that all 2,178 runs with R reached length 114 (lower bound 0.998).
 - The entrance's success probability among runs that reach step 107 decomposes as 0.819 × 0.064 (returning runs whose letter is R) + 0.181 × 0.053 (runs that do not return) ≈ 0.062. The share of R falls along the run: 0.268 at length 22, 0.111 at step 107, 0.064 among returners.
 - Two other bad entrances return at step 107 to the cell visited at rel = −9. That letter opens the illegal window just before the run, so it is forced to be L, and those entrances fail whenever the path returns there. For the remaining six bad entrances, late re-reads occur in 0.33–1.00 of runs, depending on the entrance. For four of them, most failures are not explained this way. This was reported, not judged.
+- Deviation: the preregistration required that no orbit reach the record cap. Two G orbits reached the cap of 48 runs (no B orbit did). Only the G side of the late re-read count could be affected. Recomputed with a cap of 400 (`geom_confirm_overflow.py`), no orbit overflowed, late re-reads occurred in 8 of 100,097 G runs reaching length 100, and the verdict is unchanged.
 
 On this account, an entrance is bad because its legal continuation returns, after step 100, to a cell on the ant's recent track whose colour the entrance does not fix.
 
@@ -303,16 +311,19 @@ An earlier track leaves runs of consistent colours on neighbouring cells, so min
 
 **Results.** All five hypotheses were supported.
 - Inward runs almost never succeed: success to length 114 is 0.0144 (0.0134–0.0154).
-- The inward share rises with exploration, from 0.086 at A_birth 1,000–1,500 to 0.155 at 3,000–6,000. Its slope on log A_birth within entrances is +0.0606 (+0.0578 to +0.0631).
+- The inward share rises with exploration, from 0.086 at A_birth 1,000–1,500 to 0.155 at 3,000–6,000 (Fig. 3a). Its slope on log A_birth within entrances is +0.0606 (+0.0578 to +0.0631).
 - The rise also happens within an orbit. Among failed runs born at least 1,000 explored cells before capture, the within-orbit slope is +0.0811 (+0.0687 to +0.0938), so it is not selection of orbits.
 - Composition share: the success probability of G runs falls from 0.305 to 0.269 between those two ranges. The change in the inward share alone accounts for C = 0.626 (0.559–0.714) of this fall; standardised within entrances, 0.726 (0.628–0.850).
 - Outward runs still decline, slope −0.0106 (−0.0139 to −0.0075) within entrances, so the rest of the fall happens inside outward runs.
 - Within inward runs, success rises slightly with exploration (slope +0.018 within entrances, reported), from below 0.001 at A_birth < 500 to about 0.03 above 3,000; inward runs stay far below outward ones at every A_birth.
 - The verdicts did not change without the entrance of §4.7 that behaves like a bad one or with the judged range widened to [0, 6,000) or [1,000, ∞).
 
+![**Fig. 3.** Highway direction and success of good-entrance runs (§4.8). (a) Share of inward runs and (b) success to length 114 of outward and inward runs, by bins of A_birth plotted at the bin median; bands are family-bootstrap 95 % intervals and grey shading marks the judged range. (c) Success of outward and inward runs in the judged range, grouped by the number of visited cells in the 15×15 box ahead of the ant along v (decile groups; tied deciles merged). Panel (c) is reported, not judged. Source: `paper2/figdata/direction.json`.](figures/fig3_direction.pdf){#fig:direction width=100%}
+
+
 **Validity and a deviation.** As a validity condition we checked that v matches the actual direction of the highway after capture. The preregistration required this for every run reaching length 114. The code check on the §3 sample showed that this fails for runs that reach 114 and later break (307 mismatches, all on runs that were not captured), while all 199,360 captured runs matched. Before the main run we restricted the check to captured runs in a dated addendum, leaving hypotheses and thresholds unchanged. In the main run all 996,948 captured runs matched.
 
-**What carries the inward disadvantage (reported, not judged).** Inward runs carry a mine in 98.6 % of cases (outward 67.1 %), with 10.7 mines on average (outward 3.7). Their first mine is a cell that must be white but is black in 80 % of cases (outward 40 %), that is, old track lying ahead. Comparing outward and inward runs within strata of entrance, the visited fraction of a 15×15 box ahead of the ant along v, and the visited fraction of the 21×21 box around it, the success gap shrinks from 0.315 to 0.028 (252 strata covering 61,433 of the 61,965 inward runs). Stratifying by the 21×21 box alone leaves most of the gap. So the disadvantage is mostly explained by debris ahead along the highway direction, not by the density around the ant. The centroid direction is a coarse proxy for it.
+**What carries the inward disadvantage (reported, not judged).** Inward runs carry a mine in 98.6 % of cases (outward 67.1 %), with 10.7 mines on average (outward 3.7). Their first mine is a cell that must be white but is black in 80 % of cases (outward 40 %), that is, old track lying ahead. Comparing outward and inward runs within strata of entrance, the visited fraction of a 15×15 box ahead of the ant along v, and the visited fraction of the 21×21 box around it, the success gap shrinks from 0.315 to 0.028 (Fig. 3c shows the forward box alone; 252 strata covering 61,433 of the 61,965 inward runs). Stratifying by the 21×21 box alone leaves most of the gap. So the disadvantage is mostly explained by debris ahead along the highway direction, not by the density around the ant. The centroid direction is a coarse proxy for it.
 
 **What this does and does not show.** The measurement is observational. Pointing inward is not shown to cause failure, and it is strongly correlated with the debris ahead. The stratified comparison was not judged. The composition share compares two ranges of A_birth and moves from 0.55 to 0.63 with the choice of baseline. The within-orbit test selects runs by A_cap, the explored area at which the orbit later reaches length 114, so it conditions on future information: it describes a slope inside an orbit and cannot be used to predict success. As in §4.4, explored area and elapsed time cannot be separated.
 
@@ -343,6 +354,8 @@ Each slope was judged against an equivalence margin of 0.01: "does not decline" 
 
 **Reported, not judged.** Class C is almost necessary for success: C runs succeed with probability 0.341, all others with 0.0004 (within-entrance difference +0.339). It is related to, but not the same as, the direction of §4.8: outward runs outside C succeed with 0.0006, inward runs in C with 0.033, and outward runs in C with 0.358. For comparison, the success slope of all runs in the judged range is −0.0284 (−0.0304 to −0.0265), so the slope within C is about 0.3 of it. The share of runs in C falls from 0.889 to 0.814. The raw probability that an interval contains the birth of the capturing run rises from 0.041 to 0.058; the follow-up shows that this is mainly because intervals become longer, not because intervals of similar length hold more runs. Without merging, the share of intervals with a C run has slope +0.0305.
 
+**Why one cell separates so well (exploratory).** *[F§28; code `explore_p2v.py`, `explore_p2v_analysis.py`; §3 sample, 582,944 runs.]* The cell p + 2v is mostly not on the main path. For 10 of the 15 good entrances the main path never reads it; where it does, a visited p + 2v is a mine at that read in 13 % of cases, and it is the first mine in 1.2 % of runs. A visited p + 2v instead marks old debris over the strip of the highway path. In runs where it has been visited, the main path reads more old cells (median 22–30 per entrance, against 7–14) and carries 10.7–14.2 mines on average (0.6–7.2 when p + 2v is unvisited). Matched by entrance and by the number of old cells on the main path, the success difference between visited and unvisited p + 2v shrinks to 0.004 (covering 24,692 of the 35,644 runs with a visited p + 2v). Its last visit always predates the run's own word. The share of runs with a visited p + 2v rises with exploration (0.043 at A_birth below 1,000, 0.110 at 1,000–1,500, 0.186 at 3,000–6,000), and the median age of that visit grows from 632 to 3,740 steps.
+
 **What this does and does not show.** The class is defined by one cell, so it says that the first highway cell ahead is not debris, not that the region ahead is fresh. The measurement is observational and covers a sixfold range of A. A slow decline and a positive floor cannot be told apart in that range.
 
 **Reading.** The chances do not fade per interval: intervals of frontier growth offer clear-path and mine-free runs at least as often as exploration proceeds, though partly because the intervals themselves grow. Success per clear-path attempt still declines, slowly (inside our margin on the larger sample) and by about 0.3 of the overall slope. The gap to an "almost every configuration" statement is now narrower. It is whether that slow decline continues beyond the range we can sample: larger initial boxes up to 21×21 did not lengthen the tail of the transient (F§28, exploratory), but sparse large boxes do (§4.10).
@@ -355,7 +368,7 @@ On 5×5 boxes the explored area at capture rarely exceeds 6,000 cells, and boxes
 **Results.** The run was valid; all orbits were captured, with explored area at capture 8,123 / 27,889 / 55,131 at the 10th / 50th / 90th percentiles. It covers 1,231,421 clear-path (C) runs above 8,000 explored cells.
 - (E1) Above 8,000 explored cells the success of C runs does not decline at the margin 0.01: slope −0.0020 (−0.0033 to −0.0007) per unit of log A_birth, within entrances.
 - (E2) The decline weakens with exploration. The slope over 2,000–8,000 is −0.0069 (−0.0107 to −0.0031), and the difference is +0.0049 (+0.0009 to +0.0089). Supported.
-- Reported: success of C runs is 0.254, 0.249, 0.243, 0.240, 0.240 and 0.243 in the bins 2,000–4,000 through ≥ 64,000 explored cells. Runs outside C succeed with probability about 0.001. The share of runs in C keeps falling, faster above 8,000 (0.84 → 0.60), and the success of all runs falls at the same pace above and below 8,000 (−0.017). In this population a mine on the main path does not quite exclude success (0.9 % of runs with a mine succeed), plausibly because unvisited black cells in the box count as mines.
+- Reported: success of C runs is 0.254, 0.249, 0.243, 0.240, 0.240 and 0.243 in the bins 2,000–4,000 through ≥ 64,000 explored cells. Runs outside C succeed with probability about 0.001. The share of runs in C keeps falling, faster above 8,000 (0.84 at 2,000–4,000 explored cells, 0.77 at 8,000–16,000 and 0.60 at ≥ 64,000), and the success of all runs falls at the same pace above and below 8,000 (−0.017). In this population a mine on the main path does not quite exclude success (0.9 % of runs with a mine succeed), plausibly because unvisited black cells in the box count as mines.
 
 **What this does and does not show.** The population differs from the 5×5 boxes: the box carries scattered black cells from the start, and the explored area includes the tracks of broken highways. The result is not a continuation of §4.9 but the same measurement in a regime that reaches large explored areas. The slope above 8,000 is small but not zero.
 
@@ -375,9 +388,12 @@ We measured the unconditional mean ⟨A(t)⟩ for r = 1/8, 1/3 and 1 (q = 1/9, 1
 | 1 (1/2) | 0.922 | 0.921–0.924 | 0.821 / 0.893 / 0.915 / 0.929 |
 
 - Only r = 1/8 falls in the preregistered band 7/8 ± 0.03: "partially reproduced".
-- The exponent rises with r, with non-overlapping intervals, and the local slopes keep rising with time. Within t ≤ 10⁵ a single exponent is an approximation.
+- The exponent rises with r, with non-overlapping intervals, and the local slopes keep rising with time (Fig. 4). Within t ≤ 10⁵ a single exponent is an approximation.
 - Without the original conditions we cannot decide whether 7/8 and 0.86–0.92 genuinely disagree.
 - Control: on the all-white plane, the local slopes before the highway are 0.712 / 0.739 / 0.760 per decade. After the highway forms, A(t) grows linearly.
+
+![**Fig. 4.** Random backgrounds (§5). (a) Mean number of visited cells ⟨A(t)⟩ for q = 1/9, 1/4 and 1/2 (2,000 realisations each) and for the all-white plane; γ̂ is the fitted slope on [10³, 10⁵]. (b) Slope of ln⟨A⟩ on ln t over a sliding one-decade window; the all-white curve is shown only before the highway forms. Dashed: 7/8. Source: `paper2/figdata/bridge.json`.](figures/fig4_bridge.pdf){#fig:bridge width=100%}
+
 
 The survivors' exponent 0.734 from the 5×5 census (§2.3) is close to the all-white chaotic value. A natural guess is that the difference from 7/8 is a matter of background density. §6 tests this guess and finds it incomplete.
 
@@ -402,7 +418,10 @@ At low density the ant forms highways that later break on a black cell. To separ
 - (a) fails: γ_c decreases from q = 0.003 to 0.03, with intervals separated in the reverse direction.
 - (b) fails: 0.847 − 0.749 = 0.098. (Post hoc: comparing over the same decade [10³, 10⁴] still leaves 0.806 − 0.749 = 0.057, so the failure is not a window artefact.)
 - (c) holds, but was already known from §5.
-- Verdict: "partially supported". The substance is that the two new criteria failed.
+- Verdict: "partially supported". The substance is that the two new criteria failed (Fig. 5).
+
+![**Fig. 5.** Growth exponents on [10³, 10⁵] against background density q (§6), on the chaos clock τ (with 95 % intervals) and in real time t. Dotted: the all-white value before the highway; dashed: 7/8. Source: `density_results.jsonl`.](figures/fig5_density.pdf){#fig:density width=62%}
+
 
 *Post hoc.* At early times the ordering is regular: the local slope on [10², 10³] increases with q (0.748, 0.764, 0.792, 0.836, 0.878, 0.894) and approaches the all-white value as q → 0. The irregularity appears at late times, and is strongest where highways are most frequent. **Removing highway segments from the clock does not recover the growth of pure chaos.**
 
@@ -456,7 +475,10 @@ M1 is a prediction conditional on the observed epoch structure, not a prediction
 - At the counted values of q, the share of the M1 prediction that relies on the extrapolated part of a(k) is 0.14–0.21, below the preregistered threshold of 0.25. The preregistration had expected the upper decade to rest almost entirely on extrapolation; it did not.
 - Deviation: before the main run, a smoke test was run once on part of the judged seed (N = 100). Its output was truncated so that γ̂_M1 was not seen; the main run uses its own output only.
 - M0 overshoots everywhere: by 0.017–0.035 in the exponent and by 0.095–0.176 in log at τ = 10⁵. Renewal without merging is clearly wrong.
-- **The miss at q = 0.003 is downward, not upward.** The predicted curve lies above the measurement by 0.02–0.03 in log near τ ≈ 10⁴, less than the anticipated 0.043, and below it by 0.052 at τ = 10⁵.
+- **The miss at q = 0.003 is downward, not upward.** The predicted curve lies above the measurement by 0.02–0.03 in log near τ ≈ 10⁴, less than the anticipated 0.043, and below it by 0.052 at τ = 10⁵ (Fig. 6).
+
+![**Fig. 6.** Renewal models at the three counted densities (§8): logarithm of each model's mean ⟨A_c(τ)⟩ over the measured mean, on the judged window τ ∈ [10³, 10⁵]. The shaded band is the tolerance ±0.05 of criterion (R1). M_cont: one continuing cloud; M0: renewal without merging; M1: renewal with merging (judged). Source: `paper2/figdata/renewal.json`.](figures/fig6_renewal.pdf){#fig:renewal width=100%}
+
 
 **Post-hoc.** For q ≤ 0.01, the downward miss at τ = 10⁵ (−0.001, −0.034, −0.052, −0.066 for q = 0.001, 0.002, 0.003, 0.01) follows the fraction of epochs that return to the old cloud (0.22, 0.32, 0.40, 0.70), not the extrapolated share (0.14, 0.18, 0.21, 0.15). This points to the merging rule: a merged cloud, made of several sub-clouds and highway trails, may grow faster than a single fresh cloud of the same size. We have not tested this.
 
@@ -491,7 +513,7 @@ The exact enumeration of §4.6 shows where a proof along these lines must go. An
 - Several analyses in §§6–8 were designed after looking at earlier results in the same line. Each was preregistered before its own measurement and run on fresh realisations, except the code checks.
 
 ## 10. Reproducibility
-- Code: `attempts.py`, `attempts_analysis.py`, `frailty_test.py`, `heterogeneity.py`, `fate_confirm.py`, `drift_confirm.py`, `cf_confirm.py`, `geom_confirm.py`, `entrance_tree.py`, `align_sim.py`, `align_confirm.py`, `explore_mines.py`, `direction_confirm.py`, `explore_frontier.py`, `frontier_confirm.py`, `frontier2_confirm.py`, `explore_bigbox2.py`, `sparse_confirm.py`, `echo_confirm.py`, `echo_overflow.py`, `explore_e1_letter.py`, `explore_closure_rec.py`, `explore_closure_analysis.py`, `explore_mod4.py`, `explore_reversal.py`, `explore_live.py`, `explore_live2.py`, `highway_gaps.py`, `explore_odometer.py`, `tcommon_lib.py`, `confirm_tcommon_m11.py`, `explore_tcommon.py`, `bridge_mishra.py`, `density_sweep.py`, `carryover.py`, `renewal.py`; figure data `paper2/figdata.py` (outputs in `paper2/figdata/`; the §4.8 block reads the raw chunks of `direction_confirm.py`).
+- Code: `attempts.py`, `attempts_analysis.py`, `frailty_test.py`, `heterogeneity.py`, `fate_confirm.py`, `drift_confirm.py`, `cf_confirm.py`, `geom_confirm.py`, `geom_confirm_overflow.py`, `entrance_tree.py`, `align_sim.py`, `align_confirm.py`, `explore_mines.py`, `direction_confirm.py`, `explore_frontier.py`, `frontier_confirm.py`, `frontier2_confirm.py`, `explore_bigbox2.py`, `sparse_confirm.py`, `echo_confirm.py`, `echo_overflow.py`, `explore_e1_letter.py`, `explore_closure_rec.py`, `explore_closure_analysis.py`, `explore_mod4.py`, `explore_reversal.py`, `explore_live.py`, `explore_live2.py`, `highway_gaps.py`, `explore_odometer.py`, `explore_p2v.py`, `explore_p2v_analysis.py`, `census_word_check.py`, `tcommon_lib.py`, `confirm_tcommon_m11.py`, `explore_tcommon.py`, `bridge_mishra.py`, `density_sweep.py`, `carryover.py`, `renewal.py`; figure data `paper2/figdata.py` (outputs in `paper2/figdata/`; figures `paper2/figures.py`, outputs in `paper2/figures/`; the §4.8 block reads the raw chunks of `direction_confirm.py`).
 - Preregistrations: `PREREG_attempts.md`, `PREREG_heterogeneity.md`, `PREREG_fate.md`, `PREREG_drift.md`, `PREREG_counterfactual.md`, `PREREG_geometry.md`, `PREREG_echo.md`, `PREREG_alignment.md`, `PREREG_direction.md`, `PREREG_frontier.md`, `PREREG_frontier2.md`, `PREREG_sparse.md`, `PREREG_bridge.md`, `PREREG_density.md`, `PREREG_carryover.md`, `PREREG_renewal.md`. Each was committed before its measurement.
 - Residue test and rotor-walk check of §9: rules `VERIFY_v2_spec.md`, results `VERIFY_v2_RESULTS.md`. The rules were fixed before the tally but committed only afterwards, together with the results; the hashes in `confirm_tcommon_m11.log` record their state at the time of the tally. The published copy of the rules differs from the hashed one in a single redacted line, a local file path.
 - Seeds: 11 (attempts), 7 (A_cap sample), 20261213 (drift decomposition), 20261214 (entrances), 20261215 (within-orbit drift), 20261216 (counterfactual flips), 20261217 (geometry; the samples of 20261214 and 20261217 are reused for the alignment recomputation), 20261218 (echo), 20261219 (highway direction), 20261220 (frontier intervals), 20261221 (frontier follow-up), 20261222 (sparse boxes), 20261207 (bridge), 20261208 (density), 20261209 (carry-over), 20261210 / 20261211 (renewal).
